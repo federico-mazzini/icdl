@@ -11,13 +11,11 @@ def main():
     titles = {
         "3 - Testi e stampe.pdf": "3 - Testi e stampe",
         "2 - Desktop, icone e applicazioni.pdf": "2 - Desktop, icone e applicazioni",
-        "1_computer_dispositivi.pdf": "1. Computer e dispositivi",
-        "4_gestione_file.pdf": "4. Gestione di file",
-        "originali mie.pdf": "Originali mie",
+        "1 - Computer e dispositivi.pdf": "1 - Computer e dispositivi",
+        "4 - Gestione file.pdf": "4 - Gestione file",
+        "5 - Reti.pdf": "5 - Reti",
     }
-    # L’alias conserva il vecchio URL senza duplicare la presentazione nell’indice.
-    pdfs = sorted(pdf for pdf in directory.glob("*.pdf")
-                  if pdf.name != "2_desktop_icone_impostazioni.pdf")
+    pdfs = sorted(pdf for pdf in directory.glob("*.pdf") if pdf.name in titles)
     if not pdfs:
         raise SystemExit("Nessun PDF da pubblicare.")
     links = "\n".join(

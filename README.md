@@ -1,12 +1,12 @@
-[**1. Computer e dispositivi — PDF**](https://federico-mazzini.github.io/icdl/1_computer_dispositivi.pdf) · [Sorgente Typst](src/1_computer_dispositivi.typ)
+[**1 - Computer e dispositivi — PDF**](https://federico-mazzini.github.io/icdl/1%20-%20Computer%20e%20dispositivi.pdf) · [Sorgente Typst](src/1%20-%20Computer%20e%20dispositivi.typ)
 
 [**2 - Desktop, icone e applicazioni — PDF**](https://federico-mazzini.github.io/icdl/2%20-%20Desktop%2C%20icone%20e%20applicazioni.pdf) · [Sorgente Typst](src/2%20-%20Desktop%2C%20icone%20e%20applicazioni.typ)
 
 [**3 - Testi e stampe — PDF**](https://federico-mazzini.github.io/icdl/3%20-%20Testi%20e%20stampe.pdf) · [Sorgente Typst](src/3%20-%20Testi%20e%20stampe.typ)
 
-[**4. Gestione di file — PDF**](https://federico-mazzini.github.io/icdl/4_gestione_file.pdf) · [Sorgente Typst](src/4_gestione_file.typ)
+[**4 - Gestione file — PDF**](https://federico-mazzini.github.io/icdl/4%20-%20Gestione%20file.pdf) · [Sorgente Typst](src/4%20-%20Gestione%20file.typ)
 
-[**Originali mie — PDF**](https://federico-mazzini.github.io/icdl/originali%20mie.pdf) · [Sorgente Typst](src/originali%20mie.typ)
+[**5 - Reti — PDF**](https://federico-mazzini.github.io/icdl/5%20-%20Reti.pdf) · [Sorgente Typst](src/5%20-%20Reti.typ)
 
 [**Tutti i PDF**](https://federico-mazzini.github.io/icdl/)
 

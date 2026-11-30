@@ -1,0 +1,2114 @@
+{
+  "fonte": "ICDL Computer Essentials eBook.pdf",
+  "percorso_originale": "ICDL Computer Essentials eBook.pdf (radice del repository)",
+  "sha256": "860c1929e5863d5a875b2ca688947e7e87e897fbc863c79a1e9567f21dbf203d",
+  "autore": "Mario R. Storchi",
+  "copyright": "© 2020 AICA & Edizioni Manna",
+  "capitolo": "5 Reti",
+  "pagine_stampate": "59–65",
+  "pagine_pdf": "60–66",
+  "estrazione": "Sette immagini raster originali estratte senza ridisegno o ritaglio; pagina PDF e indice immagine nel nome. Esclusi soltanto titoli, icone di sezione e frecce di navigazione del manuale.",
+  "criterio_editoriale": "Selezione progressiva del docente dal capitolo 5 e da Internet.pdf; mantenere le esclusioni registrate nelle revisioni. La lista slide e le associazioni delle immagini riportano la numerazione corrente. Paragrafi brevi e testi modificabili; nessuna consultazione di mie_slide.",
+  "note": [
+    "Definizione del Web corretta: sistema di risorse collegate, non interfaccia grafica per colori e suoni; omessa la cronologia errata.",
+    "VPN distinta dalla extranet; un normale servizio bancario online non richiede necessariamente una VPN.",
+    "Omesse velocità numeriche obsolete di ADSL, fibra, reti mobili, Wi-Fi, WiMAX e satellite e la descrizione del satellite come prevalentemente monodirezionale.",
+    "Rete aperta e HTTPS distinti: non affermato che ogni password o documento sia leggibile dagli altri utenti.",
+    "Server e client descritti come ruoli; file condivisi soggetti a permessi.",
+    "Messaggistica utilizzabile anche in differita; omesse garanzie assolute su costi e qualità VoIP o tempi di consegna delle email.",
+    "Esempi scolastici e chiarimenti su hotspot e Wi-Fi/Internet aggiunti per spiegare i concetti.",
+    "Numeri precedenti conservati nella mappatura; i contatori del PDF sono progressivi.",
+    "Schemi nativi modificabili per rete, risorse, LAN/WLAN, client/server, Internet, ricerca, email, VPN, velocità, FTTC/FTTH, download/upload, satellite e HTTPS.",
+    "Esempi commerciali reali datati 30 novembre 2026; non sono consigli di acquisto.",
+    "Screenshot ufficiali: Firefox 138 con lucchetto, esempio HTTP Chrome 56 e avviso Firefox; le icone cambiano tra browser/versioni. Nessuna interfaccia simulata.",
+    "La fotografia WPS è intatta; i dettagli ingranditi sono ritagli SVG che incorporano la bitmap intatta.",
+    "Espansione esplicitamente richiesta dal docente: client-server tratto integralmente dalla pagina 47 e dal suo schema, sostituendo la precedente immagine web.",
+    "WWW: conservati nascita, prima pagina con link, elementi fondamentali, client-server, ipertesti e destinazioni dei link, HTML e interpretazione, URI/URL e maiuscole, browser, stateless, cache e cookie.",
+    "Completati con due/tre punti browser, esempio HTML, DNS (una sola spiegazione), motori di ricerca e cloud. Riutilizzata la VPN già spiegata.",
+    "Le pagine HTTPS già presenti sono ricollocate vicino a HTTP e non duplicate.",
+    "Corrette soltanto le inesattezze necessarie su HTTP stateless, connessioni persistenti, cookie/password e riservatezza; nessun approfondimento tecnico aggiuntivo.",
+    "Eliminata la pagina sulla cache (precedente 23) su richiesta esplicita; non reinserirla automaticamente.",
+    "Sostituite le precedenti 36, 38–41 con la sequenza del docente su mezzi trasmissivi. Il satellite non è riproposto nel blocco sostituito.",
+    "Cavi sottomarini: una sola pagina con link della fonte https://map.kmcd.dev/ verificato; omesse statistiche e misure datate del riferimento e le didascalie provvisorie.",
+    "Panoramica: omesse garanzie assolute su sicurezza/velocità costante dei cavi e inferiorità di ogni wireless; conservati mezzi e differenze pratiche."
+  ],
+  "verifiche_primarie": [
+    {
+      "argomento": "Web",
+      "url": "https://www.w3.org/WWW/Overview.html"
+    },
+    {
+      "argomento": "VPN e collegamenti wireless",
+      "url": "https://support.microsoft.com/en-gb/windows/security/be-safer-over-wireless-connections"
+    },
+    {
+      "argomento": "HTTPS e Wi-Fi pubblico",
+      "url": "https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know"
+    },
+    {
+      "argomento": "Connessione Wi-Fi in Windows 10",
+      "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/connect-to-a-wi-fi-network-in-windows"
+    },
+    {
+      "argomento": "FTTC/FTTH",
+      "url": "https://openfiber.it/media/news/differenza-fttc-e-ftth/"
+    },
+    {
+      "argomento": "Installazione satellite e visuale del cielo",
+      "url": "https://starlink.com/public-files/installation_guide_standard4_kit.pdf"
+    },
+    {
+      "argomento": "Esempio abbonamento TIM WiFi Digital",
+      "url": "https://www.tim.it/fisso-e-mobile/fibra-e-adsl",
+      "dati": "26,90 €/mese; 39,90 € iniziali; fino a 2,5 Gbps; Internet e chiamate illimitati; modem comodato",
+      "data_consultazione": "2026-11-30"
+    },
+    {
+      "argomento": "Esempio abbonamento iliad TOP 30 MONDO",
+      "url": "https://www.iliad.it/offerta-iliad-top30mondo-1299.html",
+      "dati": "12,99 €/mese; SIM 9,99 €; 300 GB Italia; oltre soglia previo consenso 0,90 €/100 MB",
+      "data_consultazione": "2026-11-30"
+    },
+    {
+      "argomento": "TLS e certificati",
+      "url": "https://support.mozilla.org/it/kb/certificato-di-sicurezza-di-un-sito-web"
+    },
+    {
+      "argomento": "Lucchetto e affidabilità del sito",
+      "url": "https://blog.chromium.org/2023/05/an-update-on-lock-icon.html"
+    },
+    {
+      "argomento": "LAN e collegamenti Ethernet/Wi-Fi",
+      "url": "https://www.cloudflare.com/learning/network-layer/what-is-a-lan/"
+    },
+    {
+      "argomento": "WLAN e access point",
+      "url": "https://www.cisco.com/c/en/us/tech/wireless-2f-mobility/wireless-lan-wlan/index.html"
+    },
+    {
+      "argomento": "HTTP e stateless",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+    },
+    {
+      "argomento": "Cache",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching"
+    },
+    {
+      "argomento": "Cookie e sessioni",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+    },
+    {
+      "argomento": "DNS",
+      "url": "https://www.cloudflare.com/learning/dns/what-is-dns/"
+    },
+    {
+      "argomento": "Mappa interattiva dei cavi sottomarini, link del docente",
+      "url": "https://map.kmcd.dev/",
+      "data_consultazione": "2026-11-30"
+    },
+    {
+      "argomento": "Classificazione geografica PAN, LAN, MAN e WAN; WLAN come rete locale wireless",
+      "url": "https://ipcisco.com/lesson/types-of-networks/"
+    }
+  ],
+  "slide": [
+    {
+      "titolo": "Reti",
+      "sottotitolo": "Collegare dispositivi e condividere risorse",
+      "pagine_ebook": [],
+      "riferimenti": [],
+      "immagini": [],
+      "slide": 1,
+      "slide_precedente": 1,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 1,
+      "slide_versione_precedente": 1,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_50": 1,
+      "slide_versione_51_prima_riduzione": 1,
+      "slide_versione_47_prima_eliminazioni": 1
+    },
+    {
+      "titolo": "Che cos’è una rete?",
+      "sottotitolo": "Dispositivi che comunicano tra loro",
+      "pagine_ebook": [
+        59
+      ],
+      "riferimenti": [
+        "5.1.1"
+      ],
+      "immagini": [
+        "rete-web-dispositivi.png"
+      ],
+      "slide": 2,
+      "slide_precedente": 2,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 2,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_precedente": 2,
+      "slide_versione_50": 2,
+      "slide_versione_51_prima_riduzione": 2,
+      "slide_versione_47_prima_eliminazioni": 2
+    },
+    {
+      "titolo": "Classificazione delle reti",
+      "sottotitolo": "PAN, LAN, MAN e WAN: cambia l’estensione",
+      "pagine_ebook": [
+        59
+      ],
+      "riferimenti": [
+        "5.1.1"
+      ],
+      "immagini": [
+        "classificazione-pan.svg",
+        "classificazione-lan.svg",
+        "classificazione-man.svg",
+        "classificazione-wan.svg"
+      ],
+      "slide": 3,
+      "slide_precedente": 4,
+      "intervento": "Aggiornata su richiesta del docente: classificazione delle reti con le illustrazioni del riferimento.",
+      "slide_precedente_revisione": 4,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_precedente": 3,
+      "slide_versione_50": 3,
+      "slide_versione_51": 3,
+      "slide_versione_51_prima_riduzione": 3,
+      "slide_versione_47_prima_eliminazioni": 3
+    },
+    {
+      "titolo": "Classificazione delle reti",
+      "sottotitolo": "LAN e WLAN",
+      "pagine_ebook": [
+        59
+      ],
+      "riferimenti": [
+        "5.1.1"
+      ],
+      "immagini": [
+        "classificazione-lan.svg",
+        "docente-p15-mezzi-1.png"
+      ],
+      "slide": 4,
+      "slide_precedente": 4,
+      "intervento": "Aggiornata su richiesta del docente: classificazione delle reti con le illustrazioni del riferimento.",
+      "slide_precedente_revisione": 4,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_precedente": 4,
+      "slide_versione_50": 4,
+      "slide_versione_51": 4,
+      "slide_versione_51_prima_riduzione": 4,
+      "slide_versione_47_prima_eliminazioni": 4
+    },
+    {
+      "titolo": "Classificazione delle reti",
+      "sottotitolo": "MAN, WAN e Internet",
+      "pagine_ebook": [
+        59,
+        60
+      ],
+      "riferimenti": [
+        "5.1.1",
+        "5.1.2"
+      ],
+      "immagini": [
+        "classificazione-wan.svg"
+      ],
+      "slide": 5,
+      "slide_precedente": 6,
+      "intervento": "Aggiornata su richiesta del docente: classificazione delle reti con le illustrazioni del riferimento.",
+      "slide_precedente_revisione": 6,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_precedente": 6,
+      "slide_versione_50": 5,
+      "slide_versione_51": 5,
+      "slide_versione_51_prima_riduzione": 5,
+      "slide_versione_47_prima_eliminazioni": 5
+    },
+    {
+      "riferimenti": [
+        "5.1.2"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_precedente": null,
+      "pagine_riferimento_internet_docente": [
+        41
+      ],
+      "intervento": "Solo titolo al centro, eliminato il restante contenuto su richiesta del docente.",
+      "slide": 6,
+      "titolo": "Il World Wide Web",
+      "sottotitolo": "",
+      "immagini": [],
+      "slide_versione_50": 6,
+      "slide_versione_51_prima_riduzione": 6,
+      "slide_versione_47_prima_eliminazioni": 6
+    },
+    {
+      "riferimenti": [
+        "5.1.2"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_precedente": null,
+      "pagine_riferimento_internet_docente": [
+        42,
+        44,
+        45
+      ],
+      "intervento": "Definizione della precedente 6 unita a tutti i punti della precedente 8.",
+      "slide": 7,
+      "titolo": "Il World Wide Web",
+      "sottotitolo": "Gli elementi del Web",
+      "immagini": [],
+      "slide_versione_50": 8,
+      "slide_versione_51_prima_riduzione": 7,
+      "slide_versione_47_prima_eliminazioni": 7
+    },
+    {
+      "riferimenti": [
+        "5.1.2"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_precedente": null,
+      "pagine_riferimento_internet_docente": [
+        42,
+        43
+      ],
+      "intervento": "Pagina sulla nascita del Web spostata dalla 7 alla 8, invariata salvo il contatore.",
+      "slide": 8,
+      "titolo": "La nascita del Web",
+      "sottotitolo": "La prima pagina della storia",
+      "immagini": [
+        "docente-p43-prima-pagina-web.png"
+      ],
+      "slide_versione_50": 7,
+      "slide_versione_51_prima_riduzione": 8,
+      "slide_versione_47_prima_eliminazioni": 8
+    },
+    {
+      "riferimenti": [
+        "5.1.2"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_precedente": null,
+      "pagine_riferimento_internet_docente": [
+        46,
+        47
+      ],
+      "intervento": "conservata",
+      "nota_adattamento": "Testo e immagine della sezione client-server del docente, adattati allo spazio di proiezione.",
+      "slide": 9,
+      "titolo": "Il modello client-server",
+      "sottotitolo": "Il client chiede, il server risponde",
+      "immagini": [
+        "docente-p47-client-server.png"
+      ],
+      "slide_versione_50": 9,
+      "slide_versione_51_prima_riduzione": 9,
+      "slide_versione_47_prima_eliminazioni": 9
+    },
+    {
+      "riferimenti": [
+        "5.1.2"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_precedente": null,
+      "pagine_riferimento_internet_docente": [
+        48
+      ],
+      "intervento": "conservata",
+      "slide": 10,
+      "titolo": "Gli ipertesti",
+      "sottotitolo": "Scegliere il percorso di lettura",
+      "immagini": [
+        "docente-p48-ipertesti.png"
+      ],
+      "slide_versione_50": 11,
+      "slide_versione_51_prima_riduzione": 11,
+      "slide_versione_47_prima_eliminazioni": 10
+    },
+    {
+      "riferimenti": [
+        "5.1.2"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_precedente": null,
+      "pagine_riferimento_internet_docente": [
+        50,
+        51
+      ],
+      "intervento": "conservata",
+      "slide": 11,
+      "titolo": "HTML",
+      "sottotitolo": "La struttura e il contenuto della pagina",
+      "immagini": [],
+      "slide_versione_50": 13,
+      "slide_versione_51_prima_riduzione": 13,
+      "slide_versione_47_prima_eliminazioni": 11
+    },
+    {
+      "riferimenti": [
+        "5.1.2"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_precedente": null,
+      "pagine_riferimento_internet_docente": [
+        51
+      ],
+      "intervento": "conservata",
+      "nota_adattamento": "Esempio didattico nuovo in testo Typst e codice modificabili; non è una schermata simulata di browser.",
+      "slide": 12,
+      "titolo": "Dal codice alla pagina",
+      "sottotitolo": "Il browser interpreta l’HTML",
+      "immagini": [],
+      "slide_versione_50": 14,
+      "slide_versione_51_prima_riduzione": 14,
+      "slide_versione_47_prima_eliminazioni": 12
+    },
+    {
+      "riferimenti": [
+        "5.1.2"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_precedente": null,
+      "pagine_riferimento_internet_docente": [
+        52,
+        53,
+        54
+      ],
+      "intervento": "Accorpate le precedenti 15 e 16: definizione generale degli URL e cenno alle maiuscole nel percorso; rimossi URI, tabella ed esempi dettagliati.",
+      "slide": 13,
+      "titolo": "Gli URL",
+      "sottotitolo": "Gli indirizzi delle risorse nel Web",
+      "immagini": [],
+      "slide_versione_50": 15,
+      "slide_versione_51_prima_riduzione": 15,
+      "slide_versione_47_prima_eliminazioni": 13
+    },
+    {
+      "riferimenti": [
+        "5.1.2"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_precedente": null,
+      "pagine_riferimento_internet_docente": [
+        55,
+        56
+      ],
+      "intervento": "conservata",
+      "nota_adattamento": "Completate le due pagine abbozzate con tre punti di base.",
+      "slide": 14,
+      "titolo": "Il browser",
+      "sottotitolo": "Il programma con cui navighiamo",
+      "immagini": [],
+      "slide_versione_50": 17,
+      "slide_versione_51_prima_riduzione": 17,
+      "slide_versione_47_prima_eliminazioni": 14
+    },
+    {
+      "titolo": "HTTP e HTTPS nel browser",
+      "sottotitolo": "Riconoscere la protezione della connessione",
+      "pagine_ebook": [
+        65
+      ],
+      "riferimenti": [
+        "5.2.3"
+      ],
+      "immagini": [
+        "https-lucchetto-firefox.png",
+        "http-barra-ritaglio.svg",
+        "http-barra-chromium.png"
+      ],
+      "slide": 15,
+      "slide_precedente": 27,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 29,
+      "slide_versione_precedente": 29,
+      "pagine_riferimento_internet_docente": [
+        58
+      ],
+      "nota_adattamento": "Approfondimento HTTPS già presente, ricollocato vicino a HTTP e browser.",
+      "slide_versione_50": 19,
+      "slide_versione_51_prima_riduzione": 19,
+      "slide_versione_47_prima_eliminazioni": 15
+    },
+    {
+      "titolo": "Perché HTTPS protegge i dati",
+      "sottotitolo": "La password è cifrata durante il tragitto",
+      "pagine_ebook": [
+        65
+      ],
+      "riferimenti": [
+        "5.2.3"
+      ],
+      "immagini": [],
+      "slide": 16,
+      "slide_precedente": 27,
+      "intervento": "conservata",
+      "schema_nativo": true,
+      "slide_precedente_revisione": 30,
+      "slide_versione_precedente": 30,
+      "pagine_riferimento_internet_docente": [
+        58
+      ],
+      "nota_adattamento": "Approfondimento HTTPS già presente, ricollocato vicino a HTTP e browser.",
+      "slide_versione_50": 20,
+      "slide_versione_51_prima_riduzione": 20,
+      "slide_versione_47_prima_eliminazioni": 16
+    },
+    {
+      "titolo": "Una password su HTTP",
+      "sottotitolo": "Il browser segnala il rischio",
+      "pagine_ebook": [
+        65
+      ],
+      "riferimenti": [
+        "5.2.3"
+      ],
+      "immagini": [
+        "http-accesso-firefox.png"
+      ],
+      "slide": 17,
+      "slide_precedente": 27,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 31,
+      "slide_versione_precedente": 31,
+      "pagine_riferimento_internet_docente": [
+        58
+      ],
+      "nota_adattamento": "Approfondimento HTTPS già presente, ricollocato vicino a HTTP e browser.",
+      "slide_versione_50": 21,
+      "slide_versione_51_prima_riduzione": 21,
+      "slide_versione_47_prima_eliminazioni": 17
+    },
+    {
+      "titolo": "Che cosa garantisce HTTPS",
+      "sottotitolo": "Connessione protetta e sito affidabile",
+      "pagine_ebook": [
+        65
+      ],
+      "riferimenti": [
+        "5.2.3"
+      ],
+      "immagini": [],
+      "slide": 18,
+      "slide_precedente": 27,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 32,
+      "slide_versione_precedente": 32,
+      "pagine_riferimento_internet_docente": [
+        58
+      ],
+      "nota_adattamento": "Approfondimento HTTPS già presente, ricollocato vicino a HTTP e browser.",
+      "slide_versione_50": 22,
+      "slide_versione_51_prima_riduzione": 22,
+      "slide_versione_47_prima_eliminazioni": 18
+    },
+    {
+      "riferimenti": [
+        "5.1.2"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_precedente": null,
+      "pagine_riferimento_internet_docente": [
+        60
+      ],
+      "intervento": "conservata",
+      "nota_adattamento": "Corretti il riferimento al salvataggio delle password e la rassicurazione assoluta sulla riservatezza.",
+      "slide": 19,
+      "titolo": "I cookie",
+      "sottotitolo": "Ricordare la sessione e le preferenze",
+      "immagini": [],
+      "slide_versione_50": 24,
+      "slide_versione_51_prima_riduzione": 23,
+      "slide_versione_47_prima_eliminazioni": 19
+    },
+    {
+      "titolo": "La VPN",
+      "sottotitolo": "Un collegamento privato attraverso Internet",
+      "pagine_ebook": [
+        62
+      ],
+      "riferimenti": [
+        "5.1.3"
+      ],
+      "immagini": [],
+      "slide": 20,
+      "slide_precedente": 15,
+      "intervento": "conservata",
+      "schema_nativo": true,
+      "slide_precedente_revisione": 14,
+      "slide_versione_precedente": 14,
+      "pagine_riferimento_internet_docente": [
+        62
+      ],
+      "nota_adattamento": "La spiegazione VPN e lo schema già presenti completano la copertina del docente; nessuna duplicazione.",
+      "slide_versione_50": 26,
+      "slide_versione_51_prima_riduzione": 25,
+      "slide_versione_47_prima_eliminazioni": 21
+    },
+    {
+      "titolo": "L’indirizzo e-mail",
+      "sottotitolo": "La casella del destinatario",
+      "pagine_ebook": [
+        61
+      ],
+      "riferimenti": [
+        "5.1.2"
+      ],
+      "immagini": [],
+      "slide": 21,
+      "slide_precedente": 10,
+      "intervento": "conservata",
+      "schema_nativo": true,
+      "slide_precedente_revisione": 10,
+      "slide_versione_precedente": 10,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_50": 30,
+      "slide_versione_51_prima_riduzione": 29,
+      "slide_versione_47_prima_eliminazioni": 25
+    },
+    {
+      "titolo": "La messaggistica istantanea",
+      "sottotitolo": "Messaggi, gruppi e file",
+      "pagine_ebook": [
+        61
+      ],
+      "riferimenti": [
+        "5.1.2"
+      ],
+      "immagini": [],
+      "slide": 22,
+      "slide_precedente": 11,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 11,
+      "slide_versione_precedente": 11,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_50": 31,
+      "slide_versione_51_prima_riduzione": 30,
+      "slide_versione_47_prima_eliminazioni": 26
+    },
+    {
+      "titolo": "La intranet",
+      "sottotitolo": "Una rete privata dell’organizzazione",
+      "pagine_ebook": [
+        62
+      ],
+      "riferimenti": [
+        "5.1.3"
+      ],
+      "immagini": [],
+      "slide": 23,
+      "slide_precedente": 13,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 13,
+      "slide_versione_precedente": 13,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_50": 33,
+      "slide_versione_51_prima_riduzione": 32,
+      "slide_versione_47_prima_eliminazioni": 28
+    },
+    {
+      "titolo": "La velocità di trasferimento",
+      "sottotitolo": "Quanti bit passano in un secondo",
+      "pagine_ebook": [
+        62
+      ],
+      "riferimenti": [
+        "5.1.4"
+      ],
+      "immagini": [],
+      "slide": 24,
+      "slide_precedente": 16,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 15,
+      "slide_versione_precedente": 15,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_50": 34,
+      "slide_versione_51_prima_riduzione": 33,
+      "slide_versione_47_prima_eliminazioni": 29
+    },
+    {
+      "titolo": "La velocità effettiva",
+      "sottotitolo": "Il collegamento può essere più o meno veloce",
+      "pagine_ebook": [
+        62,
+        64
+      ],
+      "riferimenti": [
+        "5.1.4",
+        "5.2.2"
+      ],
+      "immagini": [],
+      "slide": 25,
+      "slide_precedente": 17,
+      "intervento": "conservata",
+      "schema_nativo": true,
+      "slide_precedente_revisione": 16,
+      "slide_versione_precedente": 16,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_50": 35,
+      "slide_versione_51_prima_riduzione": 34,
+      "slide_versione_47_prima_eliminazioni": 30
+    },
+    {
+      "titolo": "Download e upload",
+      "sottotitolo": "Scaricare e caricare dati",
+      "pagine_ebook": [
+        62,
+        63
+      ],
+      "riferimenti": [
+        "5.1.5"
+      ],
+      "immagini": [],
+      "slide": 26,
+      "slide_precedente": 18,
+      "intervento": "conservata",
+      "schema_nativo": true,
+      "slide_precedente_revisione": 18,
+      "slide_versione_precedente": 18,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_50": 37,
+      "slide_versione_51_prima_riduzione": 35,
+      "slide_versione_47_prima_eliminazioni": 31
+    },
+    {
+      "riferimenti": [
+        "5.2.1"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_50": null,
+      "intervento": "mezzi trasmissivi dal PDF del docente",
+      "pagine_riferimento_internet_docente": [
+        11,
+        12
+      ],
+      "slide": 27,
+      "titolo": "I mezzi trasmissivi",
+      "sottotitolo": "Come sono collegati i dispositivi",
+      "immagini": [
+        "docente-p12-mezzi-1.png",
+        "docente-p12-mezzi-2.png"
+      ],
+      "slide_versione_51_prima_riduzione": 36,
+      "slide_versione_47_prima_eliminazioni": 32
+    },
+    {
+      "riferimenti": [
+        "5.2.1"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_50": null,
+      "intervento": "mezzi trasmissivi dal PDF del docente",
+      "pagine_riferimento_internet_docente": [
+        13
+      ],
+      "slide": 28,
+      "titolo": "Il doppino",
+      "sottotitolo": "Segnali elettrici nei fili di rame",
+      "immagini": [
+        "docente-p13-mezzi-1.png",
+        "docente-p13-mezzi-2.png"
+      ],
+      "slide_versione_51_prima_riduzione": 37,
+      "slide_versione_47_prima_eliminazioni": 33
+    },
+    {
+      "riferimenti": [
+        "5.2.1"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_50": null,
+      "intervento": "mezzi trasmissivi dal PDF del docente",
+      "pagine_riferimento_internet_docente": [
+        14
+      ],
+      "slide": 29,
+      "titolo": "La fibra ottica",
+      "sottotitolo": "Impulsi luminosi nelle fibre di vetro",
+      "immagini": [
+        "docente-p14-mezzi-1.png"
+      ],
+      "slide_versione_51_prima_riduzione": 38,
+      "slide_versione_47_prima_eliminazioni": 34
+    },
+    {
+      "riferimenti": [
+        "5.2.1"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_50": null,
+      "intervento": "mezzi trasmissivi dal PDF del docente",
+      "pagine_riferimento_internet_docente": [
+        15
+      ],
+      "slide": 30,
+      "titolo": "Il Wi-Fi",
+      "sottotitolo": "Onde radio tra il dispositivo e l’access point",
+      "immagini": [
+        "docente-p15-mezzi-1.png"
+      ],
+      "slide_versione_51_prima_riduzione": 39,
+      "slide_versione_47_prima_eliminazioni": 35
+    },
+    {
+      "riferimenti": [
+        "5.2.1"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_50": null,
+      "intervento": "mezzi trasmissivi dal PDF del docente",
+      "pagine_riferimento_internet_docente": [
+        16
+      ],
+      "slide": 31,
+      "titolo": "4G e 5G",
+      "sottotitolo": "Il collegamento alla rete cellulare",
+      "immagini": [
+        "docente-p16-mezzi-1.png"
+      ],
+      "slide_versione_51_prima_riduzione": 40,
+      "slide_versione_47_prima_eliminazioni": 36
+    },
+    {
+      "riferimenti": [
+        "5.2.1"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_50": null,
+      "intervento": "mezzi trasmissivi dal PDF del docente",
+      "pagine_riferimento_internet_docente": [
+        17
+      ],
+      "slide": 32,
+      "titolo": "Le soluzioni per la casa",
+      "sottotitolo": "FTTH, FTTC e ADSL",
+      "immagini": [
+        "docente-p17-mezzi-1.png"
+      ],
+      "slide_versione_51_prima_riduzione": 41,
+      "slide_versione_47_prima_eliminazioni": 37
+    },
+    {
+      "riferimenti": [
+        "5.2.1"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_50": null,
+      "intervento": "mezzi trasmissivi dal PDF del docente",
+      "pagine_riferimento_internet_docente": [
+        18,
+        19,
+        20
+      ],
+      "slide": 33,
+      "titolo": "I cavi sottomarini",
+      "sottotitolo": "La rete che collega i continenti",
+      "immagini": [
+        "docente-p18-mezzi-1.png"
+      ],
+      "slide_versione_51_prima_riduzione": 42,
+      "slide_versione_47_prima_eliminazioni": 38
+    },
+    {
+      "titolo": "Il provider Internet",
+      "sottotitolo": "La rete che ci collega alle altre reti",
+      "pagine_ebook": [
+        64
+      ],
+      "riferimenti": [
+        "5.2.2"
+      ],
+      "immagini": [],
+      "slide": 34,
+      "slide_precedente": 23,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 23,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_precedente": 23,
+      "slide_versione_50": 42,
+      "slide_versione_51_prima_riduzione": 43,
+      "slide_versione_47_prima_eliminazioni": 39
+    },
+    {
+      "titolo": "Scegliere un abbonamento",
+      "sottotitolo": "Velocità, quantità di dati e costo",
+      "pagine_ebook": [
+        64
+      ],
+      "riferimenti": [
+        "5.2.2"
+      ],
+      "immagini": [],
+      "slide": 35,
+      "slide_precedente": 24,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 24,
+      "slide_versione_precedente": 24,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_50": 43,
+      "slide_versione_51_prima_riduzione": 44,
+      "slide_versione_47_prima_eliminazioni": 40
+    },
+    {
+      "titolo": "Due esempi di abbonamento",
+      "sottotitolo": "Prezzo, dati inclusi e costi iniziali",
+      "pagine_ebook": [
+        64
+      ],
+      "riferimenti": [
+        "5.2.2"
+      ],
+      "immagini": [],
+      "slide": 36,
+      "slide_precedente": 24,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 25,
+      "slide_versione_precedente": 25,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_50": 44,
+      "slide_versione_51_prima_riduzione": 45,
+      "slide_versione_47_prima_eliminazioni": 41
+    },
+    {
+      "titolo": "Le icone della rete wireless",
+      "sottotitolo": "Riconoscere il collegamento Wi-Fi",
+      "pagine_ebook": [
+        65
+      ],
+      "riferimenti": [
+        "5.2.3"
+      ],
+      "immagini": [
+        "p66-04.jpeg"
+      ],
+      "slide": 37,
+      "slide_precedente": 25,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 26,
+      "slide_versione_precedente": 26,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_50": 45,
+      "slide_versione_51_prima_riduzione": 46,
+      "slide_versione_47_prima_eliminazioni": 42
+    },
+    {
+      "titolo": "Le reti disponibili",
+      "sottotitolo": "Aprire l’elenco in Windows 10",
+      "pagine_ebook": [
+        64,
+        65
+      ],
+      "riferimenti": [
+        "5.2.3"
+      ],
+      "immagini": [
+        "p66-01.jpeg"
+      ],
+      "slide": 38,
+      "slide_precedente": 26,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 27,
+      "slide_versione_precedente": 27,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_50": 46,
+      "slide_versione_51_prima_riduzione": 47,
+      "slide_versione_47_prima_eliminazioni": 43
+    },
+    {
+      "titolo": "Rete protetta e rete aperta",
+      "sottotitolo": "La password del Wi-Fi",
+      "pagine_ebook": [
+        65
+      ],
+      "riferimenti": [
+        "5.2.3"
+      ],
+      "immagini": [],
+      "slide": 39,
+      "slide_precedente": 27,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 28,
+      "slide_versione_precedente": 28,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_50": 47,
+      "slide_versione_51_prima_riduzione": 48,
+      "slide_versione_47_prima_eliminazioni": 44
+    },
+    {
+      "titolo": "Connettersi al Wi-Fi",
+      "sottotitolo": "Scegliere la rete",
+      "pagine_ebook": [
+        65
+      ],
+      "riferimenti": [
+        "5.2.4"
+      ],
+      "immagini": [
+        "p66-02.jpeg"
+      ],
+      "slide": 40,
+      "slide_precedente": 28,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 33,
+      "slide_versione_precedente": 33,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_50": 48,
+      "slide_versione_51_prima_riduzione": 49,
+      "slide_versione_47_prima_eliminazioni": 45
+    },
+    {
+      "titolo": "La password del Wi-Fi",
+      "sottotitolo": "Completare il collegamento",
+      "pagine_ebook": [
+        65
+      ],
+      "riferimenti": [
+        "5.2.4"
+      ],
+      "immagini": [
+        "p66-03.jpeg"
+      ],
+      "slide": 41,
+      "slide_precedente": 29,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 34,
+      "slide_versione_precedente": 34,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_50": 49,
+      "slide_versione_51_prima_riduzione": 50,
+      "slide_versione_47_prima_eliminazioni": 46
+    },
+    {
+      "titolo": "Il pulsante WPS del router",
+      "sottotitolo": "Collegare un dispositivo senza digitare la password",
+      "pagine_ebook": [
+        65
+      ],
+      "riferimenti": [
+        "5.2.4"
+      ],
+      "immagini": [
+        "router-wps-tplink.png",
+        "router-wps-dettaglio.svg",
+        "router-wps-tplink.png"
+      ],
+      "slide": 42,
+      "slide_precedente": 29,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 35,
+      "slide_versione_precedente": 35,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_50": 50,
+      "slide_versione_51_prima_riduzione": 51,
+      "slide_versione_47_prima_eliminazioni": 47
+    }
+  ],
+  "immagini": [
+    {
+      "file": "p61-01.jpeg",
+      "pagina_pdf": 61,
+      "pagina_stampata": 60,
+      "indice_immagine": 1,
+      "sha256": "f94372d42aea46bf3379bf1f6400216aa8bc47b08ef8918bb7a2849e2bee45b2",
+      "slide": []
+    },
+    {
+      "file": "p62-01.jpeg",
+      "pagina_pdf": 62,
+      "pagina_stampata": 61,
+      "indice_immagine": 1,
+      "sha256": "50031df0c95a816a9160cf29b09d0c2c65884a7607b6d0786057ed872aa413f5",
+      "slide": []
+    },
+    {
+      "file": "p64-02.jpeg",
+      "pagina_pdf": 64,
+      "pagina_stampata": 63,
+      "indice_immagine": 2,
+      "sha256": "c007557343e7d2127ee390305c3a3a37ea31b29c039ac9ef2d100facf87dbb2f",
+      "slide": []
+    },
+    {
+      "file": "p66-01.jpeg",
+      "pagina_pdf": 66,
+      "pagina_stampata": 65,
+      "indice_immagine": 1,
+      "sha256": "a4050a52d19d5f33d69a4a4f8a24b9524297bf74592167848c90bc1038dea609",
+      "slide": [
+        38
+      ]
+    },
+    {
+      "file": "p66-02.jpeg",
+      "pagina_pdf": 66,
+      "pagina_stampata": 65,
+      "indice_immagine": 2,
+      "sha256": "0e1e295e6767efd60368d51f22cebc2fbdee7ab660f5406e7842f93bb0bb2bcf",
+      "slide": [
+        40
+      ]
+    },
+    {
+      "file": "p66-03.jpeg",
+      "pagina_pdf": 66,
+      "pagina_stampata": 65,
+      "indice_immagine": 3,
+      "sha256": "cdfb5fc5bf79ca3f718e3fd6c3bb68208f4a5ddc3eecbaed65af46c6e964c597",
+      "slide": [
+        41
+      ]
+    },
+    {
+      "file": "p66-04.jpeg",
+      "pagina_pdf": 66,
+      "pagina_stampata": 65,
+      "indice_immagine": 4,
+      "sha256": "d4fa3aa5fce1b6eaf59fe75e04fa7feda07e83ef7fa9768fa774fc547230a571",
+      "slide": [
+        37
+      ]
+    },
+    {
+      "file": "https-lucchetto-firefox.png",
+      "autore": "Mozilla Support",
+      "url_fonte": "https://support.mozilla.org/it/kb/verificare-connessione-sito-web-sicura",
+      "url_immagine": "https://assets-prod.sumo.prod.webservices.mozgcp.net/media/uploads/gallery/images/2025-05-19-15-16-20-bc8e53.png",
+      "data_consultazione": "2026-11-30",
+      "sha256": "22745f67888a415e2cd8c95610cf4ae6ac45aa438efdb4295bcc3699cfd9e74f",
+      "slide": [
+        15
+      ]
+    },
+    {
+      "file": "http-accesso-firefox.png",
+      "autore": "Mozilla Support",
+      "url_fonte": "https://support.mozilla.org/it/kb/avviso-di-password-non-sicura-firefox",
+      "url_immagine": "https://assets-prod.sumo.prod.webservices.mozgcp.net/media/uploads/gallery/images/2026-03-24-09-30-23-4689b5.png",
+      "data_consultazione": "2026-11-30",
+      "sha256": "2a6eaced0be28f0b7f7456f550aca28d75f2f2c591c53d3f17dfc73138c7ec7f",
+      "slide": [
+        17
+      ]
+    },
+    {
+      "file": "http-barra-chromium.png",
+      "autore": "Chromium Blog / Google",
+      "url_fonte": "https://blog.chromium.org/2016/09/moving-towards-more-secure-web.html",
+      "url_immagine": "https://lh6.googleusercontent.com/wZUsRiCYxOJREstx8-OUXejHtKww8cEse5S17TYc3MRGR7ymFjRFP3Ti-78_mWBWuc6rNxP1FFszfPCbtpbckV3hdjt4LpPX-INun5B_9EuNLShSkijqWS8CvkWBjYRUrO7KPSy0",
+      "data_consultazione": "2026-11-30",
+      "sha256": "bc78f723233ef7f01b43b32b8ce6aa37f9e8b0c379af90e98af4475db4a67786",
+      "slide": [
+        15
+      ]
+    },
+    {
+      "file": "router-wps-tplink.png",
+      "autore": "TP-Link",
+      "url_fonte": "https://www.tp-link.com/us/document/109182/",
+      "url_immagine": "https://static.tp-link.com/upload/resource-section/image_20251028023358e.png",
+      "data_consultazione": "2026-11-30",
+      "sha256": "bdaf182fbec40ab0a332c63625d4ea2a04b41c025dc0d3a0a1d79073881e8c95",
+      "slide": [
+        42
+      ]
+    },
+    {
+      "file": "http-barra-ritaglio.svg",
+      "derivata_da": "http-barra-chromium.png",
+      "ritaglio_viewbox": [
+        700,
+        420,
+        800,
+        110
+      ],
+      "trattamento": "SVG di ritaglio: bitmap originale incorporata senza alterazioni; annotazioni native nel sorgente Typst.",
+      "sha256": "d6a72c2b7f4fcb0429bea55ff83ef838dddfa32bcb9bc6cc2ce70f372bd179f1",
+      "slide": [
+        15
+      ]
+    },
+    {
+      "file": "router-wps-dettaglio.svg",
+      "derivata_da": "router-wps-tplink.png",
+      "ritaglio_viewbox": [
+        200,
+        530,
+        220,
+        70
+      ],
+      "trattamento": "SVG di ritaglio: bitmap originale incorporata senza alterazioni; annotazioni native nel sorgente Typst.",
+      "sha256": "512d582a371df6542c5e3d1a2949336bbd5e810692d1d9116091445ae5b8393c",
+      "slide": [
+        42
+      ]
+    },
+    {
+      "file": "rete-web-dispositivi.png",
+      "autore": "Bekim Dauti / Packt",
+      "url_fonte": "https://subscription.packtpub.com/book/cloud_and_networking/9781838550912/1/ch01lvl1sec02/understanding-computer-networks",
+      "url_immagine": "https://static.packt-cdn.com/products/9781838550912/graphics/6a6e36d2-5892-425f-bfbc-c48d21d00476.png",
+      "licenza_crediti": "© Packt, Windows Server 2019 Administration Fundamentals, immagine originale",
+      "trattamento": "Immagine originale senza modifiche, mantenute le proporzioni.",
+      "data_consultazione": "2026-11-30",
+      "sha256": "2da1d40342bfa460ad0cd6b3d573c5095d4fd016b30e91855e3348dd939eaaa7",
+      "slide": [
+        2
+      ]
+    },
+    {
+      "file": "lan-casa-web.png",
+      "autore": "Sceeegt / Wikimedia Commons",
+      "url_fonte": "https://commons.wikimedia.org/wiki/File:Home_LAN_local_area_network_example_diagram.png",
+      "url_immagine": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Home_LAN_local_area_network_example_diagram.png",
+      "licenza_crediti": "CC0 1.0",
+      "trattamento": "Immagine originale senza modifiche, mantenute le proporzioni.",
+      "data_consultazione": "2026-11-30",
+      "sha256": "f2d5843b51aeebb9f590a990416cdc1ffdf1f7c1fb48fcfada86fe53558464ba",
+      "slide": []
+    },
+    {
+      "file": "wlan-web-tplink.png",
+      "autore": "TP-Link",
+      "url_fonte": "https://www.tp-link.com/uk/document/111901/?app=tether",
+      "url_immagine": "https://static.tp-link.com/upload/resource-section/image_20251208050147v.png",
+      "licenza_crediti": "© TP-Link, Access Point Mode, immagine originale",
+      "trattamento": "Immagine originale senza modifiche, mantenute le proporzioni.",
+      "data_consultazione": "2026-11-30",
+      "sha256": "2e24c36cc27da9c1b8819603da41a44b31e0a64dbf17b0c82bc2cabfd2683824",
+      "slide": []
+    },
+    {
+      "file": "client-server-web.svg",
+      "autore": "Lubaochuan / Wikimedia Commons",
+      "url_fonte": "https://commons.wikimedia.org/wiki/File:Client-server_model.svg",
+      "url_immagine": "https://upload.wikimedia.org/wikipedia/commons/6/69/Client-server_model.svg",
+      "licenza_crediti": "CC BY-SA 4.0; Lubaochuan / Wikimedia Commons. Risorsa storica non usata nelle slide correnti.",
+      "trattamento": "Normalizzata soltanto la riga vuota finale del file SVG; grafica e proporzioni invariate. Risorsa storica non usata nelle slide correnti.",
+      "data_consultazione": "2026-11-30",
+      "sha256": "68ee6149e062a806961e698af3589a3a0e877dcc13dc3a423885d88bf8d88f53",
+      "slide": [],
+      "sha256_originale": "13f6c8047ffdcd93775ba8d4368b60cac38954d8854f1b76a6d24f8927867721"
+    },
+    {
+      "file": "internet-web-wan.png",
+      "autore": "Cloudflare",
+      "url_fonte": "https://www.cloudflare.com/learning/network-layer/what-is-a-wan/",
+      "url_immagine": "https://images.ctfassets.net/slt3lc6tev37/6ARE3uWw7nvYn4VhyNh1Z6/d92a3e1bfa0878adb6c93ac91b12b98f/what_is_WAN_wide_area_network.png",
+      "licenza_crediti": "© Cloudflare, immagine originale",
+      "trattamento": "Immagine originale senza modifiche, mantenute le proporzioni.",
+      "data_consultazione": "2026-11-30",
+      "sha256": "d17dd8da8c0c87aad046082ce03770d4fc33c7b288dd80dc803180705cacc412",
+      "slide": []
+    },
+    {
+      "file": "docente-p43-prima-pagina-web.png",
+      "fonte": "Internet.pdf del docente",
+      "pagina_pdf": 43,
+      "indice_immagine": 1,
+      "provenienza_originale": "Grafica già incorporata nel materiale fornito dal docente; autore della grafica non indicato nel PDF.",
+      "trattamento": "Immagine estratta senza ridisegno o alterazioni.",
+      "sha256": "ab15701304eb011083ab04a852ea9799201751ba0b99e698d9628d9db03b2e01",
+      "slide": [
+        8
+      ]
+    },
+    {
+      "file": "docente-p47-client-server.png",
+      "fonte": "Internet.pdf del docente",
+      "pagina_pdf": 47,
+      "indice_immagine": 1,
+      "provenienza_originale": "Grafica già incorporata nel materiale fornito dal docente; autore della grafica non indicato nel PDF.",
+      "trattamento": "Immagine originale estratta con la maschera alpha del PDF, senza ridisegno o alterazioni.",
+      "sha256": "92a21c00dfcf5b67515b1d5b3d4f1ba14ec13326d9be654e76c3cc02721e5272",
+      "slide": [
+        9
+      ],
+      "xref_pdf": 391,
+      "smask_pdf": 393
+    },
+    {
+      "file": "docente-p48-ipertesti.png",
+      "fonte": "Internet.pdf del docente",
+      "pagina_pdf": 48,
+      "indice_immagine": 1,
+      "provenienza_originale": "Grafica già incorporata nel materiale fornito dal docente; autore della grafica non indicato nel PDF.",
+      "trattamento": "Immagine estratta senza ridisegno o alterazioni.",
+      "sha256": "e9dc37f2c963bbb347f56522745326d6511176cd96a2c4084750c63356712c56",
+      "slide": [
+        10
+      ]
+    },
+    {
+      "file": "docente-p12-mezzi-1.png",
+      "fonte": "Internet.pdf del docente",
+      "pagina_pdf": 12,
+      "indice_immagine": 1,
+      "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
+      "sha256": "7ee4e9c49100008a2350888cb1cdab7f7348f343c85efccab58f9b19fb999a98",
+      "slide": [
+        27
+      ]
+    },
+    {
+      "file": "docente-p12-mezzi-2.png",
+      "fonte": "Internet.pdf del docente",
+      "pagina_pdf": 12,
+      "indice_immagine": 2,
+      "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
+      "sha256": "eeca0b9087fe75ea51a68dfa9226dd79f9bc0e4501d55a0a24c48cafb655657f",
+      "slide": [
+        27
+      ]
+    },
+    {
+      "file": "docente-p13-mezzi-1.png",
+      "fonte": "Internet.pdf del docente",
+      "pagina_pdf": 13,
+      "indice_immagine": 1,
+      "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
+      "sha256": "f40e8c7e43020684090f0841b844ed6a16a1fefbacb1e3e3f5c335f170a47347",
+      "slide": [
+        28
+      ]
+    },
+    {
+      "file": "docente-p13-mezzi-2.png",
+      "fonte": "Internet.pdf del docente",
+      "pagina_pdf": 13,
+      "indice_immagine": 2,
+      "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
+      "sha256": "1db9e43ef3d4b4bbcb702014be488cd057ef43620604b3b322c330b2dd29da0d",
+      "slide": [
+        28
+      ]
+    },
+    {
+      "file": "docente-p14-mezzi-1.png",
+      "fonte": "Internet.pdf del docente",
+      "pagina_pdf": 14,
+      "indice_immagine": 1,
+      "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
+      "sha256": "0583cd7807368262f4e631649ec6b0ca26c552efa3d8fc9ca173a4629c465303",
+      "slide": [
+        29
+      ]
+    },
+    {
+      "file": "docente-p15-mezzi-1.png",
+      "fonte": "Internet.pdf del docente",
+      "pagina_pdf": 15,
+      "indice_immagine": 1,
+      "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
+      "sha256": "d96083d8a5b27b55402dd6183db3c8126392a0389f21a0f94a4fe0fcdf6de9c2",
+      "slide": [
+        4,
+        30
+      ]
+    },
+    {
+      "file": "docente-p16-mezzi-1.png",
+      "fonte": "Internet.pdf del docente",
+      "pagina_pdf": 16,
+      "indice_immagine": 1,
+      "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
+      "sha256": "cc041f33c9f6e0d86cd4b7fc4c92c55c5f13547966ebe15b773d55dd2b805c2c",
+      "slide": [
+        31
+      ]
+    },
+    {
+      "file": "docente-p17-mezzi-1.png",
+      "fonte": "Internet.pdf del docente",
+      "pagina_pdf": 17,
+      "indice_immagine": 1,
+      "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
+      "sha256": "ffab9d678f723f0dd7a1da2949172dd982f1616d70b8422618aa73fdd5be822e",
+      "slide": [
+        32
+      ]
+    },
+    {
+      "file": "docente-p18-mezzi-1.png",
+      "fonte": "Internet.pdf del docente",
+      "pagina_pdf": 18,
+      "indice_immagine": 1,
+      "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
+      "sha256": "f863239ce2ff0dc614a686686d1a0b9e30580bda62caecf5e67b60b078e2f384",
+      "slide": [
+        33
+      ]
+    },
+    {
+      "file": "classificazione-reti-ipcisco.jpg",
+      "autore": "IPCisco",
+      "url_fonte": "https://ipcisco.com/lesson/types-of-networks/",
+      "url_immagine": "https://ipcisco.com/wp-content/uploads/2022/03/pan-vs-lan-vs-man-vs-wan-comparison-ipcisco.jpg",
+      "licenza_crediti": "© IPCisco.com; credito riportato nelle slide.",
+      "trattamento": "File JPEG originale intatto. Le quattro sole illustrazioni sono mostrate tramite viewport SVG; titoli e descrizioni sono testo Typst modificabile in italiano.",
+      "data_consultazione": "2026-11-30",
+      "sha256": "a599878100109af661e289cdb3488937612f711d0572e07f2c5e5a9d9238ebf4",
+      "slide": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "file": "classificazione-pan.svg",
+      "fonte": "classificazione-reti-ipcisco.jpg",
+      "autore": "IPCisco",
+      "url_fonte": "https://ipcisco.com/lesson/types-of-networks/",
+      "trattamento": "Viewport SVG che incorpora tutti i byte del JPEG originale, senza ridisegno o deformazioni.",
+      "viewBox": [
+        23,
+        140,
+        351,
+        435
+      ],
+      "dimensioni_originale": [
+        1536,
+        1024
+      ],
+      "sha256": "a5de68cc5dd729164e6755e27ca2a3245ee1c92a091781ec6bcfabb5e3bf0562",
+      "slide": [
+        3
+      ]
+    },
+    {
+      "file": "classificazione-lan.svg",
+      "fonte": "classificazione-reti-ipcisco.jpg",
+      "autore": "IPCisco",
+      "url_fonte": "https://ipcisco.com/lesson/types-of-networks/",
+      "trattamento": "Viewport SVG che incorpora tutti i byte del JPEG originale, senza ridisegno o deformazioni.",
+      "viewBox": [
+        399,
+        140,
+        343,
+        435
+      ],
+      "dimensioni_originale": [
+        1536,
+        1024
+      ],
+      "sha256": "50b6c4e4d2efbaf33eddfc2b5aef5fc112e8d258784387fc8ed97213b6da0b53",
+      "slide": [
+        3,
+        4
+      ]
+    },
+    {
+      "file": "classificazione-man.svg",
+      "fonte": "classificazione-reti-ipcisco.jpg",
+      "autore": "IPCisco",
+      "url_fonte": "https://ipcisco.com/lesson/types-of-networks/",
+      "trattamento": "Viewport SVG che incorpora tutti i byte del JPEG originale, senza ridisegno o deformazioni.",
+      "viewBox": [
+        768,
+        140,
+        350,
+        435
+      ],
+      "dimensioni_originale": [
+        1536,
+        1024
+      ],
+      "sha256": "1d77271e94bc1957ad263394c64dac1818ed44f35308042fc9935e20b0ee293e",
+      "slide": [
+        3
+      ]
+    },
+    {
+      "file": "classificazione-wan.svg",
+      "fonte": "classificazione-reti-ipcisco.jpg",
+      "autore": "IPCisco",
+      "url_fonte": "https://ipcisco.com/lesson/types-of-networks/",
+      "trattamento": "Viewport SVG che incorpora tutti i byte del JPEG originale, senza ridisegno o deformazioni.",
+      "viewBox": [
+        1144,
+        140,
+        368,
+        435
+      ],
+      "dimensioni_originale": [
+        1536,
+        1024
+      ],
+      "sha256": "52bd3d32cad54086aaccf7a48c2e56ec2f62d52d17e6d29f40001d7dfeccbafd",
+      "slide": [
+        3,
+        5
+      ]
+    }
+  ],
+  "revisione": "Eliminate le precedenti slide 20 (DNS), 22 (motori di ricerca), 23 (cloud), 24 (posta elettronica) e 27 (VoIP) dalla versione di 47 pagine. Totale: 42 slide.",
+  "slide_rimosse": [
+    {
+      "slide_precedente": 14,
+      "titolo": "La extranet",
+      "motivo": "Richiesta esplicita del docente"
+    }
+  ],
+  "verifica": {
+    "slide": 42,
+    "formato_pt": [
+      960,
+      540
+    ],
+    "contatori": "1–42",
+    "testo_fuori_pagina": [],
+    "typst": "0.15.1",
+    "pagine_conservate_identiche_senza_contatore": [
+      {
+        "corrente": 1,
+        "precedente": 1
+      },
+      {
+        "corrente": 2,
+        "precedente": 2
+      },
+      {
+        "corrente": 3,
+        "precedente": 3
+      },
+      {
+        "corrente": 4,
+        "precedente": 4
+      },
+      {
+        "corrente": 5,
+        "precedente": 5
+      },
+      {
+        "corrente": 6,
+        "precedente": 6
+      },
+      {
+        "corrente": 7,
+        "precedente": 7
+      },
+      {
+        "corrente": 8,
+        "precedente": 8
+      },
+      {
+        "corrente": 9,
+        "precedente": 9
+      },
+      {
+        "corrente": 10,
+        "precedente": 10
+      },
+      {
+        "corrente": 11,
+        "precedente": 11
+      },
+      {
+        "corrente": 12,
+        "precedente": 12
+      },
+      {
+        "corrente": 13,
+        "precedente": 13
+      },
+      {
+        "corrente": 14,
+        "precedente": 14
+      },
+      {
+        "corrente": 15,
+        "precedente": 15
+      },
+      {
+        "corrente": 16,
+        "precedente": 16
+      },
+      {
+        "corrente": 17,
+        "precedente": 17
+      },
+      {
+        "corrente": 18,
+        "precedente": 18
+      },
+      {
+        "corrente": 19,
+        "precedente": 19
+      },
+      {
+        "corrente": 20,
+        "precedente": 21
+      },
+      {
+        "corrente": 21,
+        "precedente": 25
+      },
+      {
+        "corrente": 22,
+        "precedente": 26
+      },
+      {
+        "corrente": 23,
+        "precedente": 28
+      },
+      {
+        "corrente": 24,
+        "precedente": 29
+      },
+      {
+        "corrente": 25,
+        "precedente": 30
+      },
+      {
+        "corrente": 26,
+        "precedente": 31
+      },
+      {
+        "corrente": 27,
+        "precedente": 32
+      },
+      {
+        "corrente": 28,
+        "precedente": 33
+      },
+      {
+        "corrente": 29,
+        "precedente": 34
+      },
+      {
+        "corrente": 30,
+        "precedente": 35
+      },
+      {
+        "corrente": 31,
+        "precedente": 36
+      },
+      {
+        "corrente": 32,
+        "precedente": 37
+      },
+      {
+        "corrente": 33,
+        "precedente": 38
+      },
+      {
+        "corrente": 34,
+        "precedente": 39
+      },
+      {
+        "corrente": 35,
+        "precedente": 40
+      },
+      {
+        "corrente": 36,
+        "precedente": 41
+      },
+      {
+        "corrente": 37,
+        "precedente": 42
+      },
+      {
+        "corrente": 38,
+        "precedente": 43
+      },
+      {
+        "corrente": 39,
+        "precedente": 44
+      },
+      {
+        "corrente": 40,
+        "precedente": 45
+      },
+      {
+        "corrente": 41,
+        "precedente": 46
+      },
+      {
+        "corrente": 42,
+        "precedente": 47
+      }
+    ],
+    "nuovo_blocco_mezzi": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "cache_eliminata": true,
+    "cavi_sottomarini": {
+      "pagina": 33,
+      "numero_pagine": 1,
+      "link_pdf_verificato": "https://map.kmcd.dev/"
+    },
+    "fonte_docente_invariata": true,
+    "revisione_classificazione": {
+      "pagine_modificate": [
+        3,
+        4,
+        5
+      ],
+      "pagine_interamente_identiche": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "controllo_visivo": [
+        3,
+        4,
+        5
+      ],
+      "immagini_e_fonte_docente_hash_verificati": true,
+      "titolo_comune_pagine": [
+        3,
+        4,
+        5
+      ]
+    },
+    "revisione_www": {
+      "pagine_modificate": [
+        6,
+        7,
+        8
+      ],
+      "pagine_interamente_identiche": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "pagina_spostata_identica_senza_contatore": {
+        "corrente": 8,
+        "precedente": 7
+      },
+      "controllo_visivo": [
+        6,
+        7,
+        8
+      ],
+      "definizione_e_quattro_punti_integrali": true,
+      "solo_titolo_slide_6": true,
+      "testo_fuori_pagina": []
+    },
+    "riduzione_url": {
+      "pagine": 47,
+      "pagine_precedenti_eliminate": [
+        10,
+        12,
+        18
+      ],
+      "accorpate_precedenti": [
+        15,
+        16
+      ],
+      "pagina_url_corrente": 13,
+      "pagine_conservate_identiche_senza_contatore": 46,
+      "uri_assente": true,
+      "controllo_visivo": [
+        13
+      ]
+    },
+    "riduzione_42": {
+      "pagine_precedenti_eliminate": [
+        20,
+        22,
+        23,
+        24,
+        27
+      ],
+      "pagine_totali": 42,
+      "pagine_conservate_identiche_senza_contatore": 42,
+      "mappatura_titoli_immagini": "verificata",
+      "contatori": "1–42",
+      "alias_pdf_identici": true,
+      "controllo_visivo": [
+        20,
+        23
+      ]
+    }
+  },
+  "riferimento_docente": {
+    "file": "Internet.pdf",
+    "percorso": "/Users/federicomazzini/Documents/scuola/Materiali miei/internet/Internet.pdf",
+    "sha256": "c9a22569cea7577aa27a6e6f94905bba827043e84722eb78faeaf211520b5ec2",
+    "uso": "Intera parte client-server e World Wide Web (pp. 41–60) integrata nel racconto, con completamento essenziale delle pagine abbozzate DNS, VPN, motori di ricerca e cloud (pp. 61–65). Le copertine di raccordo non sono duplicate. Sostituzione esplicita delle parti sui mezzi trasmissivi con le pp. 11–20 della fonte; cavi sottomarini condensati in una sola pagina.",
+    "pagine": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65
+    ],
+    "esclusioni": "Non importate le sezioni precedenti su commutazione, IP e stack TCP/IP; conservato l’uso selettivo già autorizzato per reti e mezzi trasmissivi."
+  },
+  "storico_revisioni": [
+    {
+      "data": "2026-11-30",
+      "eliminate": [
+        {
+          "slide_nella_versione_precedente": 3,
+          "titolo": "Condividere le risorse"
+        }
+      ],
+      "divisioni": [
+        {
+          "slide_precedente": 4,
+          "slide_correnti": [
+            3,
+            4
+          ],
+          "argomenti": [
+            "LAN",
+            "WLAN"
+          ]
+        }
+      ],
+      "copertina": "Senza immagine",
+      "immagini_web": {
+        "2": [
+          "rete-web-dispositivi.png"
+        ],
+        "3": [
+          "lan-casa-web.png"
+        ],
+        "4": [
+          "wlan-web-tplink.png"
+        ],
+        "5": [
+          "client-server-web.svg"
+        ],
+        "6": [
+          "internet-web-wan.png"
+        ]
+      }
+    },
+    {
+      "versione_di_partenza": 50,
+      "rimosse": [
+        23
+      ],
+      "sostituite": [
+        36,
+        38,
+        39,
+        40,
+        41
+      ],
+      "spostata": {
+        "precedente": 37,
+        "corrente": 35
+      },
+      "nuovo_blocco": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "fonte": "Internet.pdf, pp. 11–20",
+      "cavi_sottomarini": "Unica slide 42, riassunto delle pp. 18–20 con immagine di p. 18 e link alla mappa della fonte."
+    },
+    {
+      "data": "2026-11-30",
+      "versione_di_partenza": 51,
+      "slide_modificate": [
+        3,
+        4,
+        5
+      ],
+      "pagine_totali": 51,
+      "richiesta": "Immagini simili alle quattro del riferimento allegato, limitando l’intervento alle slide 3, 4 e 5.",
+      "risultato": {
+        "3": "Confronto PAN/LAN/MAN/WAN con quattro illustrazioni e descrizioni in italiano.",
+        "4": "LAN e WLAN con esempi Ethernet e Wi-Fi.",
+        "5": "MAN, WAN e Internet come rete di reti."
+      },
+      "titoli": "Titolo comune “Classificazione delle reti” per le pagine 3–5; “LAN e WLAN” e “MAN, WAN e Internet” diventano sottotitoli per richiesta annotata del docente."
+    },
+    {
+      "data": "2026-11-30",
+      "versione_di_partenza": 51,
+      "slide_modificate": [
+        6,
+        7,
+        8
+      ],
+      "pagine_totali": 51,
+      "richiesta": "Slide 6 con solo titolo centrale; successiva con definizione esatta e contenuto della precedente slide 8.",
+      "riordino": {
+        "7": "Definizione e quattro punti della precedente 8",
+        "8": "La nascita del Web, precedente 7 conservata"
+      }
+    },
+    {
+      "data": "2026-11-30",
+      "versione_di_partenza": 51,
+      "eliminate": [
+        {
+          "slide_precedente": 10,
+          "titolo": "Aprire una pagina Web"
+        },
+        {
+          "slide_precedente": 12,
+          "titolo": "Dove può portare un link?"
+        },
+        {
+          "slide_precedente": 18,
+          "titolo": "HTTP e la memoria delle richieste"
+        }
+      ],
+      "accorpate": {
+        "precedenti": [
+          15,
+          16
+        ],
+        "corrente": 13,
+        "titolo": "Gli URL"
+      },
+      "pagine_totali": 47,
+      "mappa_numerazione": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "11": 10,
+        "13": 11,
+        "14": 12,
+        "15": 13,
+        "17": 14,
+        "19": 15,
+        "20": 16,
+        "21": 17,
+        "22": 18,
+        "23": 19,
+        "24": 20,
+        "25": 21,
+        "26": 22,
+        "27": 23,
+        "28": 24,
+        "29": 25,
+        "30": 26,
+        "31": 27,
+        "32": 28,
+        "33": 29,
+        "34": 30,
+        "35": 31,
+        "36": 32,
+        "37": 33,
+        "38": 34,
+        "39": 35,
+        "40": 36,
+        "41": 37,
+        "42": 38,
+        "43": 39,
+        "44": 40,
+        "45": 41,
+        "46": 42,
+        "47": 43,
+        "48": 44,
+        "49": 45,
+        "50": 46,
+        "51": 47
+      }
+    },
+    {
+      "data": "2026-11-30",
+      "versione_di_partenza": 47,
+      "eliminate": [
+        {
+          "slide_precedente": 20,
+          "titolo": "Il DNS"
+        },
+        {
+          "slide_precedente": 22,
+          "titolo": "I motori di ricerca"
+        },
+        {
+          "slide_precedente": 23,
+          "titolo": "Il cloud"
+        },
+        {
+          "slide_precedente": 24,
+          "titolo": "La posta elettronica"
+        },
+        {
+          "slide_precedente": 27,
+          "titolo": "Il VoIP"
+        }
+      ],
+      "pagine_totali": 42,
+      "mappa_numerazione": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14,
+        "15": 15,
+        "16": 16,
+        "17": 17,
+        "18": 18,
+        "19": 19,
+        "21": 20,
+        "25": 21,
+        "26": 22,
+        "28": 23,
+        "29": 24,
+        "30": 25,
+        "31": 26,
+        "32": 27,
+        "33": 28,
+        "34": 29,
+        "35": 30,
+        "36": 31,
+        "37": 32,
+        "38": 33,
+        "39": 34,
+        "40": 35,
+        "41": 36,
+        "42": 37,
+        "43": 38,
+        "44": 39,
+        "45": 40,
+        "46": 41,
+        "47": 42
+      }
+    }
+  ]
+}

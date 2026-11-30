@@ -5,8 +5,15 @@ cd "$(dirname "${BASH_SOURCE[0]}")/.."
 build_dir=$(mktemp -d)
 trap 'rm -rf "$build_dir"' EXIT
 
+# Pubblica soltanto i cinque capitoli numerati; gli originali restano archiviati.
+sources=(src/[1-5]\ -\ *.typ)
+if [[ "${#sources[@]}" -ne 5 ]]; then
+  printf 'Sono attesi cinque capitoli numerati in src/.\n' >&2
+  exit 1
+fi
+
 count=0
-for source in src/*.typ; do
+for source in "${sources[@]}"; do
   [[ -f "$source" ]] || continue
   name=${source##*/}
   output=${name%.typ}.pdf
@@ -21,11 +28,14 @@ if [[ "$count" -eq 0 ]]; then
   exit 1
 fi
 
-# Mantiene il vecchio link del modulo 2 con lo stesso PDF e un solo sorgente.
-cp "$build_dir/2 - Desktop, icone e applicazioni.pdf" "$build_dir/2_desktop_icone_impostazioni.pdf"
 python3 scripts/build_index.py "$build_dir"
 touch "$build_dir/.nojekyll"
 mkdir -p dist
 # Aggiorna gli output solo dopo che tutti i PDF sono stati compilati.
+# Rimuove anche PDF obsoleti e copie alias lasciati dalle build precedenti.
+for old_pdf in dist/*.pdf; do
+  [[ -f "$old_pdf" ]] || continue
+  rm -- "$old_pdf"
+done
 cp "$build_dir/"*.pdf "$build_dir/index.html" "$build_dir/.nojekyll" dist/
 printf 'Compilati %s PDF in dist/.\n' "$count"

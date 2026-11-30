@@ -4,11 +4,11 @@
 
 - Mantieni `README.md` con i soli link alle presentazioni pubblicate, ai relativi sorgenti in `src/`, all’indice dei PDF, al pool di domande e agli script dei quiz. Inserisci qui le istruzioni operative e le note tecniche.
 - Ogni presentazione ha un unico sorgente `.typ` in `src/`. Le risorse grafiche sono in `assets/` e i percorsi nei sorgenti partono da `../assets/`. Compila con `--root .` dalla radice del repository.
-- Conserva `src/originali mie.typ` come versione integrale delle slide del docente; modificala solo su richiesta esplicita. Non alterare i PDF di origine in `mie_slide/`.
-- Per `src/1_computer_dispositivi.typ`, segui la sezione 1 del file locale `syllabus.pdf`, mantenendo la selezione dei riferimenti riportati sotto; su richiesta del docente sono escluse le precedenti slide 47–52 su avvio e spegnimento (1.4.1 e 1.4.2). Su richiesta esplicita del docente, includi anche le slide 13, 14, 16, 17 e 42 di **originali mie**, negli stessi punti della sequenza degli argomenti.
+- Conserva `src/originali mie.typ` come versione integrale delle slide del docente; modificala solo su richiesta esplicita. Su richiesta esplicita del docente, non consultare né modificare alcun file in `mie_slide/` e non usarlo come fonte per le nuove presentazioni.
+- Per `src/1 - Computer e dispositivi.typ`, segui la sezione 1 del file locale `syllabus.pdf`, mantenendo la selezione dei riferimenti riportati sotto; su richiesta del docente sono escluse le precedenti slide 47–52 su avvio e spegnimento (1.4.1 e 1.4.2). Su richiesta esplicita del docente, includi anche le slide 13, 14, 16, 17 e 42 di **originali mie**, negli stessi punti della sequenza degli argomenti.
 - Mantieni formato 960 × 540 punti, Libertinus Serif, titoli rossi `#c00000`, impaginazione, immagini e stile narrativo del docente. I testi devono restare modificabili in Typst.
 - Quando modifichi le slide, compila con Typst 0.15.1 tramite `bash scripts/build.sh`, controlla visivamente le pagine modificate e verifica conteggio, numerazione, testi e assenza di sovrapposizioni o contenuti fuori pagina.
-- Non versionare `dist/`: contiene PDF e indice generati. La build compila tutti i sorgenti `.typ` di `src/`.
+- Non versionare `dist/`: contiene PDF e indice generati. Su richiesta del docente, la build compila e pubblica soltanto i cinque capitoli `src/1 - *.typ`–`src/5 - *.typ`; esclude `originali mie.typ` e rimuove i PDF obsoleti e le copie alias. I PDF correnti hanno gli stessi nomi dei sorgenti.
 - Mantieni stabili i nomi dei PDF e i link pubblici. Se aggiungi una presentazione, aggiorna i link nel README e, se serve, il titolo in `scripts/build_index.py`.
 - Per pubblicare i PDF, usa `[pdf]` nel messaggio dell’ultimo commit del push su `main`. Per modifiche alle sole istruzioni o alla documentazione non è necessaria una nuova pubblicazione dei PDF.
 - Dopo un push che pubblica PDF, verifica l’esito dell’Action e l’accessibilità dei file su GitHub Pages.
@@ -17,15 +17,16 @@
 
 ## Presentazioni Typst
 
-Sono disponibili cinque presentazioni, ciascuna con un unico sorgente Typst:
+Sono disponibili sei presentazioni, ciascuna con un unico sorgente Typst:
 
 | Versione | Sorgente | PDF | Contenuto |
 | --- | --- | --- | --- |
-| Originali mie | `src/originali mie.typ` | `dist/originali mie.pdf` | Tutte le 49 slide della prima conversione |
-| 1. Computer e dispositivi | `src/1_computer_dispositivi.typ` | `dist/1_computer_dispositivi.pdf` | 46 slide: 31 riprese dalle originali e 15 nuove |
+| 5 - Reti | `src/5 - Reti.typ` | `dist/5 - Reti.pdf` | 42 slide: selezione corrente del docente |
+| Originali mie | `src/originali mie.typ` | Non compilato né pubblicato dalla build corrente | Tutte le 49 slide della prima conversione |
+| 1. Computer e dispositivi | `src/1 - Computer e dispositivi.typ` | `dist/1 - Computer e dispositivi.pdf` | 46 slide: 31 riprese dalle originali e 15 nuove |
 | 2 - Desktop, icone e applicazioni | `src/2 - Desktop, icone e applicazioni.typ` | `dist/2 - Desktop, icone e applicazioni.pdf` | 32 slide, materiale del docente integrato nella selezione dall’ebook |
 | 3 - Testi e stampe | `src/3 - Testi e stampe.typ` | `dist/3 - Testi e stampe.pdf` | 18 slide, selezione del capitolo 3 dell’ebook |
-| 4. Gestione di file | `src/4_gestione_file.typ` | `dist/4_gestione_file.pdf` | 32 slide: 23 del docente e 9 integrazioni dall’ebook |
+| 4. Gestione di file | `src/4 - Gestione file.typ` | `dist/4 - Gestione file.pdf` | 32 slide: 23 del docente e 9 integrazioni dall’ebook |
 
 La presentazione iniziale, prima chiamata `presentazione`, è stata rinominata **originali mie**. Il PDF è stato rinominato senza modificarne il contenuto. Raccoglie i tre materiali originali in questo ordine:
 
@@ -51,7 +52,7 @@ bash scripts/build.sh
 Per ricompilare automaticamente durante le modifiche:
 
 ```sh
-typst watch --root . src/1_computer_dispositivi.typ dist/1_computer_dispositivi.pdf
+typst watch --root . src/1 - Computer e dispositivi.typ dist/1_computer_dispositivi.pdf
 ```
 
 Compilato con Typst 0.15.1. Verificate tutte le 49 pagine, la presenza integrale delle 582 righe di testo estratte dagli originali, l'assenza di testo fuori pagina e il collegamento al video nella slide sulla composizione della CPU. Il carattere Libertinus Serif è incorporato nel PDF.
@@ -229,7 +230,7 @@ Compilazione tramite `bash scripts/build.sh` con Typst 0.15.1. Controllare forma
 
 ## 4. Gestione di file: integrazione del capitolo 4
 
-Su richiesta esplicita del docente, estendere la presentazione esistente senza sostituirla: mantenere integralmente tutte le 23 slide, incluse teoria, esempi e schemi, nello stesso ordine relativo. Le aggiunte vanno dopo le spiegazioni del docente nei punti affini. Sorgente e PDF restano `src/4_gestione_file.typ` e `dist/4_gestione_file.pdf`, con link pubblico stabile.
+Su richiesta esplicita del docente, estendere la presentazione esistente senza sostituirla: mantenere integralmente tutte le 23 slide, incluse teoria, esempi e schemi, nello stesso ordine relativo. Le aggiunte vanno dopo le spiegazioni del docente nei punti affini. Sorgente e PDF restano `src/4 - Gestione file.typ` e `dist/4_gestione_file.pdf`, con link pubblico stabile.
 
 La versione integrata contiene 32 slide: 23 originali e 9 nuove, con 6 immagini estratte dall’ebook. Le integrazioni sono icone e anteprime, apertura e navigazione, visualizzazioni, nomi significativi, creazione cartelle, ricerca da Start, ricerca e filtri in Esplora file, caratteri jolly e file recenti. Non duplicare proprietà, selezione, ordinamento, copia e spostamento, cestino, supporti, unità di misura, spazio o ZIP, già trattati. Non aggiungere laboratori o gli approfondimenti esclusi: conversione formati, indicizzazione, omonimi, cancellazione fuori dal cestino, limiti allegati, aggiornamento ZIP e Blu-ray.
 
@@ -281,3 +282,93 @@ Il solo sorgente `src/2 - Desktop, icone e applicazioni.typ` segue la sequenza d
 Il precedente `src/2_desktop_icone_impostazioni.typ` non va ricreato. La build genera `dist/2_desktop_icone_impostazioni.pdf` come copia identica del PDF unificato per conservare il vecchio URL pubblico; README e indice mostrano solo la presentazione unificata. I crediti delle immagini del docente rimangono in `assets/windows10/fonti.json`, con numeri correnti e uso precedente; la mappatura completa e le sostituzioni sono in `assets/ebook-capitolo-2/fonti.json`. Non modificare automaticamente domande o quiz.
 
 Verifica dell’unificazione: build completa con Typst 0.15.1; 32 pagine 960 × 540 pt e contatori 1–32 controllati. Renderizzate tutte le pagine, ispezionate le nove pagine sostituite, aggiunte o ritoccate; nessuna sovrapposizione o testo fuori pagina rilevato. Confronto pixel delle 23 pagine ebook non modificate (escluso il contatore), confronto dei pixel decodificati delle sei immagini del docente e identità binaria del PDF alias completati.
+
+## Rinomina dei sorgenti e pacco 5 — Reti
+
+I sorgenti dei pacchi 1 e 4 sono stati rinominati dal docente in `src/1 - Computer e dispositivi.typ` e `src/4 - Gestione file.typ`. La build produce i PDF con questi nomi e mantiene anche le copie identiche `1_computer_dispositivi.pdf` e `4_gestione_file.pdf`, oltre all’alias già previsto per il pacco 2. L’indice mostra una sola voce per presentazione; il README conserva i vecchi URL pubblici e collega i sorgenti correnti. Non ripristinare i sorgenti con i vecchi nomi.
+
+Il pacco 5 ha un unico sorgente, `src/5 - Reti.typ`, e produce `dist/5 - Reti.pdf`. Fonte: Mario R. Storchi, `ICDL Computer Essentials eBook.pdf` nella radice del repository, capitolo 5 “Reti”, pp. 59–65 (pagine PDF 60–66), © 2020 AICA & Edizioni Manna. Contiene 51 slide, copertina inclusa, con tutti i nove riferimenti da 5.1.1 a 5.2.4: reti, condivisione, LAN/WLAN, client/server, Internet e servizi, intranet/extranet/VPN, velocità e unità di misura, download/upload, connessioni, ISP, offerte, stato e collegamento Wi-Fi.
+
+Le sette immagini didattiche originali sono estratte senza ridisegno o ritaglio in `assets/ebook-capitolo-5/`. `fonti.json` documenta hash, pagine, immagini, riferimenti e mappatura per slide. Il modello riprende i pacchi precedenti: 960 × 540 pt, Libertinus Serif, titoli rossi #c00000, fregio, piè di pagina e numerazione; testi e tabella sono modificabili in Typst. Non è stata consultata né modificata la cartella `mie_slide/`.
+
+Non riproporre le imprecisioni dell’ebook sul Web come interfaccia grafica, sulla VPN necessaria per l’home banking, sui massimi numerici datati delle connessioni, sul satellite prevalentemente monodirezionale o sulla lettura indiscriminata di password e documenti nelle reti aperte. Distinguere la protezione Wi-Fi da HTTPS; il WPS è un pulsante del router, non un controllo presente nella schermata della chiave. Le fonti primarie di verifica sono riportate nel file delle fonti. Le schermate sono quelle Windows 10 del manuale; nessuna schermata simulata o acquisita dal Mac.
+
+Verifica: build di tutti i sei sorgenti con Typst 0.15.1, controllo delle 35 pagine renderizzate, dimensioni e contatori, assenza di testo fuori pagina e identità delle immagini estratte. Pool di domande e script dei quiz non modificati. Nessuna pubblicazione richiesta in questa fase.
+
+### Pacco 5: revisione con immagini ed esempi
+
+Su richiesta del docente, la versione di 29 slide è stata estesa a 35. I numeri indicati nella richiesta si riferivano alla versione precedente; `assets/ebook-capitolo-5/fonti.json` conserva la mappatura. Eliminata la precedente 14 sulla extranet; rimosso WiMAX dalla precedente 22. Non reinserire automaticamente questi contenuti.
+
+Aggiunti schemi nativi modificabili nelle prime sei slide, nelle precedenti 8 e 10, su VPN, velocità, download/upload e satellite. Il confronto FTTC/FTTH segue la velocità effettiva: distinguere fibra fino all’armadio e tratto finale in rame dalla fibra fino a casa, senza promettere velocità garantite. Le precedenti 11 e 12 includono esempi pratici di messaggistica e chiamate/riunioni online. Il satellite è spiegato con antenna, router, abbonamento, scambio bidirezionale e necessità di visuale libera del cielo.
+
+Esempi di provider: TIM e iliad. La tabella delle offerte mostra TIM WiFi Digital e iliad TOP 30 MONDO, con dati dei siti ufficiali consultati il 30 novembre 2026. Conservare la data e verificare di nuovo prezzi e condizioni se vengono aggiornati: sono esempi didattici, non raccomandazioni di acquisto.
+
+Le slide 29–32 illustrano HTTP/HTTPS con screenshot ufficiali Mozilla e Chromium e uno schema modificabile dell’invio di una password in chiaro o cifrata. Spiegare riservatezza, integrità e controllo del certificato; HTTPS non garantisce l’onestà del sito. Il lucchetto è mostrato come esempio Firefox: le versioni recenti dei browser possono usare icone diverse. Non generare interfacce simulate.
+
+La precedente slide 29 si intitola ora “La password del Wi-Fi” (pagina corrente 34); chiarisce che Windows può chiamarla “chiave di sicurezza di rete”. Segue la foto ufficiale del router TP-Link Archer AX21, con dettaglio del pulsante WPS/Wi-Fi e distinzione dal foro Reset. I due ritagli SVG per HTTP e WPS incorporano le bitmap originali intatte; freccia e cerchio sono annotazioni native Typst. Crediti, URL, hash e ritagli sono documentati nel file delle fonti.
+
+Verifica della revisione: tutte le 35 pagine renderizzate e controllate, contatori 1–35 e formato 960 × 540 pt; nessun testo fuori pagina rilevato. Le 11 pagine conservate risultano identiche nei pixel escludendo il contatore; le sette immagini dell’ebook sono conservate. Build completa dei sei sorgenti tramite `bash scripts/build.sh` con Typst 0.15.1. Nessuna consultazione o modifica della cartella `mie_slide/`.
+
+### Pacco 5: immagini web e riferimento narrativo del docente
+
+La revisione successiva mantiene 35 pagine: copertina senza immagine; eliminata la pagina “Condividere le risorse” (precedente 3); la precedente 4 è suddivisa in “La LAN” (corrente 3) e “La WLAN” (corrente 4). Dalla pagina 5 la numerazione rimane invariata. Non ripristinare automaticamente la pagina eliminata o gli schemi nativi rimossi dalle prime sei slide.
+
+Le immagini delle pagine 2–6 sono ora originali reperiti sul web: rete di dispositivi da Bekim Dauti/Packt, LAN domestica da Sceeegt/Wikimedia Commons (CC0), WLAN/access point da TP-Link, richiesta/risposta client-server da Lubaochuan/Wikimedia Commons (CC BY-SA 4.0, credito e link licenza nella slide), LAN e WAN da Cloudflare. Nessuna immagine generata, deformata o ritagliata. Provenienza, URL, hash e numeri delle pagine sono nel file delle fonti.
+
+Su richiesta esplicita del docente, usare `/Users/federicomazzini/Documents/scuola/Materiali miei/internet/Internet.pdf` come riferimento narrativo selettivo, non come elenco di contenuti da importare integralmente. Sono ripresi i passaggi pertinenti su host e LAN, router/ISP e reti interconnesse, client che chiede e server che risponde, Web e ipertesti, rame/fibra e Wi-Fi/rete mobile. Le pagine interessate del pacco corrente sono 2–7, 19, 20 e 23. Hash della fonte, pagine di provenienza e perimetro della selezione sono documentati in `assets/ebook-capitolo-5/fonti.json`. Conservare la distinzione: LAN indica una rete di area limitata, che può usare cavi e/o Wi-Fi; WLAN indica una rete locale senza fili. Il collegamento a Internet è distinto dalla comunicazione interna alla LAN.
+
+Non aggiungere automaticamente statistiche, storia, dettagli di commutazione, indirizzi IP, stack TCP/IP, HTML/URL, cache o cookie del riferimento del docente. Compilazione completa dei sei sorgenti con Typst 0.15.1; le dieci pagine aggiornate sono state renderizzate e controllate. Verificati formato 960 × 540 pt, contatori 1–35 e assenza di testo fuori pagina; le altre 25 pagine risultano identiche nei pixel alla versione precedente. Il PDF di riferimento è rimasto invariato; `mie_slide/` non consultata né modificata.
+
+### Pacco 5: blocco completo client-server e World Wide Web del docente
+
+Su successiva richiesta esplicita, includere tutta la parte client-server e WWW di `Internet.pdf`, con brevi completamenti delle pagine non finite. Questa richiesta supera le precedenti esclusioni automatiche di storia del Web, HTML/URL, browser, cache e cookie. Restano esclusi gli approfondimenti anteriori su commutazione, IP e stack TCP/IP. Non consultare `mie_slide/`: il riferimento è esclusivamente il PDF `Internet.pdf` già indicato dal docente.
+
+La versione corrente contiene 50 pagine. Dopo le prime cinque su reti e Internet, le pagine 6–28 coprono l’intero blocco delle pagine 41–65 del riferimento: definizione e nascita del WWW, prima pagina storica con link, elementi fondamentali, client-server, richiesta/risposta, ipertesti e destinazioni dei link, HTML e un piccolo esempio interpretato, URI/URL e maiuscole, browser, HTTP stateless, HTTPS, cache, cookie, DNS, VPN, motori di ricerca e cloud. Le copertine di raccordo non vengono duplicate; i due accenni DNS sono unificati. La VPN e le quattro spiegazioni HTTPS preesistenti sono ricollocate nel blocco, senza duplicazioni. Seguono gli altri argomenti già presenti. La password del Wi-Fi e il WPS sono ora alle pagine 49 e 50.
+
+Per client-server usare testo e immagine della pagina 47 del docente, sostituendo la precedente figura dal web. La prima pagina Web e lo schema degli ipertesti provengono dalle pagine 43 e 48; è conservata la ripetizione dello schema nella successiva spiegazione dei link, come nel riferimento. Le tre bitmap sono estratte senza ridisegno in `assets/ebook-capitolo-5/docente-*.png`; l’immagine client-server deve includere la maschera alpha del PDF per evitare sfondo nero e perdita delle etichette. Fonte, hash e pagine sono in `fonti.json`; il PDF originale rimane invariato.
+
+Le parti abbozzate sono chiuse con due/tre punti essenziali ed esempi brevi, senza dettagli tecnici. Nell’esempio HTML, codice e risultato restano testo modificabile Typst. Correggere le inesattezze necessarie del riferimento: stateless non implica chiusura della connessione dopo ogni risposta; i cookie di sessione non richiedono il salvataggio della password in chiaro e possono avere impieghi di tracciamento; la cache non coincide con la cronologia. Le verifiche primarie MDN e Cloudflare sono annotate nel file delle fonti.
+
+Verifica: build completa dei sei sorgenti con Typst 0.15.1; renderizzate le 50 pagine, controllate visivamente quelle nuove/modificate; formato 960 × 540 pt, contatori 1–50 e nessun testo fuori pagina. Le 32 pagine conservate, anche se ricollocate, sono identiche nei pixel escludendo il contatore. Controllati hash delle immagini, copertura delle pagine 41–65 e conservazione della trasparenza del grafico client-server. Pool e quiz non modificati.
+
+### Pacco 5: mezzi trasmissivi del docente e rimozione della cache
+
+Su richiesta esplicita, eliminata la pagina 23 della versione di 50 slide (“La cache del browser”). Non reinserirla automaticamente. Sostituite le precedenti 36, 38, 39, 40 e 41, comprese le spiegazioni autonome su FTTC/FTTH e satellite, con testo e immagini delle pagine 11–20 di `Internet.pdf` del docente. Il download/upload (precedente 37) resta integro e precede il nuovo blocco, per non interromperne la sequenza.
+
+La versione corrente ha 51 pagine. Il blocco 36–42 comprende: panoramica dei mezzi via cavo e wireless; doppino con due immagini originali; fibra ottica; Wi-Fi; 4G/5G; soluzioni FTTH/FTTC/ADSL; una sola pagina sui cavi sottomarini. Per i cavi sottomarini sono riassunte le pagine 18–20, con immagine della pagina 18 e link cliccabile a https://map.kmcd.dev/, lo stesso del materiale del docente, verificato. Non aggiungere pagine separate su struttura o posa dei cavi, statistiche datate o le didascalie provvisorie del PDF di riferimento.
+
+Le nove immagini aggiunte sono estratte senza ridisegno, con eventuale maschera alpha, in `assets/ebook-capitolo-5/docente-p*-mezzi-*.png`; fonti, hash, pagine e mappatura sono documentati in `fonti.json`. Le formulazioni evitano promesse assolute di sicurezza o velocità costante via cavo e di inferiorità di ogni wireless. Tutte le altre 44 pagine sono conservate, con il solo contatore aggiornato; fonte originale e cartella `mie_slide/` restano inalterate e quest’ultima non è stata consultata.
+
+Verifica: build completa con Typst 0.15.1, 51 pagine 960 × 540 pt, contatori 1–51, controllo visivo delle sette nuove pagine e nessun testo fuori pagina. Confronto pixel delle 44 pagine mantenute (escluso il contatore), hash delle immagini e del riferimento e collegamento alla mappa nel PDF verificati. Le copie alias dei PDF 1, 2 e 4 sono identiche ai corrispondenti output correnti.
+
+### Pacco 5: classificazione delle reti, pagine 3–5
+
+Su richiesta del docente, modificate soltanto le pagine 3, 4 e 5 della versione di 51 pagine. Titolo comune “Classificazione delle reti”: nella 3 confronto PAN/LAN/MAN/WAN per estensione, nella 4 sottotitolo “LAN e WLAN”, nella 5 sottotitolo “MAN, WAN e Internet”. I titoli delle pagine 4 e 5 sono stati uniformati alla 3 in seguito alle annotazioni sul PDF. Conservare la distinzione tra estensione locale e collegamento senza fili e l’esempio di condivisione nella LAN anche senza Internet.
+
+Usate le quattro illustrazioni dell’infografica IPCisco corrispondente al riferimento allegato, con descrizioni italiane modificabili in Typst. Il JPEG web originale è conservato intatto in `assets/ebook-capitolo-5/classificazione-reti-ipcisco.jpg`; quattro viewport SVG ne mostrano le sole illustrazioni mantenendo le proporzioni. La figura Wi-Fi del docente è riutilizzata nel confronto LAN/WLAN. URL, crediti, viewport, hash e mappature aggiornati in `fonti.json`; credito IPCisco nelle slide. Nessuna consultazione della cartella `mie_slide/`.
+
+Verifica: tutti i sei sorgenti ricompilati con `bash scripts/build.sh`, Typst 0.15.1. Controllo visivo delle tre pagine aggiornate; 51 pagine, formato 960 × 540 pt, contatori e testi entro pagina verificati. Le altre 48 pagine sono identiche nei pixel, compreso il contatore. La successiva correzione dei titoli modifica soltanto le pagine 4 e 5. Hash delle immagini e del PDF di riferimento verificati.
+
+### Pacco 5: copertina e introduzione al WWW
+
+Su richiesta successiva, la pagina 6 contiene soltanto “Il World Wide Web” centrato nella pagina, con fregio e contatore comuni. Eliminati gli altri testi della precedente 6. La pagina 7 unisce la definizione indicata dal docente (“Il World Wide Web, o WWW, è un insieme di documenti e risorse distribuiti in tutto il mondo, identificati da un indirizzo e collegati tra loro.”) ai quattro punti integrali della precedente pagina 8 su client-server, ipertesti/HTML, indirizzi e HTTP/HTTPS. “La nascita del Web” è conservata e spostata dalla 7 alla 8. Totale invariato: 51 pagine. Mappatura e numero di utilizzo dell’immagine storica aggiornati in `assets/ebook-capitolo-5/fonti.json`.
+
+Verifica: ricompilati tutti i sei sorgenti tramite `bash scripts/build.sh`; controllo visivo delle pagine 6–8, formato, contatori, testo entro pagina e presenza integrale della frase e dei quattro punti. Le altre 48 pagine sono identiche nei pixel; la pagina storica spostata è identica escludendo il contatore.
+
+### Pacco 5: selezione ridotta e URL
+
+La versione corrente contiene 47 pagine. Su richiesta esplicita del docente, eliminate le pagine 10 (“Aprire una pagina Web”), 12 (“Dove può portare un link?”) e 18 (“HTTP e la memoria delle richieste”) della precedente versione di 51 pagine. Accorpate le precedenti 15 e 16 nella pagina corrente 13, “Gli URL”: definizione generale dell’indirizzo di una risorsa, cenno a protocollo/sito/percorso, utilizzo dalla barra degli indirizzi o da un link e attenzione alle maiuscole nel percorso. Rimossi URI, tabella di scomposizione ed esempi dettagliati. Non reinserire automaticamente gli argomenti eliminati o il dettaglio sugli URI.
+
+Numerazione e mappatura delle immagini aggiornate in `assets/ebook-capitolo-5/fonti.json`; le immagini dei contenuti conservati restano invariate. Verifica: build completa dei sei sorgenti con Typst 0.15.1; controllo visivo della nuova pagina 13, formato 960 × 540 pt, contatori 1–47, eliminazioni e assenza di URI nel PDF e di testo fuori pagina. Tutte le altre 46 pagine sono identiche nei pixel alla corrispondente pagina precedente, escluso il contatore.
+
+### Pacco 5: selezione corrente di 42 pagine
+
+Su richiesta del docente, eliminate dalla precedente versione di 47 pagine le slide 20 (“Il DNS”), 22 (“I motori di ricerca”), 23 (“Il cloud”), 24 (“La posta elettronica”) e 27 (“Il VoIP”). Non reinserirle automaticamente. Le altre pagine restano nello stesso ordine relativo; la numerazione corrente è 1–42. Sorgente e URL del PDF restano invariati. Mappatura delle pagine e degli utilizzi delle immagini aggiornata in `assets/ebook-capitolo-5/fonti.json`.
+
+Verifica: ricompilati tutti i sei sorgenti con `bash scripts/build.sh`, Typst 0.15.1. Le 42 pagine conservate sono identiche nei pixel alle corrispondenti pagine precedenti, escluso il contatore. Controllati visivamente i raccordi alle nuove pagine 20 e 23; verificati eliminazioni, titoli, immagini, formato 960 × 540 pt, contatori 1–42 e assenza di testo fuori pagina. Alias dei PDF 1, 2 e 4 identici agli output correnti.
+
+### Build e pubblicazione: soltanto i cinque capitoli
+
+Su richiesta esplicita del docente, `bash scripts/build.sh` compila soltanto i cinque sorgenti numerati `src/1 - *.typ`–`src/5 - *.typ`, con Typst 0.15.1 e `--root .`. Prima di aggiornare gli output verifica che siano presenti cinque capitoli e che tutte le compilazioni riescano; rimuove quindi da `dist/` i PDF precedenti e genera soltanto i cinque PDF correnti e l’indice. Il sorgente `src/originali mie.typ` resta conservato e invariato, ma non viene compilato né pubblicato. Non vengono più generate copie alias: questa richiesta supera le precedenti indicazioni sugli alias e sulla pubblicazione degli originali. README e indice usano i nomi attuali dei cinque sorgenti anche per i PDF. `dist/` resta esclusa da Git.
+
+Verifica locale: esattamente cinque PDF, con 46, 32, 18, 32 e 42 pagine rispettivamente; tutti nel formato 960 × 540 pt. Controllati i cinque link dell’indice e quelli del README, l’assenza di PDF aggiuntivi, la sintassi dello script e `git diff --check`.
