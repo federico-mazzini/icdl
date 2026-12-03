@@ -372,3 +372,17 @@ Verifica: ricompilati tutti i sei sorgenti con `bash scripts/build.sh`, Typst 0.
 Su richiesta esplicita del docente, `bash scripts/build.sh` compila soltanto i cinque sorgenti numerati `src/1 - *.typ`–`src/5 - *.typ`, con Typst 0.15.1 e `--root .`. Prima di aggiornare gli output verifica che siano presenti cinque capitoli e che tutte le compilazioni riescano; rimuove quindi da `dist/` i PDF precedenti e genera soltanto i cinque PDF correnti e l’indice. Il sorgente `src/originali mie.typ` resta conservato e invariato, ma non viene compilato né pubblicato. Non vengono più generate copie alias: questa richiesta supera le precedenti indicazioni sugli alias e sulla pubblicazione degli originali. README e indice usano i nomi attuali dei cinque sorgenti anche per i PDF. `dist/` resta esclusa da Git.
 
 Verifica locale: esattamente cinque PDF, con 46, 32, 18, 32 e 42 pagine rispettivamente; tutti nel formato 960 × 540 pt. Controllati i cinque link dell’indice e quelli del README, l’assenza di PDF aggiuntivi, la sintassi dello script e `git diff --check`.
+
+### Pacco 5: mezzi trasmissivi prima del WWW
+
+Su richiesta del docente, spostate le slide 27–34 della versione di 42 pagine alle pagine 6–13, nello stesso ordine: mezzi trasmissivi, doppino, fibra ottica, Wi-Fi, 4G/5G, soluzioni per la casa, cavi sottomarini e provider Internet. La copertina WWW passa alla pagina 14. Contenuti invariati, numerazione e mappatura delle immagini aggiornate.
+
+Verifica: build dei cinque capitoli con Typst 0.15.1 tramite `bash scripts/build.sh`; confronto integrale dei blocchi del sorgente prima e dopo lo spostamento, esclusi i commenti di numerazione; controllo visivo delle pagine 6–14 e dei contatori, nessuna sovrapposizione o contenuto fuori pagina rilevato. Totale invariato: 42 slide.
+
+### Pacco 5: immagine della pagina 2
+
+Su richiesta del docente, pagina 2 usa `assets/ebook-capitolo-5/rete-immagine-docente.png`, allegata nella chat del 1 dicembre 2026, intatta e senza ritagli. Eliminato il paragrafo riferito alla vecchia immagine, compresa la definizione di switch; conservate le definizioni di rete e host. Fonti e hash aggiornati. Build completa dei cinque capitoli con Typst 0.15.1 e controllo visivo della pagina 2 completati: contatore 2/42, testi e immagine entro pagina, nessuna sovrapposizione.
+
+### Pacco 5: collegamenti alle mappe
+
+Su richiesta del docente, pagina 2 include il link a https://www.opte.org/the-internet e pagina 12 usa https://www.submarinecablemap.com/ per i cavi sottomarini. Build dei cinque capitoli con Typst 0.15.1 e controllo visivo delle pagine 2 e 12 completati; totale 42 pagine.

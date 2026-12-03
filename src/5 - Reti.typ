@@ -256,8 +256,8 @@ Una *rete informatica* collega computer, smartphone e altri dispositivi per scam
 
 I dispositivi che inviano e ricevono dati sono chiamati anche *host*: sono i punti di partenza o di arrivo della comunicazione.
 
-Nell’immagine, computer, server e stampante sono collegati alla stessa rete. Lo *switch* collega tra loro i dispositivi via cavo.
-], "rete-web-dispositivi.png")
+#link("https://www.opte.org/the-internet")[*Esplora una visualizzazione di Internet*].
+], "rete-immagine-docente.png")
 
 // Slide 3; precedente versione 47: 3.
 #tavola("Classificazione delle reti", "PAN, LAN, MAN e WAN: cambia l’estensione")[
@@ -310,12 +310,90 @@ Una *WAN* collega reti su *grandi distanze*, anche in paesi o continenti diversi
   #segno(0,325,465,[Illustrazione: IPCisco.com],size:12,tinta:grigio)
 ])
 
-// Slide 6; precedente versione 47: 6.
+// Slide 6; precedente versione 47: 32.
+#tavola("I mezzi trasmissivi", "Come sono collegati i dispositivi")[
+  #place(top+left,dy:0pt,testo-misurato(832,87,[Il *mezzo trasmissivo* permette di trasmettere i dati da un dispositivo all’altro. Distinguiamo collegamenti *via cavo* e *wireless*.],corpo:25))
+  #segno(0,100,396,[*Via cavo*],size:26)
+  #segno(436,100,396,[*Wireless*],size:26)
+  #place(top+left,dx:80pt,dy:135pt,figura("docente-p12-mezzi-1.png",235,95))
+  #place(top+left,dx:560pt,dy:135pt,figura("docente-p12-mezzi-2.png",150,95))
+  #place(top+left,dx:0pt,dy:247pt,testo-misurato(396,98,[I segnali viaggiano in un supporto fisico, come *rame o vetro*. Servono collegamenti e infrastrutture fisse.],corpo:24))
+  #place(top+left,dx:436pt,dy:247pt,testo-misurato(396,98,[I segnali viaggiano nello spazio con *onde radio*. Offrono mobilità, ma risentono di distanza, ostacoli e interferenze.],corpo:24))
+]
+
+// Slide 7; precedente versione 47: 33.
+#tavola("Il doppino", "Segnali elettrici nei fili di rame")[
+  #place(top+left,dx:0pt,dy:10pt,testo-misurato(350,325,[
+    Il *doppino* trasmette i dati sotto forma di *segnali elettrici* attraverso coppie di fili di rame intrecciati.
+
+    È economico e semplice da installare. I cavi Ethernet usano più coppie di fili intrecciati e possono raggiungere velocità di diversi Gbit/s, secondo il tipo di cavo e il collegamento.
+  ],corpo:25))
+  #place(top+left,dx:385pt,dy:0pt,figura("docente-p13-mezzi-1.png",430,194))
+  #place(top+left,dx:385pt,dy:215pt,figura("docente-p13-mezzi-2.png",430,125))
+]
+
+// Slide 8; precedente versione 47: 34.
+#illustrazione("La fibra ottica", "Impulsi luminosi nelle fibre di vetro", [
+La *fibra ottica* trasmette i dati attraverso *impulsi luminosi* all’interno di sottili fibre di vetro.
+
+È molto veloce, raggiunge grandi distanze ed è immune alle *interferenze elettromagnetiche*.
+
+Nell’immagine, gli strati esterni proteggono la fibra che trasporta il segnale.
+], "docente-p14-mezzi-1.png")
+
+// Slide 9; precedente versione 47: 35.
+#illustrazione("Il Wi-Fi", "Onde radio tra il dispositivo e l’access point", [
+Il *Wi-Fi* trasmette i dati con onde radio tra un dispositivo e un *punto di accesso*, spesso integrato nel router.
+
+La portata è relativamente limitata: in casa, tipicamente alcune decine di metri.
+
+Le prestazioni diminuiscono con la *distanza*, con gli *ostacoli* e con le *interferenze*. Il Wi-Fi è il collegamento locale: per raggiungere Internet serve anche l’accesso al provider.
+], "docente-p15-mezzi-1.png")
+
+// Slide 10; precedente versione 47: 36.
+#illustrazione("4G e 5G", "Il collegamento alla rete cellulare", [
+Il *4G* e il *5G* trasmettono i dati con onde radio tra lo smartphone e le antenne della rete cellulare.
+
+Coprono aree più ampie del Wi-Fi domestico e permettono di mantenere la connessione mentre ci si sposta.
+
+Il *5G* può offrire velocità maggiori e ritardi minori del 4G. Le prestazioni effettive dipendono dalla copertura, dal segnale e dal traffico.
+], "docente-p16-mezzi-1.png")
+
+// Slide 11; precedente versione 47: 37.
+#illustrazione("Le soluzioni per la casa", "FTTH, FTTC e ADSL", [
+Il provider offre diverse tecnologie secondo la *copertura* disponibile.
+
+*FTTH* (*Fiber To The Home*): la fibra ottica arriva fino all’abitazione.
+
+*FTTC* (*Fiber To The Cabinet*): la fibra arriva all’armadio stradale; l’ultimo tratto è in *rame*.
+
+*ADSL*: il collegamento usa il cavo telefonico in rame dalla centrale fino a casa. È una tecnologia più vecchia e generalmente più lenta.
+], "docente-p17-mezzi-1.png")
+
+// Slide 12; precedente versione 47: 38.
+#illustrazione("I cavi sottomarini", "La rete che collega i continenti", [
+Anche quando usiamo Wi-Fi o rete mobile, il viaggio dei dati può proseguire attraverso *cavi in fibra ottica*.
+
+I *cavi sottomarini* collegano i continenti. Sono protetti da più strati e vengono posati sul fondale da apposite navi.
+
+#link("https://www.submarinecablemap.com/")[*Esplora la mappa interattiva dei cavi sottomarini*]. Possiamo osservare i collegamenti e scegliere un cavo per conoscerne il percorso.
+], "docente-p18-mezzi-1.png")
+
+// Slide 13; precedente versione 47: 39.
+#lezione("Il provider Internet", "La rete che ci collega alle altre reti")[
+Un *ISP* (*Internet Service Provider*) è un’azienda che fornisce l’accesso a Internet e gestisce una propria rete. *TIM* e *iliad* sono due esempi.
+
+Il provider collega la rete di casa o della scuola alla propria rete e trasporta i dati verso altre reti e verso la destinazione.
+
+Possiamo attivare una *linea fissa* per la casa oppure un’*offerta mobile* con SIM per lo smartphone. Tecnologie e prestazioni dipendono dalla copertura disponibile.
+]
+
+// Slide 14; precedente versione 47: 6.
 #slide(titolo: "Il World Wide Web")[
   #place(center+horizon, text(size:48pt,fill:rosso,weight:"bold",top-edge:"cap-height",bottom-edge:"descender")[Il World Wide Web])
 ]
 
-// Slide 7; precedente versione 47: 7.
+// Slide 15; precedente versione 47: 7.
 #lezione("Il World Wide Web", "Gli elementi del Web")[
 Il *World Wide Web*, o *WWW*, è un insieme di documenti e risorse distribuiti in tutto il mondo, identificati da un indirizzo e collegati tra loro.
 
@@ -325,7 +403,7 @@ Il *World Wide Web*, o *WWW*, è un insieme di documenti e risorse distribuiti i
 - I protocolli *HTTP* e *HTTPS*: stabiliscono come browser e server si scambiano i dati.
 ]
 
-// Slide 8; precedente versione 47: 8.
+// Slide 16; precedente versione 47: 8.
 #illustrazione("La nascita del Web", "La prima pagina della storia", [
 Tra il *1989 e il 1991*, *Tim Berners-Lee* sviluppa al CERN il World Wide Web.
 
@@ -334,7 +412,7 @@ L’idea è collegare documenti e informazioni, rendendoli accessibili attravers
 La prima pagina presentava il progetto WWW. È ancora consultabile: #link("https://info.cern.ch/hypertext/WWW/TheProject.html")[*apri la pagina storica del CERN*].
 ], "docente-p43-prima-pagina-web.png")
 
-// Slide 9; precedente versione 47: 9.
+// Slide 17; precedente versione 47: 9.
 #illustrazione("Il modello client-server", "Il client chiede, il server risponde", [
 La navigazione nel Web si basa sul modello *client-server*.
 
@@ -345,7 +423,7 @@ Il *client* richiede una risorsa o un servizio. Il *server* conserva le risorse,
 Per rispondere, il server deve essere *acceso e raggiungibile* sulla rete.
 ], "docente-p47-client-server.png")
 
-// Slide 10; precedente versione 47: 10.
+// Slide 18; precedente versione 47: 10.
 #illustrazione("Gli ipertesti", "Scegliere il percorso di lettura", [
 Un *ipertesto* è un documento elettronico che contiene *collegamenti*, detti anche *link*, verso altre parti del documento o verso altri documenti.
 
@@ -354,7 +432,7 @@ La lettura può essere *non lineare*: scegliamo quale collegamento seguire e qua
 Le pagine del World Wide Web sono generalmente ipertesti.
 ], "docente-p48-ipertesti.png")
 
-// Slide 11; precedente versione 47: 11.
+// Slide 19; precedente versione 47: 11.
 #lezione("HTML", "La struttura e il contenuto della pagina")[
 *HTML* significa *HyperText Markup Language*: è il linguaggio utilizzato per descrivere la struttura e il contenuto di una pagina Web.
 
@@ -363,7 +441,7 @@ Le pagine del World Wide Web sono generalmente ipertesti.
 Con HTML descriviamo *titoli*, *paragrafi*, *immagini*, *link*, *liste* e *tabelle*. Il browser interpreta queste indicazioni per mostrare la pagina.
 ]
 
-// Slide 12; precedente versione 47: 12.
+// Slide 20; precedente versione 47: 12.
 #tavola("Dal codice alla pagina", "Il browser interpreta l’HTML")[
   #segno(0,0,390,[*Codice HTML*],size:26)
   #segno(442,0,390,[*Risultato nella pagina*],size:26)
@@ -386,7 +464,7 @@ Con HTML descriviamo *titoli*, *paragrafi*, *immagini*, *link*, *liste* e *tabel
   #segno(0,314,832,[Le etichette descrivono le parti; il browser mostra il contenuto.],size:23)
 ]
 
-// Slide 13; precedente versione 47: 13.
+// Slide 21; precedente versione 47: 13.
 #lezione("Gli URL", "Gli indirizzi delle risorse nel Web")[
 Un *URL* (*Uniform Resource Locator*) è l’*indirizzo di una risorsa sul Web*: può indicare una pagina, un’immagine o un file.
 
@@ -397,7 +475,7 @@ Lo scriviamo nella *barra degli indirizzi* del browser oppure lo apriamo attrave
 Nel percorso, maiuscole e minuscole possono fare differenza: per evitare errori, copiamo l’indirizzo completo.
 ]
 
-// Slide 14; precedente versione 47: 14.
+// Slide 22; precedente versione 47: 14.
 #lezione("Il browser", "Il programma con cui navighiamo")[
 - Il *browser* permette di aprire le pagine del Web: Firefox, Chrome ed Edge sono alcuni esempi.
 - Riceve dal server il codice della pagina, lo interpreta e mostra testi, immagini e collegamenti.
@@ -406,7 +484,7 @@ Nel percorso, maiuscole e minuscole possono fare differenza: per evitare errori,
 Il browser è un programma; un *motore di ricerca* è un servizio che possiamo utilizzare al suo interno.
 ]
 
-// Slide 15; precedente versione 47: 15.
+// Slide 23; precedente versione 47: 15.
 #tavola("HTTP e HTTPS nel browser", "Riconoscere la protezione della connessione")[
   #segno(0,0,390,[*HTTPS* — connessione cifrata],size:24,tinta:petrolio)
   #place(top+left,dx:0pt,dy:48pt,figura("https-lucchetto-firefox.png",390,75))
@@ -418,12 +496,12 @@ Il browser è un programma; un *motore di ricerca* è un servizio che possiamo u
   #place(top+left,dy:238pt,testo-misurato(832,105,[Il browser può nascondere #text(weight: "bold", "https://"): cliccando sulla barra si può leggere l’indirizzo completo. Nelle versioni recenti il lucchetto può essere sostituito da un’altra icona: aprire le informazioni della connessione.],corpo:24))
 ]
 
-// Slide 16; precedente versione 47: 16.
+// Slide 24; precedente versione 47: 16.
 #tavola("Perché HTTPS protegge i dati", "La password è cifrata durante il tragitto")[
   #https-dati()
 ]
 
-// Slide 17; precedente versione 47: 17.
+// Slide 25; precedente versione 47: 17.
 #illustrazione("Una password su HTTP", "Il browser segnala il rischio", [
 Nella schermata Firefox avvisa che la pagina di accesso *non usa una connessione sicura*.
 
@@ -432,7 +510,7 @@ Se inviamo una password tramite *HTTP*, chi riesce a intercettare quel traffico 
 Con *HTTPS* la password viaggia cifrata. Non inseriamo credenziali in una pagina che il browser segnala come non sicura.
 ], "http-accesso-firefox.png")
 
-// Slide 18; precedente versione 47: 18.
+// Slide 26; precedente versione 47: 18.
 #lezione("Che cosa garantisce HTTPS", "Connessione protetta e sito affidabile")[
 Con HTTPS, *TLS* protegge la riservatezza dei dati e permette di rilevare manomissioni durante il trasferimento.
 
@@ -441,7 +519,7 @@ Il browser controlla anche il *certificato* del sito: deve essere valido per il 
 Il lucchetto non garantisce che un venditore sia onesto: anche un sito truffa può avere HTTPS. Prima di pagare o accedere, controlliamo il *nome del sito*, non soltanto l’icona.
 ]
 
-// Slide 19; precedente versione 47: 19.
+// Slide 27; precedente versione 47: 19.
 #lezione("I cookie", "Ricordare la sessione e le preferenze")[
 I *cookie* sono piccoli dati che il sito fa conservare al browser e che possono essere rinviati al sito nelle visite successive.
 
@@ -450,7 +528,7 @@ Servono, per esempio, a mantenere l’*accesso*, ricordare una *preferenza* o as
 Alcuni cookie possono essere usati per il *tracciamento*: nelle impostazioni del sito e del browser possiamo gestirli.
 ]
 
-// Slide 20; precedente versione 47: 21.
+// Slide 28; precedente versione 47: 21.
 #scheda("La VPN", "Un collegamento privato attraverso Internet", [
 Una *VPN* (*Virtual Private Network*, rete privata virtuale) crea un collegamento protetto attraverso una rete pubblica come Internet.
 
@@ -459,7 +537,7 @@ Può permettere a un dipendente che lavora da casa di accedere alle risorse inte
 I dati viaggiano in un collegamento cifrato, spesso descritto come un *tunnel*. L’accesso resta limitato alle risorse autorizzate.
 ], vpn())
 
-// Slide 21; precedente versione 47: 25.
+// Slide 29; precedente versione 47: 25.
 #scheda("L’indirizzo e-mail", "La casella del destinatario", [
 Un *indirizzo e-mail* identifica la casella del destinatario.
 
@@ -468,7 +546,7 @@ La *chiocciola* separa il nome della casella dal *dominio* del servizio che la o
 Possiamo ricevere *spam* o allegati pericolosi: prima di aprirli, controlliamo mittente e contenuto del messaggio.
 ], indirizzo())
 
-// Slide 22; precedente versione 47: 26.
+// Slide 30; precedente versione 47: 26.
 #lezione("La messaggistica istantanea", "Messaggi, gruppi e file")[
 La *messaggistica istantanea* (*IM*) permette di scambiare messaggi, file e fotografie con i propri contatti.
 
@@ -477,7 +555,7 @@ Per esempio, con *WhatsApp* possiamo avvisare un compagno di un cambio di orario
 In un *gruppo* possiamo organizzarci per un lavoro insieme. La conversazione può avvenire in diretta oppure riprendere quando i partecipanti leggono i messaggi.
 ]
 
-// Slide 23; precedente versione 47: 28.
+// Slide 31; precedente versione 47: 28.
 #lezione("La intranet", "Una rete privata dell’organizzazione")[
 Una *intranet* è una rete privata che usa le tecnologie di Internet per mettere informazioni e servizi a disposizione degli utenti autorizzati.
 
@@ -486,7 +564,7 @@ Per esempio, i dipendenti di un’azienda possono consultare procedure interne e
 L’accesso è riservato. Una intranet può anche essere collegata a Internet, mantenendo protette le proprie risorse interne.
 ]
 
-// Slide 24; precedente versione 47: 29.
+// Slide 32; precedente versione 47: 29.
 #lezione("La velocità di trasferimento", "Quanti bit passano in un secondo")[
 La *velocità di trasferimento* indica quanti dati vengono trasmessi nell’unità di tempo. Si misura in *bit per secondo* e nei suoi multipli.
 
@@ -501,7 +579,7 @@ La *velocità di trasferimento* indica quanti dati vengono trasmessi nell’unit
 Il *bit* (b) è diverso dal *byte* (B): *1 byte = 8 bit*.
 ]
 
-// Slide 25; precedente versione 47: 30.
+// Slide 33; precedente versione 47: 30.
 #scheda("La velocità effettiva", "Il collegamento può essere più o meno veloce", [
 La velocità effettiva dipende dalla *linea*, dai dispositivi e dal traffico sulla rete.
 
@@ -510,7 +588,7 @@ Il tratto più lento del percorso può limitare tutto il trasferimento, come una
 Anche il *Wi-Fi di casa* può rallentare una linea veloce. La velocità massima dell’offerta non coincide sempre con quella ottenuta sul PC.
 ], velocita())
 
-// Slide 26; precedente versione 47: 31.
+// Slide 34; precedente versione 47: 31.
 #scheda("Download e upload", "Scaricare e caricare dati", [
 Il *download* porta i dati dalla rete al nostro dispositivo: per esempio scaricare una dispensa.
 
@@ -518,84 +596,6 @@ L’*upload* porta i dati dal dispositivo alla rete: per esempio caricare il com
 
 Per inviare un video serve una buona velocità di upload; per scaricarlo conta quella di download.
 ], trasferimento())
-
-// Slide 27; precedente versione 47: 32.
-#tavola("I mezzi trasmissivi", "Come sono collegati i dispositivi")[
-  #place(top+left,dy:0pt,testo-misurato(832,87,[Il *mezzo trasmissivo* permette di trasmettere i dati da un dispositivo all’altro. Distinguiamo collegamenti *via cavo* e *wireless*.],corpo:25))
-  #segno(0,100,396,[*Via cavo*],size:26)
-  #segno(436,100,396,[*Wireless*],size:26)
-  #place(top+left,dx:80pt,dy:135pt,figura("docente-p12-mezzi-1.png",235,95))
-  #place(top+left,dx:560pt,dy:135pt,figura("docente-p12-mezzi-2.png",150,95))
-  #place(top+left,dx:0pt,dy:247pt,testo-misurato(396,98,[I segnali viaggiano in un supporto fisico, come *rame o vetro*. Servono collegamenti e infrastrutture fisse.],corpo:24))
-  #place(top+left,dx:436pt,dy:247pt,testo-misurato(396,98,[I segnali viaggiano nello spazio con *onde radio*. Offrono mobilità, ma risentono di distanza, ostacoli e interferenze.],corpo:24))
-]
-
-// Slide 28; precedente versione 47: 33.
-#tavola("Il doppino", "Segnali elettrici nei fili di rame")[
-  #place(top+left,dx:0pt,dy:10pt,testo-misurato(350,325,[
-    Il *doppino* trasmette i dati sotto forma di *segnali elettrici* attraverso coppie di fili di rame intrecciati.
-
-    È economico e semplice da installare. I cavi Ethernet usano più coppie di fili intrecciati e possono raggiungere velocità di diversi Gbit/s, secondo il tipo di cavo e il collegamento.
-  ],corpo:25))
-  #place(top+left,dx:385pt,dy:0pt,figura("docente-p13-mezzi-1.png",430,194))
-  #place(top+left,dx:385pt,dy:215pt,figura("docente-p13-mezzi-2.png",430,125))
-]
-
-// Slide 29; precedente versione 47: 34.
-#illustrazione("La fibra ottica", "Impulsi luminosi nelle fibre di vetro", [
-La *fibra ottica* trasmette i dati attraverso *impulsi luminosi* all’interno di sottili fibre di vetro.
-
-È molto veloce, raggiunge grandi distanze ed è immune alle *interferenze elettromagnetiche*.
-
-Nell’immagine, gli strati esterni proteggono la fibra che trasporta il segnale.
-], "docente-p14-mezzi-1.png")
-
-// Slide 30; precedente versione 47: 35.
-#illustrazione("Il Wi-Fi", "Onde radio tra il dispositivo e l’access point", [
-Il *Wi-Fi* trasmette i dati con onde radio tra un dispositivo e un *punto di accesso*, spesso integrato nel router.
-
-La portata è relativamente limitata: in casa, tipicamente alcune decine di metri.
-
-Le prestazioni diminuiscono con la *distanza*, con gli *ostacoli* e con le *interferenze*. Il Wi-Fi è il collegamento locale: per raggiungere Internet serve anche l’accesso al provider.
-], "docente-p15-mezzi-1.png")
-
-// Slide 31; precedente versione 47: 36.
-#illustrazione("4G e 5G", "Il collegamento alla rete cellulare", [
-Il *4G* e il *5G* trasmettono i dati con onde radio tra lo smartphone e le antenne della rete cellulare.
-
-Coprono aree più ampie del Wi-Fi domestico e permettono di mantenere la connessione mentre ci si sposta.
-
-Il *5G* può offrire velocità maggiori e ritardi minori del 4G. Le prestazioni effettive dipendono dalla copertura, dal segnale e dal traffico.
-], "docente-p16-mezzi-1.png")
-
-// Slide 32; precedente versione 47: 37.
-#illustrazione("Le soluzioni per la casa", "FTTH, FTTC e ADSL", [
-Il provider offre diverse tecnologie secondo la *copertura* disponibile.
-
-*FTTH* (*Fiber To The Home*): la fibra ottica arriva fino all’abitazione.
-
-*FTTC* (*Fiber To The Cabinet*): la fibra arriva all’armadio stradale; l’ultimo tratto è in *rame*.
-
-*ADSL*: il collegamento usa il cavo telefonico in rame dalla centrale fino a casa. È una tecnologia più vecchia e generalmente più lenta.
-], "docente-p17-mezzi-1.png")
-
-// Slide 33; precedente versione 47: 38.
-#illustrazione("I cavi sottomarini", "La rete che collega i continenti", [
-Anche quando usiamo Wi-Fi o rete mobile, il viaggio dei dati può proseguire attraverso *cavi in fibra ottica*.
-
-I *cavi sottomarini* collegano i continenti. Sono protetti da più strati e vengono posati sul fondale da apposite navi.
-
-#link("https://map.kmcd.dev/")[*Esplora la mappa interattiva dei cavi sottomarini*]. Possiamo osservare i collegamenti e scegliere un cavo per conoscerne il percorso.
-], "docente-p18-mezzi-1.png")
-
-// Slide 34; precedente versione 47: 39.
-#lezione("Il provider Internet", "La rete che ci collega alle altre reti")[
-Un *ISP* (*Internet Service Provider*) è un’azienda che fornisce l’accesso a Internet e gestisce una propria rete. *TIM* e *iliad* sono due esempi.
-
-Il provider collega la rete di casa o della scuola alla propria rete e trasporta i dati verso altre reti e verso la destinazione.
-
-Possiamo attivare una *linea fissa* per la casa oppure un’*offerta mobile* con SIM per lo smartphone. Tecnologie e prestazioni dipendono dalla copertura disponibile.
-]
 
 // Slide 35; precedente versione 47: 40.
 #lezione("Scegliere un abbonamento", "Velocità, quantità di dati e costo")[

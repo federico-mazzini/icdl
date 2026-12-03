@@ -29,7 +29,7 @@
     "Corrette soltanto le inesattezze necessarie su HTTP stateless, connessioni persistenti, cookie/password e riservatezza; nessun approfondimento tecnico aggiuntivo.",
     "Eliminata la pagina sulla cache (precedente 23) su richiesta esplicita; non reinserirla automaticamente.",
     "Sostituite le precedenti 36, 38–41 con la sequenza del docente su mezzi trasmissivi. Il satellite non è riproposto nel blocco sostituito.",
-    "Cavi sottomarini: una sola pagina con link della fonte https://map.kmcd.dev/ verificato; omesse statistiche e misure datate del riferimento e le didascalie provvisorie.",
+    "Cavi sottomarini: una sola pagina con link della fonte https://www.submarinecablemap.com/ verificato; omesse statistiche e misure datate del riferimento e le didascalie provvisorie.",
     "Panoramica: omesse garanzie assolute su sicurezza/velocità costante dei cavi e inferiorità di ogni wireless; conservati mezzi e differenze pratiche."
   ],
   "verifiche_primarie": [
@@ -103,7 +103,7 @@
     },
     {
       "argomento": "Mappa interattiva dei cavi sottomarini, link del docente",
-      "url": "https://map.kmcd.dev/",
+      "url": "https://www.submarinecablemap.com/",
       "data_consultazione": "2026-11-30"
     },
     {
@@ -138,7 +138,7 @@
         "5.1.1"
       ],
       "immagini": [
-        "rete-web-dispositivi.png"
+        "rete-immagine-docente.png"
       ],
       "slide": 2,
       "slide_precedente": 2,
@@ -227,6 +227,164 @@
     },
     {
       "riferimenti": [
+        "5.2.1"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_50": null,
+      "intervento": "mezzi trasmissivi dal PDF del docente",
+      "pagine_riferimento_internet_docente": [
+        11,
+        12
+      ],
+      "slide": 6,
+      "titolo": "I mezzi trasmissivi",
+      "sottotitolo": "Come sono collegati i dispositivi",
+      "immagini": [
+        "docente-p12-mezzi-1.png",
+        "docente-p12-mezzi-2.png"
+      ],
+      "slide_versione_51_prima_riduzione": 36,
+      "slide_versione_47_prima_eliminazioni": 32
+    },
+    {
+      "riferimenti": [
+        "5.2.1"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_50": null,
+      "intervento": "mezzi trasmissivi dal PDF del docente",
+      "pagine_riferimento_internet_docente": [
+        13
+      ],
+      "slide": 7,
+      "titolo": "Il doppino",
+      "sottotitolo": "Segnali elettrici nei fili di rame",
+      "immagini": [
+        "docente-p13-mezzi-1.png",
+        "docente-p13-mezzi-2.png"
+      ],
+      "slide_versione_51_prima_riduzione": 37,
+      "slide_versione_47_prima_eliminazioni": 33
+    },
+    {
+      "riferimenti": [
+        "5.2.1"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_50": null,
+      "intervento": "mezzi trasmissivi dal PDF del docente",
+      "pagine_riferimento_internet_docente": [
+        14
+      ],
+      "slide": 8,
+      "titolo": "La fibra ottica",
+      "sottotitolo": "Impulsi luminosi nelle fibre di vetro",
+      "immagini": [
+        "docente-p14-mezzi-1.png"
+      ],
+      "slide_versione_51_prima_riduzione": 38,
+      "slide_versione_47_prima_eliminazioni": 34
+    },
+    {
+      "riferimenti": [
+        "5.2.1"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_50": null,
+      "intervento": "mezzi trasmissivi dal PDF del docente",
+      "pagine_riferimento_internet_docente": [
+        15
+      ],
+      "slide": 9,
+      "titolo": "Il Wi-Fi",
+      "sottotitolo": "Onde radio tra il dispositivo e l’access point",
+      "immagini": [
+        "docente-p15-mezzi-1.png"
+      ],
+      "slide_versione_51_prima_riduzione": 39,
+      "slide_versione_47_prima_eliminazioni": 35
+    },
+    {
+      "riferimenti": [
+        "5.2.1"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_50": null,
+      "intervento": "mezzi trasmissivi dal PDF del docente",
+      "pagine_riferimento_internet_docente": [
+        16
+      ],
+      "slide": 10,
+      "titolo": "4G e 5G",
+      "sottotitolo": "Il collegamento alla rete cellulare",
+      "immagini": [
+        "docente-p16-mezzi-1.png"
+      ],
+      "slide_versione_51_prima_riduzione": 40,
+      "slide_versione_47_prima_eliminazioni": 36
+    },
+    {
+      "riferimenti": [
+        "5.2.1"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_50": null,
+      "intervento": "mezzi trasmissivi dal PDF del docente",
+      "pagine_riferimento_internet_docente": [
+        17
+      ],
+      "slide": 11,
+      "titolo": "Le soluzioni per la casa",
+      "sottotitolo": "FTTH, FTTC e ADSL",
+      "immagini": [
+        "docente-p17-mezzi-1.png"
+      ],
+      "slide_versione_51_prima_riduzione": 41,
+      "slide_versione_47_prima_eliminazioni": 37
+    },
+    {
+      "riferimenti": [
+        "5.2.1"
+      ],
+      "pagine_ebook": [],
+      "slide_versione_50": null,
+      "intervento": "mezzi trasmissivi dal PDF del docente",
+      "pagine_riferimento_internet_docente": [
+        18,
+        19,
+        20
+      ],
+      "slide": 12,
+      "titolo": "I cavi sottomarini",
+      "sottotitolo": "La rete che collega i continenti",
+      "immagini": [
+        "docente-p18-mezzi-1.png"
+      ],
+      "slide_versione_51_prima_riduzione": 42,
+      "slide_versione_47_prima_eliminazioni": 38
+    },
+    {
+      "titolo": "Il provider Internet",
+      "sottotitolo": "La rete che ci collega alle altre reti",
+      "pagine_ebook": [
+        64
+      ],
+      "riferimenti": [
+        "5.2.2"
+      ],
+      "immagini": [],
+      "slide": 13,
+      "slide_precedente": 23,
+      "intervento": "conservata",
+      "slide_precedente_revisione": 23,
+      "pagine_riferimento_internet_docente": [],
+      "slide_versione_precedente": 23,
+      "slide_versione_50": 42,
+      "slide_versione_51_prima_riduzione": 43,
+      "slide_versione_47_prima_eliminazioni": 39
+    },
+    {
+      "riferimenti": [
         "5.1.2"
       ],
       "pagine_ebook": [],
@@ -235,7 +393,7 @@
         41
       ],
       "intervento": "Solo titolo al centro, eliminato il restante contenuto su richiesta del docente.",
-      "slide": 6,
+      "slide": 14,
       "titolo": "Il World Wide Web",
       "sottotitolo": "",
       "immagini": [],
@@ -255,7 +413,7 @@
         45
       ],
       "intervento": "Definizione della precedente 6 unita a tutti i punti della precedente 8.",
-      "slide": 7,
+      "slide": 15,
       "titolo": "Il World Wide Web",
       "sottotitolo": "Gli elementi del Web",
       "immagini": [],
@@ -274,7 +432,7 @@
         43
       ],
       "intervento": "Pagina sulla nascita del Web spostata dalla 7 alla 8, invariata salvo il contatore.",
-      "slide": 8,
+      "slide": 16,
       "titolo": "La nascita del Web",
       "sottotitolo": "La prima pagina della storia",
       "immagini": [
@@ -296,7 +454,7 @@
       ],
       "intervento": "conservata",
       "nota_adattamento": "Testo e immagine della sezione client-server del docente, adattati allo spazio di proiezione.",
-      "slide": 9,
+      "slide": 17,
       "titolo": "Il modello client-server",
       "sottotitolo": "Il client chiede, il server risponde",
       "immagini": [
@@ -316,7 +474,7 @@
         48
       ],
       "intervento": "conservata",
-      "slide": 10,
+      "slide": 18,
       "titolo": "Gli ipertesti",
       "sottotitolo": "Scegliere il percorso di lettura",
       "immagini": [
@@ -337,7 +495,7 @@
         51
       ],
       "intervento": "conservata",
-      "slide": 11,
+      "slide": 19,
       "titolo": "HTML",
       "sottotitolo": "La struttura e il contenuto della pagina",
       "immagini": [],
@@ -356,7 +514,7 @@
       ],
       "intervento": "conservata",
       "nota_adattamento": "Esempio didattico nuovo in testo Typst e codice modificabili; non è una schermata simulata di browser.",
-      "slide": 12,
+      "slide": 20,
       "titolo": "Dal codice alla pagina",
       "sottotitolo": "Il browser interpreta l’HTML",
       "immagini": [],
@@ -376,7 +534,7 @@
         54
       ],
       "intervento": "Accorpate le precedenti 15 e 16: definizione generale degli URL e cenno alle maiuscole nel percorso; rimossi URI, tabella ed esempi dettagliati.",
-      "slide": 13,
+      "slide": 21,
       "titolo": "Gli URL",
       "sottotitolo": "Gli indirizzi delle risorse nel Web",
       "immagini": [],
@@ -396,7 +554,7 @@
       ],
       "intervento": "conservata",
       "nota_adattamento": "Completate le due pagine abbozzate con tre punti di base.",
-      "slide": 14,
+      "slide": 22,
       "titolo": "Il browser",
       "sottotitolo": "Il programma con cui navighiamo",
       "immagini": [],
@@ -418,7 +576,7 @@
         "http-barra-ritaglio.svg",
         "http-barra-chromium.png"
       ],
-      "slide": 15,
+      "slide": 23,
       "slide_precedente": 27,
       "intervento": "conservata",
       "slide_precedente_revisione": 29,
@@ -441,7 +599,7 @@
         "5.2.3"
       ],
       "immagini": [],
-      "slide": 16,
+      "slide": 24,
       "slide_precedente": 27,
       "intervento": "conservata",
       "schema_nativo": true,
@@ -467,7 +625,7 @@
       "immagini": [
         "http-accesso-firefox.png"
       ],
-      "slide": 17,
+      "slide": 25,
       "slide_precedente": 27,
       "intervento": "conservata",
       "slide_precedente_revisione": 31,
@@ -490,7 +648,7 @@
         "5.2.3"
       ],
       "immagini": [],
-      "slide": 18,
+      "slide": 26,
       "slide_precedente": 27,
       "intervento": "conservata",
       "slide_precedente_revisione": 32,
@@ -514,7 +672,7 @@
       ],
       "intervento": "conservata",
       "nota_adattamento": "Corretti il riferimento al salvataggio delle password e la rassicurazione assoluta sulla riservatezza.",
-      "slide": 19,
+      "slide": 27,
       "titolo": "I cookie",
       "sottotitolo": "Ricordare la sessione e le preferenze",
       "immagini": [],
@@ -532,7 +690,7 @@
         "5.1.3"
       ],
       "immagini": [],
-      "slide": 20,
+      "slide": 28,
       "slide_precedente": 15,
       "intervento": "conservata",
       "schema_nativo": true,
@@ -556,7 +714,7 @@
         "5.1.2"
       ],
       "immagini": [],
-      "slide": 21,
+      "slide": 29,
       "slide_precedente": 10,
       "intervento": "conservata",
       "schema_nativo": true,
@@ -577,7 +735,7 @@
         "5.1.2"
       ],
       "immagini": [],
-      "slide": 22,
+      "slide": 30,
       "slide_precedente": 11,
       "intervento": "conservata",
       "slide_precedente_revisione": 11,
@@ -597,7 +755,7 @@
         "5.1.3"
       ],
       "immagini": [],
-      "slide": 23,
+      "slide": 31,
       "slide_precedente": 13,
       "intervento": "conservata",
       "slide_precedente_revisione": 13,
@@ -617,7 +775,7 @@
         "5.1.4"
       ],
       "immagini": [],
-      "slide": 24,
+      "slide": 32,
       "slide_precedente": 16,
       "intervento": "conservata",
       "slide_precedente_revisione": 15,
@@ -639,7 +797,7 @@
         "5.2.2"
       ],
       "immagini": [],
-      "slide": 25,
+      "slide": 33,
       "slide_precedente": 17,
       "intervento": "conservata",
       "schema_nativo": true,
@@ -661,7 +819,7 @@
         "5.1.5"
       ],
       "immagini": [],
-      "slide": 26,
+      "slide": 34,
       "slide_precedente": 18,
       "intervento": "conservata",
       "schema_nativo": true,
@@ -671,164 +829,6 @@
       "slide_versione_50": 37,
       "slide_versione_51_prima_riduzione": 35,
       "slide_versione_47_prima_eliminazioni": 31
-    },
-    {
-      "riferimenti": [
-        "5.2.1"
-      ],
-      "pagine_ebook": [],
-      "slide_versione_50": null,
-      "intervento": "mezzi trasmissivi dal PDF del docente",
-      "pagine_riferimento_internet_docente": [
-        11,
-        12
-      ],
-      "slide": 27,
-      "titolo": "I mezzi trasmissivi",
-      "sottotitolo": "Come sono collegati i dispositivi",
-      "immagini": [
-        "docente-p12-mezzi-1.png",
-        "docente-p12-mezzi-2.png"
-      ],
-      "slide_versione_51_prima_riduzione": 36,
-      "slide_versione_47_prima_eliminazioni": 32
-    },
-    {
-      "riferimenti": [
-        "5.2.1"
-      ],
-      "pagine_ebook": [],
-      "slide_versione_50": null,
-      "intervento": "mezzi trasmissivi dal PDF del docente",
-      "pagine_riferimento_internet_docente": [
-        13
-      ],
-      "slide": 28,
-      "titolo": "Il doppino",
-      "sottotitolo": "Segnali elettrici nei fili di rame",
-      "immagini": [
-        "docente-p13-mezzi-1.png",
-        "docente-p13-mezzi-2.png"
-      ],
-      "slide_versione_51_prima_riduzione": 37,
-      "slide_versione_47_prima_eliminazioni": 33
-    },
-    {
-      "riferimenti": [
-        "5.2.1"
-      ],
-      "pagine_ebook": [],
-      "slide_versione_50": null,
-      "intervento": "mezzi trasmissivi dal PDF del docente",
-      "pagine_riferimento_internet_docente": [
-        14
-      ],
-      "slide": 29,
-      "titolo": "La fibra ottica",
-      "sottotitolo": "Impulsi luminosi nelle fibre di vetro",
-      "immagini": [
-        "docente-p14-mezzi-1.png"
-      ],
-      "slide_versione_51_prima_riduzione": 38,
-      "slide_versione_47_prima_eliminazioni": 34
-    },
-    {
-      "riferimenti": [
-        "5.2.1"
-      ],
-      "pagine_ebook": [],
-      "slide_versione_50": null,
-      "intervento": "mezzi trasmissivi dal PDF del docente",
-      "pagine_riferimento_internet_docente": [
-        15
-      ],
-      "slide": 30,
-      "titolo": "Il Wi-Fi",
-      "sottotitolo": "Onde radio tra il dispositivo e l’access point",
-      "immagini": [
-        "docente-p15-mezzi-1.png"
-      ],
-      "slide_versione_51_prima_riduzione": 39,
-      "slide_versione_47_prima_eliminazioni": 35
-    },
-    {
-      "riferimenti": [
-        "5.2.1"
-      ],
-      "pagine_ebook": [],
-      "slide_versione_50": null,
-      "intervento": "mezzi trasmissivi dal PDF del docente",
-      "pagine_riferimento_internet_docente": [
-        16
-      ],
-      "slide": 31,
-      "titolo": "4G e 5G",
-      "sottotitolo": "Il collegamento alla rete cellulare",
-      "immagini": [
-        "docente-p16-mezzi-1.png"
-      ],
-      "slide_versione_51_prima_riduzione": 40,
-      "slide_versione_47_prima_eliminazioni": 36
-    },
-    {
-      "riferimenti": [
-        "5.2.1"
-      ],
-      "pagine_ebook": [],
-      "slide_versione_50": null,
-      "intervento": "mezzi trasmissivi dal PDF del docente",
-      "pagine_riferimento_internet_docente": [
-        17
-      ],
-      "slide": 32,
-      "titolo": "Le soluzioni per la casa",
-      "sottotitolo": "FTTH, FTTC e ADSL",
-      "immagini": [
-        "docente-p17-mezzi-1.png"
-      ],
-      "slide_versione_51_prima_riduzione": 41,
-      "slide_versione_47_prima_eliminazioni": 37
-    },
-    {
-      "riferimenti": [
-        "5.2.1"
-      ],
-      "pagine_ebook": [],
-      "slide_versione_50": null,
-      "intervento": "mezzi trasmissivi dal PDF del docente",
-      "pagine_riferimento_internet_docente": [
-        18,
-        19,
-        20
-      ],
-      "slide": 33,
-      "titolo": "I cavi sottomarini",
-      "sottotitolo": "La rete che collega i continenti",
-      "immagini": [
-        "docente-p18-mezzi-1.png"
-      ],
-      "slide_versione_51_prima_riduzione": 42,
-      "slide_versione_47_prima_eliminazioni": 38
-    },
-    {
-      "titolo": "Il provider Internet",
-      "sottotitolo": "La rete che ci collega alle altre reti",
-      "pagine_ebook": [
-        64
-      ],
-      "riferimenti": [
-        "5.2.2"
-      ],
-      "immagini": [],
-      "slide": 34,
-      "slide_precedente": 23,
-      "intervento": "conservata",
-      "slide_precedente_revisione": 23,
-      "pagine_riferimento_internet_docente": [],
-      "slide_versione_precedente": 23,
-      "slide_versione_50": 42,
-      "slide_versione_51_prima_riduzione": 43,
-      "slide_versione_47_prima_eliminazioni": 39
     },
     {
       "titolo": "Scegliere un abbonamento",
@@ -1077,7 +1077,7 @@
       "data_consultazione": "2026-11-30",
       "sha256": "22745f67888a415e2cd8c95610cf4ae6ac45aa438efdb4295bcc3699cfd9e74f",
       "slide": [
-        15
+        23
       ]
     },
     {
@@ -1088,7 +1088,7 @@
       "data_consultazione": "2026-11-30",
       "sha256": "2a6eaced0be28f0b7f7456f550aca28d75f2f2c591c53d3f17dfc73138c7ec7f",
       "slide": [
-        17
+        25
       ]
     },
     {
@@ -1099,7 +1099,7 @@
       "data_consultazione": "2026-11-30",
       "sha256": "bc78f723233ef7f01b43b32b8ce6aa37f9e8b0c379af90e98af4475db4a67786",
       "slide": [
-        15
+        23
       ]
     },
     {
@@ -1125,7 +1125,7 @@
       "trattamento": "SVG di ritaglio: bitmap originale incorporata senza alterazioni; annotazioni native nel sorgente Typst.",
       "sha256": "d6a72c2b7f4fcb0429bea55ff83ef838dddfa32bcb9bc6cc2ce70f372bd179f1",
       "slide": [
-        15
+        23
       ]
     },
     {
@@ -1152,9 +1152,7 @@
       "trattamento": "Immagine originale senza modifiche, mantenute le proporzioni.",
       "data_consultazione": "2026-11-30",
       "sha256": "2da1d40342bfa460ad0cd6b3d573c5095d4fd016b30e91855e3348dd939eaaa7",
-      "slide": [
-        2
-      ]
+      "slide": []
     },
     {
       "file": "lan-casa-web.png",
@@ -1210,7 +1208,7 @@
       "trattamento": "Immagine estratta senza ridisegno o alterazioni.",
       "sha256": "ab15701304eb011083ab04a852ea9799201751ba0b99e698d9628d9db03b2e01",
       "slide": [
-        8
+        16
       ]
     },
     {
@@ -1222,7 +1220,7 @@
       "trattamento": "Immagine originale estratta con la maschera alpha del PDF, senza ridisegno o alterazioni.",
       "sha256": "92a21c00dfcf5b67515b1d5b3d4f1ba14ec13326d9be654e76c3cc02721e5272",
       "slide": [
-        9
+        17
       ],
       "xref_pdf": 391,
       "smask_pdf": 393
@@ -1236,7 +1234,7 @@
       "trattamento": "Immagine estratta senza ridisegno o alterazioni.",
       "sha256": "e9dc37f2c963bbb347f56522745326d6511176cd96a2c4084750c63356712c56",
       "slide": [
-        10
+        18
       ]
     },
     {
@@ -1247,7 +1245,7 @@
       "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
       "sha256": "7ee4e9c49100008a2350888cb1cdab7f7348f343c85efccab58f9b19fb999a98",
       "slide": [
-        27
+        6
       ]
     },
     {
@@ -1258,7 +1256,7 @@
       "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
       "sha256": "eeca0b9087fe75ea51a68dfa9226dd79f9bc0e4501d55a0a24c48cafb655657f",
       "slide": [
-        27
+        6
       ]
     },
     {
@@ -1269,7 +1267,7 @@
       "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
       "sha256": "f40e8c7e43020684090f0841b844ed6a16a1fefbacb1e3e3f5c335f170a47347",
       "slide": [
-        28
+        7
       ]
     },
     {
@@ -1280,7 +1278,7 @@
       "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
       "sha256": "1db9e43ef3d4b4bbcb702014be488cd057ef43620604b3b322c330b2dd29da0d",
       "slide": [
-        28
+        7
       ]
     },
     {
@@ -1291,7 +1289,7 @@
       "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
       "sha256": "0583cd7807368262f4e631649ec6b0ca26c552efa3d8fc9ca173a4629c465303",
       "slide": [
-        29
+        8
       ]
     },
     {
@@ -1303,7 +1301,7 @@
       "sha256": "d96083d8a5b27b55402dd6183db3c8126392a0389f21a0f94a4fe0fcdf6de9c2",
       "slide": [
         4,
-        30
+        9
       ]
     },
     {
@@ -1314,7 +1312,7 @@
       "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
       "sha256": "cc041f33c9f6e0d86cd4b7fc4c92c55c5f13547966ebe15b773d55dd2b805c2c",
       "slide": [
-        31
+        10
       ]
     },
     {
@@ -1325,7 +1323,7 @@
       "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
       "sha256": "ffab9d678f723f0dd7a1da2949172dd982f1616d70b8422618aa73fdd5be822e",
       "slide": [
-        32
+        11
       ]
     },
     {
@@ -1336,7 +1334,7 @@
       "trattamento": "Estrazione della bitmap originale con eventuale maschera alpha; nessun ridisegno.",
       "sha256": "f863239ce2ff0dc614a686686d1a0b9e30580bda62caecf5e67b60b078e2f384",
       "slide": [
-        33
+        12
       ]
     },
     {
@@ -1439,6 +1437,15 @@
         3,
         5
       ]
+    },
+    {
+      "file": "rete-immagine-docente.png",
+      "fonte": "Immagine allegata dal docente nella chat del 1 dicembre 2026",
+      "sha256": "4792b4f5c170626baf92782473a7431a2c289c1eba7823433bcaf5a2da4ece3f",
+      "slide": [
+        2
+      ],
+      "trattamento": "Originale intatto, visualizzato proporzionalmente senza ritagli."
     }
   ],
   "revisione": "Eliminate le precedenti slide 20 (DNS), 22 (motori di ricerca), 23 (cloud), 24 (posta elettronica) e 27 (VoIP) dalla versione di 47 pagine. Totale: 42 slide.",
@@ -1641,7 +1648,7 @@
     "cavi_sottomarini": {
       "pagina": 33,
       "numero_pagine": 1,
-      "link_pdf_verificato": "https://map.kmcd.dev/"
+      "link_pdf_verificato": "https://www.submarinecablemap.com/"
     },
     "fonte_docente_invariata": true,
     "revisione_classificazione": {
@@ -2109,6 +2116,62 @@
         "46": 41,
         "47": 42
       }
+    },
+    {
+      "data": "2026-12-01",
+      "intervento": "Spostate le precedenti slide 27–34 alle pagine 6–13, prima della copertina WWW, ora pagina 14. Contenuti invariati, totale 42 pagine.",
+      "ordine_pagine_precedenti": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "data": "2026-12-01",
+      "intervento": "Pagina 2: sostituita immagine con allegato del docente; rimosso il paragrafo sulla vecchia immagine e la definizione di switch."
+    },
+    {
+      "data": "2026-12-01",
+      "intervento": "Link richiesti dal docente: Opte (https://www.opte.org/the-internet) a pagina 2 e Submarine Cable Map (https://www.submarinecablemap.com/) a pagina 12 in sostituzione del precedente collegamento."
     }
   ]
 }
