@@ -5,6 +5,17 @@ cd "$(dirname "${BASH_SOURCE[0]}")/.."
 build_dir=$(mktemp -d)
 trap 'rm -rf "$build_dir"' EXIT
 
+if [[ "${1:-}" == --capitolo-6 ]]; then
+  name='6 - Sicurezza e benessere'
+  printf 'Compilo %s.typ\n' "$name"
+  typst compile --root . "src/$name.typ" "$build_dir/$name.pdf"
+  test -s "$build_dir/$name.pdf"
+  mkdir -p tmp/anteprime
+  cp "$build_dir/$name.pdf" tmp/anteprime/
+  printf 'Anteprima locale: tmp/anteprime/%s.pdf\n' "$name"
+  exit
+fi
+
 # Pubblica soltanto i cinque capitoli numerati; gli originali restano archiviati.
 sources=(src/[1-5]\ -\ *.typ)
 if [[ "${#sources[@]}" -ne 5 ]]; then

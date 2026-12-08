@@ -372,11 +372,11 @@ Il provider offre diverse tecnologie secondo la *copertura* disponibile.
 
 // Slide 12; precedente versione 47: 38.
 #illustrazione("I cavi sottomarini", "La rete che collega i continenti", [
-Anche quando usiamo Wi-Fi o rete mobile, il viaggio dei dati può proseguire attraverso *cavi in fibra ottica*.
+Anche quando usiamo Wi-Fi o rete mobile, solitamente il viaggio dei dati prosegue attraverso *cavi in fibra ottica*.
 
-I *cavi sottomarini* collegano i continenti. Sono protetti da più strati e vengono posati sul fondale da apposite navi.
+I collegamenti tra parti lontane del mondo, come due continenti, avvengono tramite *cavi in fibra ottica* posati sui fondali marini.
 
-#link("https://www.submarinecablemap.com/")[*Esplora la mappa interattiva dei cavi sottomarini*]. Possiamo osservare i collegamenti e scegliere un cavo per conoscerne il percorso.
+#link("https://www.submarinecablemap.com/")[*Esplora la mappa interattiva dei cavi sottomarini*].
 ], "docente-p18-mezzi-1.png")
 
 // Slide 13; precedente versione 47: 39.
@@ -399,7 +399,6 @@ Il *World Wide Web*, o *WWW*, è un insieme di documenti e risorse distribuiti i
 
 - Il modello *client-server*: il browser richiede le risorse e il server risponde.
 - Gli *ipertesti* e l’*HTML*: le pagine contengono testi, immagini e collegamenti.
-- Gli *indirizzi*, come gli *URL*: identificano le risorse e indicano come raggiungerle.
 - I protocolli *HTTP* e *HTTPS*: stabiliscono come browser e server si scambiano i dati.
 ]
 
@@ -418,27 +417,23 @@ La navigazione nel Web si basa sul modello *client-server*.
 
 Il *client* richiede una risorsa o un servizio. Il *server* conserva le risorse, riceve le richieste e invia le risposte.
 
-È il meccanismo *request-response*: il client chiede, il server risponde.
-
-Per rispondere, il server deve essere *acceso e raggiungibile* sulla rete.
+Questo meccanismo prende il nome di *request-response*: il client chiede, il server risponde.
 ], "docente-p47-client-server.png")
 
 // Slide 18; precedente versione 47: 10.
 #illustrazione("Gli ipertesti", "Scegliere il percorso di lettura", [
 Un *ipertesto* è un documento elettronico che contiene *collegamenti*, detti anche *link*, verso altre parti del documento o verso altri documenti.
 
-La lettura può essere *non lineare*: scegliamo quale collegamento seguire e quale percorso intraprendere.
-
-Le pagine del World Wide Web sono generalmente ipertesti.
+Nell’immagine viene rappresentato un esempio di navigazione degli ipertesti, che tipicamente *non è lineare* e non segue uno specifico ordine.
 ], "docente-p48-ipertesti.png")
 
 // Slide 19; precedente versione 47: 11.
 #lezione("HTML", "La struttura e il contenuto della pagina")[
-*HTML* significa *HyperText Markup Language*: è il linguaggio utilizzato per descrivere la struttura e il contenuto di una pagina Web.
+*HTML* significa *HyperText Markup Language*: è il linguaggio utilizzato per descrivere la struttura e il contenuto testuale e grafico di una pagina web.
 
-È un linguaggio di *markup*, non un linguaggio di programmazione: le sue etichette indicano il ruolo delle parti della pagina.
+Un linguaggio di *markup* usa etichette chiamate *tag* per indicare come sono organizzati i contenuti e quale ruolo hanno. Il browser legge queste etichette per interpretare e mostrare la pagina.
 
-Con HTML descriviamo *titoli*, *paragrafi*, *immagini*, *link*, *liste* e *tabelle*. Il browser interpreta queste indicazioni per mostrare la pagina.
+Con HTML possiamo quindi rappresentare il testo come *titoli*, *paragrafi*, *liste* e *tabelle*, e inserire *immagini* e *link*.
 ]
 
 // Slide 20; precedente versione 47: 12.
@@ -461,30 +456,34 @@ Con HTML descriviamo *titoli*, *paragrafi*, *immagini*, *link*, *liste* e *tabel
     - Orari
     - Contatti
   ])
-  #segno(0,314,832,[Le etichette descrivono le parti; il browser mostra il contenuto.],size:23)
 ]
 
 // Slide 21; precedente versione 47: 13.
 #lezione("Gli URL", "Gli indirizzi delle risorse nel Web")[
-Un *URL* (*Uniform Resource Locator*) è l’*indirizzo di una risorsa sul Web*: può indicare una pagina, un’immagine o un file.
+Un *URL* è l’*indirizzo di una risorsa sul Web*, come una pagina, un’immagine o un file.
 
-Comprende il *protocollo*, il *nome del sito* e, quando presente, il *percorso* della risorsa.
+Indica *quale server raggiungere* e *quale risorsa aprire*.
 
-Lo scriviamo nella *barra degli indirizzi* del browser oppure lo apriamo attraverso un *link*.
-
-Nel percorso, maiuscole e minuscole possono fare differenza: per evitare errori, copiamo l’indirizzo completo.
+Per aprire la risorsa, si scrive l’URL nella *barra degli indirizzi* del browser oppure si fa clic su un *link*.
 ]
 
-// Slide 22; precedente versione 47: 14.
+// Slide 22; esempio reale richiesto dal docente.
+#lezione("Un esempio di URL", "La pagina Internet di Wikipedia")[
+#link("https://it.wikipedia.org/wiki/Internet")[#raw("https://it.wikipedia.org/wiki/Internet")]
+
+- `https://` indica il *protocollo*, cioè le regole della comunicazione;
+- *it.wikipedia.org* indica il *server* che ospita Wikipedia in italiano;
+- `/wiki/Internet` indica la *pagina* da aprire: la voce Internet.
+]
+
+// Slide 23; precedente versione 47: 14.
 #lezione("Il browser", "Il programma con cui navighiamo")[
 - Il *browser* permette di aprire le pagine del Web: Firefox, Chrome ed Edge sono alcuni esempi.
 - Riceve dal server il codice della pagina, lo interpreta e mostra testi, immagini e collegamenti.
 - La *barra degli indirizzi* permette di aprire un URL; schede, Indietro e Avanti aiutano a muoversi tra le pagine.
-
-Il browser è un programma; un *motore di ricerca* è un servizio che possiamo utilizzare al suo interno.
 ]
 
-// Slide 23; precedente versione 47: 15.
+// Slide 24; precedente versione 47: 15.
 #tavola("HTTP e HTTPS nel browser", "Riconoscere la protezione della connessione")[
   #segno(0,0,390,[*HTTPS* — connessione cifrata],size:24,tinta:petrolio)
   #place(top+left,dx:0pt,dy:48pt,figura("https-lucchetto-firefox.png",390,75))
@@ -496,30 +495,7 @@ Il browser è un programma; un *motore di ricerca* è un servizio che possiamo u
   #place(top+left,dy:238pt,testo-misurato(832,105,[Il browser può nascondere #text(weight: "bold", "https://"): cliccando sulla barra si può leggere l’indirizzo completo. Nelle versioni recenti il lucchetto può essere sostituito da un’altra icona: aprire le informazioni della connessione.],corpo:24))
 ]
 
-// Slide 24; precedente versione 47: 16.
-#tavola("Perché HTTPS protegge i dati", "La password è cifrata durante il tragitto")[
-  #https-dati()
-]
-
-// Slide 25; precedente versione 47: 17.
-#illustrazione("Una password su HTTP", "Il browser segnala il rischio", [
-Nella schermata Firefox avvisa che la pagina di accesso *non usa una connessione sicura*.
-
-Se inviamo una password tramite *HTTP*, chi riesce a intercettare quel traffico può leggerla.
-
-Con *HTTPS* la password viaggia cifrata. Non inseriamo credenziali in una pagina che il browser segnala come non sicura.
-], "http-accesso-firefox.png")
-
-// Slide 26; precedente versione 47: 18.
-#lezione("Che cosa garantisce HTTPS", "Connessione protetta e sito affidabile")[
-Con HTTPS, *TLS* protegge la riservatezza dei dati e permette di rilevare manomissioni durante il trasferimento.
-
-Il browser controlla anche il *certificato* del sito: deve essere valido per il dominio che compare nell’indirizzo.
-
-Il lucchetto non garantisce che un venditore sia onesto: anche un sito truffa può avere HTTPS. Prima di pagare o accedere, controlliamo il *nome del sito*, non soltanto l’icona.
-]
-
-// Slide 27; precedente versione 47: 19.
+// Slide 25; precedente versione 47: 19.
 #lezione("I cookie", "Ricordare la sessione e le preferenze")[
 I *cookie* sono piccoli dati che il sito fa conservare al browser e che possono essere rinviati al sito nelle visite successive.
 
@@ -528,7 +504,7 @@ Servono, per esempio, a mantenere l’*accesso*, ricordare una *preferenza* o as
 Alcuni cookie possono essere usati per il *tracciamento*: nelle impostazioni del sito e del browser possiamo gestirli.
 ]
 
-// Slide 28; precedente versione 47: 21.
+// Slide 26; precedente versione 47: 21.
 #scheda("La VPN", "Un collegamento privato attraverso Internet", [
 Una *VPN* (*Virtual Private Network*, rete privata virtuale) crea un collegamento protetto attraverso una rete pubblica come Internet.
 
@@ -537,25 +513,7 @@ Può permettere a un dipendente che lavora da casa di accedere alle risorse inte
 I dati viaggiano in un collegamento cifrato, spesso descritto come un *tunnel*. L’accesso resta limitato alle risorse autorizzate.
 ], vpn())
 
-// Slide 29; precedente versione 47: 25.
-#scheda("L’indirizzo e-mail", "La casella del destinatario", [
-Un *indirizzo e-mail* identifica la casella del destinatario.
-
-La *chiocciola* separa il nome della casella dal *dominio* del servizio che la ospita.
-
-Possiamo ricevere *spam* o allegati pericolosi: prima di aprirli, controlliamo mittente e contenuto del messaggio.
-], indirizzo())
-
-// Slide 30; precedente versione 47: 26.
-#lezione("La messaggistica istantanea", "Messaggi, gruppi e file")[
-La *messaggistica istantanea* (*IM*) permette di scambiare messaggi, file e fotografie con i propri contatti.
-
-Per esempio, con *WhatsApp* possiamo avvisare un compagno di un cambio di orario o inviare la foto di un appunto.
-
-In un *gruppo* possiamo organizzarci per un lavoro insieme. La conversazione può avvenire in diretta oppure riprendere quando i partecipanti leggono i messaggi.
-]
-
-// Slide 31; precedente versione 47: 28.
+// Slide 27; precedente versione 47: 28.
 #lezione("La intranet", "Una rete privata dell’organizzazione")[
 Una *intranet* è una rete privata che usa le tecnologie di Internet per mettere informazioni e servizi a disposizione degli utenti autorizzati.
 
@@ -564,7 +522,7 @@ Per esempio, i dipendenti di un’azienda possono consultare procedure interne e
 L’accesso è riservato. Una intranet può anche essere collegata a Internet, mantenendo protette le proprie risorse interne.
 ]
 
-// Slide 32; precedente versione 47: 29.
+// Slide 28; precedente versione 47: 29.
 #lezione("La velocità di trasferimento", "Quanti bit passano in un secondo")[
 La *velocità di trasferimento* indica quanti dati vengono trasmessi nell’unità di tempo. Si misura in *bit per secondo* e nei suoi multipli.
 
@@ -579,16 +537,7 @@ La *velocità di trasferimento* indica quanti dati vengono trasmessi nell’unit
 Il *bit* (b) è diverso dal *byte* (B): *1 byte = 8 bit*.
 ]
 
-// Slide 33; precedente versione 47: 30.
-#scheda("La velocità effettiva", "Il collegamento può essere più o meno veloce", [
-La velocità effettiva dipende dalla *linea*, dai dispositivi e dal traffico sulla rete.
-
-Il tratto più lento del percorso può limitare tutto il trasferimento, come una strada che si restringe.
-
-Anche il *Wi-Fi di casa* può rallentare una linea veloce. La velocità massima dell’offerta non coincide sempre con quella ottenuta sul PC.
-], velocita())
-
-// Slide 34; precedente versione 47: 31.
+// Slide 29; precedente versione 47: 31.
 #scheda("Download e upload", "Scaricare e caricare dati", [
 Il *download* porta i dati dalla rete al nostro dispositivo: per esempio scaricare una dispensa.
 
@@ -597,84 +546,36 @@ L’*upload* porta i dati dal dispositivo alla rete: per esempio caricare il com
 Per inviare un video serve una buona velocità di upload; per scaricarlo conta quella di download.
 ], trasferimento())
 
-// Slide 35; precedente versione 47: 40.
+// Slide 30; precedente versione 47: 40.
 #lezione("Scegliere un abbonamento", "Velocità, quantità di dati e costo")[
 Prima di scegliere un’offerta confrontiamo:
 
 - le velocità di *download* e di *upload*, distinguendo i valori massimi dagli eventuali minimi garantiti;
 - la *quantità di dati* inclusa e che cosa accade quando viene superata;
 - il *costo* complessivo e le condizioni del servizio.
-
-Una tariffa *flat* prevede un costo fisso; occorre comunque leggere quali limiti e condizioni sono applicati.
 ]
 
-// Slide 36; precedente versione 47: 41.
-#tavola("Due esempi di abbonamento", "Prezzo, dati inclusi e costi iniziali")[
-  #place(top+left,dy:7pt,testo-misurato(832,275,[
-    #table(columns:(1.15fr,1fr,1.8fr),inset:11pt,stroke:0.6pt+rgb("#cccccc"),
-      table.header([*Offerta*],[*Costo*],[*Che cosa osservare*]),
-      [*TIM WiFi Digital*\ linea di casa], [*26,90 € / mese*\ 39,90 € iniziali],
-      [Download fino a *2,5 Gbps*; Internet e chiamate illimitati; modem in comodato.],
-      [*iliad TOP 30 MONDO*\ SIM mobile], [*12,99 € / mese*\ SIM: 9,99 €],
-      [*300 GB* in Italia; 4G/5G secondo copertura. Oltre soglia: traffico a pagamento con consenso.],
-    )
-  ],corpo:25))
-  #place(top+left,dy:288pt,testo-misurato(832,58,[Esempi consultati il *30 novembre 2026* sui siti TIM e iliad. Controllare copertura, upload, minimi garantiti e condizioni complete.],corpo:21))
+// Slide 31; esempi commerciali illustrati su richiesta del docente.
+#tavola("Due esempi di abbonamento", "Una linea di casa e una SIM mobile")[
+  #segno(0,0,500,[*TIM WiFi Digital — linea di casa*],size:25)
+  #segno(540,0,292,[*iliad — SIM mobile*],size:25)
+  #place(top+left,dx:0pt,dy:50pt,figura("offerta-tim-2026.jpg",500,205))
+  #place(top+left,dx:550pt,dy:43pt,figura("offerta-iliad-2026.jpg",265,270))
+  #place(top+left,dx:0pt,dy:270pt,testo-misurato(500,55,[Osservare *prezzo*, *velocità* e *dati inclusi*.],corpo:24))
 ]
 
-// Slide 37; precedente versione 47: 42.
-#illustrazione("Le icone della rete wireless", "Riconoscere il collegamento Wi-Fi", [
-L’icona della rete wireless permette di riconoscere il collegamento e aprire l’elenco delle reti disponibili.
-
-Il suo aspetto cambia in base al dispositivo e al sistema operativo, come mostrano gli esempi del manuale.
-
-Le tacche o le onde possono indicare la *potenza del segnale*: non dicono, da sole, se la rete è protetta.
-], "p66-04.jpeg")
-
-// Slide 38; precedente versione 47: 43.
-#illustrazione("Le reti disponibili", "Aprire l’elenco in Windows 10", [
-Per usare il Wi-Fi servono una scheda o un adattatore wireless funzionanti e il *Wi-Fi attivo*.
-
-In *Windows 10*, cliccare sull’icona della rete nella barra delle applicazioni, vicino all’orologio.
-
-Compare l’*elenco delle reti* rilevate. Controllare il nome della rete alla quale ci si vuole collegare.
-], "p66-01.jpeg")
-
-// Slide 39; precedente versione 47: 44.
-#lezione("Rete protetta e rete aperta", "La password del Wi-Fi")[
-Una rete *protetta* richiede una password o altre credenziali e usa meccanismi di protezione del collegamento.
-
-Una rete *aperta* permette di collegarsi senza una password Wi-Fi. Verifichiamo sempre il nome della rete prima di usarla.
-
-La password Wi-Fi protegge l’accesso alla rete; *HTTPS* protegge lo scambio di dati tra il browser e il sito. Sono due protezioni che agiscono su collegamenti diversi.
+// Slide 32; unisce le precedenti pagine 33 e 34.
+#tavola("Il Wi-Fi in Windows", "Scegliere la rete e inserire la password")[
+  #segno(0,0,396,[1. Scegliere la rete e premere *Connetti*.],size:24)
+  #segno(436,0,396,[2. Inserire la password e premere *Avanti*.],size:24)
+  #place(top+left,dx:0pt,dy:65pt,figura("p66-02.jpeg",396,280))
+  #place(top+left,dx:436pt,dy:65pt,figura("p66-03.jpeg",396,280))
 ]
 
-// Slide 40; precedente versione 47: 45.
-#illustrazione("Connettersi al Wi-Fi", "Scegliere la rete", [
-Nell’elenco, cliccare sul *nome della rete* desiderata.
-
-Premere *Connetti*.
-
-La casella *Connetti automaticamente* permette di ritrovare il collegamento quando la rete è disponibile: usarla per reti conosciute e affidabili.
-], "p66-02.jpeg")
-
-// Slide 41; precedente versione 47: 46.
-#illustrazione("La password del Wi-Fi", "Completare il collegamento", [
-Se richiesta, digitare la *password del Wi-Fi*, rispettando maiuscole e minuscole.
-
-Windows può chiamarla *chiave di sicurezza di rete*: in questa schermata è la password della rete Wi-Fi.
-
-Premere *Avanti* e attendere il collegamento.
-], "p66-03.jpeg")
-
-// Slide 42; precedente versione 47: 47.
+// Slide 33; precedente versione 47: 47.
 #tavola("Il pulsante WPS del router", "Collegare un dispositivo senza digitare la password")[
   #place(top+left,dx:0pt,dy:0pt,testo-misurato(350,338,[
-    Il *WPS* permette di abbinare un dispositivo compatibile, per esempio una *stampante Wi-Fi*.
-
-    Si avvia il WPS sul dispositivo e si preme il pulsante del router, seguendo il manuale del modello.
-
-    Nella foto: *TP-Link Archer AX21*. Il piccolo foro *Reset* è un comando diverso.
+    Il *WPS* è un modo per collegare un dispositivo al *Wi-Fi senza digitare la password*.
   ],corpo:24))
   #place(top+left,dx:380pt,dy:0pt,figura("router-wps-tplink.png",452,200))
   #place(top+left,dx:440pt,dy:210pt,figura("router-wps-dettaglio.svg",330,100))

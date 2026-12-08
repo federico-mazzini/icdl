@@ -8,8 +8,12 @@
 
 [**5 - Reti — PDF**](https://federico-mazzini.github.io/icdl/5%20-%20Reti.pdf) · [Sorgente Typst](src/5%20-%20Reti.typ)
 
+[**6 - Sicurezza e benessere — Sorgente Typst**](src/6%20-%20Sicurezza%20e%20benessere.typ)
+
 [**Tutti i PDF**](https://federico-mazzini.github.io/icdl/)
 
-[**Pool di domande: moduli 1, 2 e 4**](domande/)
+[**Pool di domande: moduli 1, 2, 4 e 5**](domande/)
 
 [**Script per i quattro quiz: Computer e dispositivi**](apps-script/1_computer_dispositivi/)
+
+[**Script per i quattro quiz: Reti**](apps-script/5_reti/)

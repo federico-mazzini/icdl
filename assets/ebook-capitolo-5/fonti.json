@@ -543,6 +543,15 @@
       "slide_versione_47_prima_eliminazioni": 13
     },
     {
+      "slide": 22,
+      "titolo": "Un esempio di URL",
+      "sottotitolo": "La pagina Internet di Wikipedia",
+      "immagini": [],
+      "riferimenti": [],
+      "pagine_ebook": [],
+      "intervento": "Esempio reale di URL, senza spiegazioni di IP o DNS."
+    },
+    {
       "riferimenti": [
         "5.1.2"
       ],
@@ -554,7 +563,7 @@
       ],
       "intervento": "conservata",
       "nota_adattamento": "Completate le due pagine abbozzate con tre punti di base.",
-      "slide": 22,
+      "slide": 23,
       "titolo": "Il browser",
       "sottotitolo": "Il programma con cui navighiamo",
       "immagini": [],
@@ -576,7 +585,7 @@
         "http-barra-ritaglio.svg",
         "http-barra-chromium.png"
       ],
-      "slide": 23,
+      "slide": 24,
       "slide_precedente": 27,
       "intervento": "conservata",
       "slide_precedente_revisione": 29,
@@ -590,78 +599,6 @@
       "slide_versione_47_prima_eliminazioni": 15
     },
     {
-      "titolo": "Perché HTTPS protegge i dati",
-      "sottotitolo": "La password è cifrata durante il tragitto",
-      "pagine_ebook": [
-        65
-      ],
-      "riferimenti": [
-        "5.2.3"
-      ],
-      "immagini": [],
-      "slide": 24,
-      "slide_precedente": 27,
-      "intervento": "conservata",
-      "schema_nativo": true,
-      "slide_precedente_revisione": 30,
-      "slide_versione_precedente": 30,
-      "pagine_riferimento_internet_docente": [
-        58
-      ],
-      "nota_adattamento": "Approfondimento HTTPS già presente, ricollocato vicino a HTTP e browser.",
-      "slide_versione_50": 20,
-      "slide_versione_51_prima_riduzione": 20,
-      "slide_versione_47_prima_eliminazioni": 16
-    },
-    {
-      "titolo": "Una password su HTTP",
-      "sottotitolo": "Il browser segnala il rischio",
-      "pagine_ebook": [
-        65
-      ],
-      "riferimenti": [
-        "5.2.3"
-      ],
-      "immagini": [
-        "http-accesso-firefox.png"
-      ],
-      "slide": 25,
-      "slide_precedente": 27,
-      "intervento": "conservata",
-      "slide_precedente_revisione": 31,
-      "slide_versione_precedente": 31,
-      "pagine_riferimento_internet_docente": [
-        58
-      ],
-      "nota_adattamento": "Approfondimento HTTPS già presente, ricollocato vicino a HTTP e browser.",
-      "slide_versione_50": 21,
-      "slide_versione_51_prima_riduzione": 21,
-      "slide_versione_47_prima_eliminazioni": 17
-    },
-    {
-      "titolo": "Che cosa garantisce HTTPS",
-      "sottotitolo": "Connessione protetta e sito affidabile",
-      "pagine_ebook": [
-        65
-      ],
-      "riferimenti": [
-        "5.2.3"
-      ],
-      "immagini": [],
-      "slide": 26,
-      "slide_precedente": 27,
-      "intervento": "conservata",
-      "slide_precedente_revisione": 32,
-      "slide_versione_precedente": 32,
-      "pagine_riferimento_internet_docente": [
-        58
-      ],
-      "nota_adattamento": "Approfondimento HTTPS già presente, ricollocato vicino a HTTP e browser.",
-      "slide_versione_50": 22,
-      "slide_versione_51_prima_riduzione": 22,
-      "slide_versione_47_prima_eliminazioni": 18
-    },
-    {
       "riferimenti": [
         "5.1.2"
       ],
@@ -672,7 +609,7 @@
       ],
       "intervento": "conservata",
       "nota_adattamento": "Corretti il riferimento al salvataggio delle password e la rassicurazione assoluta sulla riservatezza.",
-      "slide": 27,
+      "slide": 25,
       "titolo": "I cookie",
       "sottotitolo": "Ricordare la sessione e le preferenze",
       "immagini": [],
@@ -690,7 +627,7 @@
         "5.1.3"
       ],
       "immagini": [],
-      "slide": 28,
+      "slide": 26,
       "slide_precedente": 15,
       "intervento": "conservata",
       "schema_nativo": true,
@@ -705,47 +642,6 @@
       "slide_versione_47_prima_eliminazioni": 21
     },
     {
-      "titolo": "L’indirizzo e-mail",
-      "sottotitolo": "La casella del destinatario",
-      "pagine_ebook": [
-        61
-      ],
-      "riferimenti": [
-        "5.1.2"
-      ],
-      "immagini": [],
-      "slide": 29,
-      "slide_precedente": 10,
-      "intervento": "conservata",
-      "schema_nativo": true,
-      "slide_precedente_revisione": 10,
-      "slide_versione_precedente": 10,
-      "pagine_riferimento_internet_docente": [],
-      "slide_versione_50": 30,
-      "slide_versione_51_prima_riduzione": 29,
-      "slide_versione_47_prima_eliminazioni": 25
-    },
-    {
-      "titolo": "La messaggistica istantanea",
-      "sottotitolo": "Messaggi, gruppi e file",
-      "pagine_ebook": [
-        61
-      ],
-      "riferimenti": [
-        "5.1.2"
-      ],
-      "immagini": [],
-      "slide": 30,
-      "slide_precedente": 11,
-      "intervento": "conservata",
-      "slide_precedente_revisione": 11,
-      "slide_versione_precedente": 11,
-      "pagine_riferimento_internet_docente": [],
-      "slide_versione_50": 31,
-      "slide_versione_51_prima_riduzione": 30,
-      "slide_versione_47_prima_eliminazioni": 26
-    },
-    {
       "titolo": "La intranet",
       "sottotitolo": "Una rete privata dell’organizzazione",
       "pagine_ebook": [
@@ -755,7 +651,7 @@
         "5.1.3"
       ],
       "immagini": [],
-      "slide": 31,
+      "slide": 27,
       "slide_precedente": 13,
       "intervento": "conservata",
       "slide_precedente_revisione": 13,
@@ -775,7 +671,7 @@
         "5.1.4"
       ],
       "immagini": [],
-      "slide": 32,
+      "slide": 28,
       "slide_precedente": 16,
       "intervento": "conservata",
       "slide_precedente_revisione": 15,
@@ -784,29 +680,6 @@
       "slide_versione_50": 34,
       "slide_versione_51_prima_riduzione": 33,
       "slide_versione_47_prima_eliminazioni": 29
-    },
-    {
-      "titolo": "La velocità effettiva",
-      "sottotitolo": "Il collegamento può essere più o meno veloce",
-      "pagine_ebook": [
-        62,
-        64
-      ],
-      "riferimenti": [
-        "5.1.4",
-        "5.2.2"
-      ],
-      "immagini": [],
-      "slide": 33,
-      "slide_precedente": 17,
-      "intervento": "conservata",
-      "schema_nativo": true,
-      "slide_precedente_revisione": 16,
-      "slide_versione_precedente": 16,
-      "pagine_riferimento_internet_docente": [],
-      "slide_versione_50": 35,
-      "slide_versione_51_prima_riduzione": 34,
-      "slide_versione_47_prima_eliminazioni": 30
     },
     {
       "titolo": "Download e upload",
@@ -819,7 +692,7 @@
         "5.1.5"
       ],
       "immagini": [],
-      "slide": 34,
+      "slide": 29,
       "slide_precedente": 18,
       "intervento": "conservata",
       "schema_nativo": true,
@@ -840,7 +713,7 @@
         "5.2.2"
       ],
       "immagini": [],
-      "slide": 35,
+      "slide": 30,
       "slide_precedente": 24,
       "intervento": "conservata",
       "slide_precedente_revisione": 24,
@@ -852,15 +725,18 @@
     },
     {
       "titolo": "Due esempi di abbonamento",
-      "sottotitolo": "Prezzo, dati inclusi e costi iniziali",
+      "sottotitolo": "Una linea di casa e una SIM mobile",
       "pagine_ebook": [
         64
       ],
       "riferimenti": [
         "5.2.2"
       ],
-      "immagini": [],
-      "slide": 36,
+      "immagini": [
+        "offerta-tim-2026.jpg",
+        "offerta-iliad-2026.jpg"
+      ],
+      "slide": 31,
       "slide_precedente": 24,
       "intervento": "conservata",
       "slide_precedente_revisione": 25,
@@ -871,73 +747,8 @@
       "slide_versione_47_prima_eliminazioni": 41
     },
     {
-      "titolo": "Le icone della rete wireless",
-      "sottotitolo": "Riconoscere il collegamento Wi-Fi",
-      "pagine_ebook": [
-        65
-      ],
-      "riferimenti": [
-        "5.2.3"
-      ],
-      "immagini": [
-        "p66-04.jpeg"
-      ],
-      "slide": 37,
-      "slide_precedente": 25,
-      "intervento": "conservata",
-      "slide_precedente_revisione": 26,
-      "slide_versione_precedente": 26,
-      "pagine_riferimento_internet_docente": [],
-      "slide_versione_50": 45,
-      "slide_versione_51_prima_riduzione": 46,
-      "slide_versione_47_prima_eliminazioni": 42
-    },
-    {
-      "titolo": "Le reti disponibili",
-      "sottotitolo": "Aprire l’elenco in Windows 10",
-      "pagine_ebook": [
-        64,
-        65
-      ],
-      "riferimenti": [
-        "5.2.3"
-      ],
-      "immagini": [
-        "p66-01.jpeg"
-      ],
-      "slide": 38,
-      "slide_precedente": 26,
-      "intervento": "conservata",
-      "slide_precedente_revisione": 27,
-      "slide_versione_precedente": 27,
-      "pagine_riferimento_internet_docente": [],
-      "slide_versione_50": 46,
-      "slide_versione_51_prima_riduzione": 47,
-      "slide_versione_47_prima_eliminazioni": 43
-    },
-    {
-      "titolo": "Rete protetta e rete aperta",
-      "sottotitolo": "La password del Wi-Fi",
-      "pagine_ebook": [
-        65
-      ],
-      "riferimenti": [
-        "5.2.3"
-      ],
-      "immagini": [],
-      "slide": 39,
-      "slide_precedente": 27,
-      "intervento": "conservata",
-      "slide_precedente_revisione": 28,
-      "slide_versione_precedente": 28,
-      "pagine_riferimento_internet_docente": [],
-      "slide_versione_50": 47,
-      "slide_versione_51_prima_riduzione": 48,
-      "slide_versione_47_prima_eliminazioni": 44
-    },
-    {
-      "titolo": "Connettersi al Wi-Fi",
-      "sottotitolo": "Scegliere la rete",
+      "titolo": "Il Wi-Fi in Windows",
+      "sottotitolo": "Scegliere la rete e inserire la password",
       "pagine_ebook": [
         65
       ],
@@ -945,9 +756,10 @@
         "5.2.4"
       ],
       "immagini": [
-        "p66-02.jpeg"
+        "p66-02.jpeg",
+        "p66-03.jpeg"
       ],
-      "slide": 40,
+      "slide": 32,
       "slide_precedente": 28,
       "intervento": "conservata",
       "slide_precedente_revisione": 33,
@@ -956,28 +768,6 @@
       "slide_versione_50": 48,
       "slide_versione_51_prima_riduzione": 49,
       "slide_versione_47_prima_eliminazioni": 45
-    },
-    {
-      "titolo": "La password del Wi-Fi",
-      "sottotitolo": "Completare il collegamento",
-      "pagine_ebook": [
-        65
-      ],
-      "riferimenti": [
-        "5.2.4"
-      ],
-      "immagini": [
-        "p66-03.jpeg"
-      ],
-      "slide": 41,
-      "slide_precedente": 29,
-      "intervento": "conservata",
-      "slide_precedente_revisione": 34,
-      "slide_versione_precedente": 34,
-      "pagine_riferimento_internet_docente": [],
-      "slide_versione_50": 49,
-      "slide_versione_51_prima_riduzione": 50,
-      "slide_versione_47_prima_eliminazioni": 46
     },
     {
       "titolo": "Il pulsante WPS del router",
@@ -993,7 +783,7 @@
         "router-wps-dettaglio.svg",
         "router-wps-tplink.png"
       ],
-      "slide": 42,
+      "slide": 33,
       "slide_precedente": 29,
       "intervento": "conservata",
       "slide_precedente_revisione": 35,
@@ -1035,9 +825,7 @@
       "pagina_stampata": 65,
       "indice_immagine": 1,
       "sha256": "a4050a52d19d5f33d69a4a4f8a24b9524297bf74592167848c90bc1038dea609",
-      "slide": [
-        38
-      ]
+      "slide": []
     },
     {
       "file": "p66-02.jpeg",
@@ -1046,7 +834,7 @@
       "indice_immagine": 2,
       "sha256": "0e1e295e6767efd60368d51f22cebc2fbdee7ab660f5406e7842f93bb0bb2bcf",
       "slide": [
-        40
+        32
       ]
     },
     {
@@ -1056,7 +844,7 @@
       "indice_immagine": 3,
       "sha256": "cdfb5fc5bf79ca3f718e3fd6c3bb68208f4a5ddc3eecbaed65af46c6e964c597",
       "slide": [
-        41
+        32
       ]
     },
     {
@@ -1065,9 +853,7 @@
       "pagina_stampata": 65,
       "indice_immagine": 4,
       "sha256": "d4fa3aa5fce1b6eaf59fe75e04fa7feda07e83ef7fa9768fa774fc547230a571",
-      "slide": [
-        37
-      ]
+      "slide": []
     },
     {
       "file": "https-lucchetto-firefox.png",
@@ -1077,7 +863,7 @@
       "data_consultazione": "2026-11-30",
       "sha256": "22745f67888a415e2cd8c95610cf4ae6ac45aa438efdb4295bcc3699cfd9e74f",
       "slide": [
-        23
+        24
       ]
     },
     {
@@ -1087,9 +873,7 @@
       "url_immagine": "https://assets-prod.sumo.prod.webservices.mozgcp.net/media/uploads/gallery/images/2026-03-24-09-30-23-4689b5.png",
       "data_consultazione": "2026-11-30",
       "sha256": "2a6eaced0be28f0b7f7456f550aca28d75f2f2c591c53d3f17dfc73138c7ec7f",
-      "slide": [
-        25
-      ]
+      "slide": []
     },
     {
       "file": "http-barra-chromium.png",
@@ -1099,7 +883,7 @@
       "data_consultazione": "2026-11-30",
       "sha256": "bc78f723233ef7f01b43b32b8ce6aa37f9e8b0c379af90e98af4475db4a67786",
       "slide": [
-        23
+        24
       ]
     },
     {
@@ -1110,7 +894,7 @@
       "data_consultazione": "2026-11-30",
       "sha256": "bdaf182fbec40ab0a332c63625d4ea2a04b41c025dc0d3a0a1d79073881e8c95",
       "slide": [
-        42
+        33
       ]
     },
     {
@@ -1125,7 +909,7 @@
       "trattamento": "SVG di ritaglio: bitmap originale incorporata senza alterazioni; annotazioni native nel sorgente Typst.",
       "sha256": "d6a72c2b7f4fcb0429bea55ff83ef838dddfa32bcb9bc6cc2ce70f372bd179f1",
       "slide": [
-        23
+        24
       ]
     },
     {
@@ -1140,7 +924,7 @@
       "trattamento": "SVG di ritaglio: bitmap originale incorporata senza alterazioni; annotazioni native nel sorgente Typst.",
       "sha256": "512d582a371df6542c5e3d1a2949336bbd5e810692d1d9116091445ae5b8393c",
       "slide": [
-        42
+        33
       ]
     },
     {
@@ -1446,6 +1230,35 @@
         2
       ],
       "trattamento": "Originale intatto, visualizzato proporzionalmente senza ritagli."
+    },
+    {
+      "file": "google-home-2026.jpg",
+      "slide": [],
+      "fonte": "https://www.google.com/?hl=it",
+      "autore": "Google",
+      "acquisizione": "2026-12-08",
+      "trattamento": "Screenshot reale della homepage, senza interfaccia del sistema operativo e senza ridisegno.",
+      "sha256": "939bf352dc5f60c0a94f9ddfeb5494d4ae9a3da0c61d11e413e29e60c0961930"
+    },
+    {
+      "file": "offerta-tim-2026.jpg",
+      "slide": [
+        31
+      ],
+      "fonte": "https://www.tim.it/fisso/fibra-solo-online",
+      "acquisizione": "2026-12-08",
+      "trattamento": "Ritaglio di screenshot reale della pagina ufficiale; nessuna ricostruzione.",
+      "sha256": "713e0ba546df34e0a66f47e80419d2df72bdf9de090772ed689577df55b9faf7"
+    },
+    {
+      "file": "offerta-iliad-2026.jpg",
+      "slide": [
+        31
+      ],
+      "fonte": "https://www.iliad.it/offerte-iliad-mobile.html",
+      "acquisizione": "2026-12-08",
+      "trattamento": "Ritaglio di screenshot reale della pagina ufficiale; nessuna ricostruzione.",
+      "sha256": "6502dfc5db3a30ea75b23bdf4f8afca2cddd0d67db2e5f1e97e1fd2f1033281b"
     }
   ],
   "revisione": "Eliminate le precedenti slide 20 (DNS), 22 (motori di ricerca), 23 (cloud), 24 (posta elettronica) e 27 (VoIP) dalla versione di 47 pagine. Totale: 42 slide.",
@@ -2172,6 +1985,73 @@
     {
       "data": "2026-12-01",
       "intervento": "Link richiesti dal docente: Opte (https://www.opte.org/the-internet) a pagina 2 e Submarine Cable Map (https://www.submarinecablemap.com/) a pagina 12 in sostituzione del precedente collegamento."
+    },
+    {
+      "data": "2026-12-08",
+      "intervento": "Eliminate su richiesta del docente le pagine 24, 25, 26 e 30 della versione di 42 pagine. Non reinserirle automaticamente. Totale corrente: 38 pagine.",
+      "eliminate": [
+        {
+          "pagina_precedente": 24,
+          "titolo": "Perché HTTPS protegge i dati"
+        },
+        {
+          "pagina_precedente": 25,
+          "titolo": "Una password su HTTP"
+        },
+        {
+          "pagina_precedente": 26,
+          "titolo": "Che cosa garantisce HTTPS"
+        },
+        {
+          "pagina_precedente": 30,
+          "titolo": "La messaggistica istantanea"
+        }
+      ]
+    },
+    {
+      "data": "2026-12-08",
+      "intervento": "Pagina 12: testo riformulato secondo le tre annotazioni del docente; il viaggio dei dati solitamente prosegue in fibra, collegamenti tra continenti sui fondali marini; eliminata la frase dopo il link alla mappa. Immagine e collegamento conservati."
+    },
+    {
+      "data": "2026-12-08",
+      "intervento": "Aggiunta pagina 23 sui motori di ricerca con screenshot reale Google e frase spostata da pagina 22. Richiesta esplicita che supera la precedente esclusione dei motori di ricerca. Totale 39 pagine."
+    },
+    {
+      "data": "2026-12-08",
+      "intervento": "Pagina 19: rimossi marcatura e confronto con programmazione, aggiornati esempi. Nuova pagina 22 su IP e nomi dei siti, separata da URL; esempio google.com → 64.233.184.138, uno degli IP restituiti da Google Public DNS, variabile nel tempo. Totale 40 pagine.",
+      "verifica_ip": "https://dns.google/resolve?name=google.com&type=A"
+    },
+    {
+      "data": "2026-12-08",
+      "intervento": "Semplificate pagine 21 e 22: definizione breve di URL e esempio reale https://it.wikipedia.org/wiki/Internet con protocollo, server e pagina. Rimossi IP e DNS su richiesta del docente. Totale invariato: 40 pagine."
+    },
+    {
+      "data": "2026-12-08",
+      "intervento": "Eliminata su richiesta del docente pagina 24 della versione di 40 pagine: Il motore di ricerca. Non reinserirla automaticamente. Totale corrente: 39 pagine."
+    },
+    {
+      "data": "2026-12-08",
+      "intervento": "Eliminata su richiesta del docente pagina 27 della versione di 39 pagine: L’indirizzo e-mail. Non reinserirla automaticamente. Totale corrente: 38 pagine."
+    },
+    {
+      "data": "2026-12-08",
+      "intervento": "Eliminata su richiesta del docente pagina 29 della versione di 38 pagine: La velocità effettiva. Non reinserirla automaticamente. Totale corrente: 37 pagine."
+    },
+    {
+      "data": "2026-12-08",
+      "intervento": "Rimossa frase flat da pagina 30; sostituita tabella a pagina 31 con screenshot reali TIM e iliad; eliminata pagina 32 Le icone della rete wireless. Totale 36 pagine."
+    },
+    {
+      "data": "2026-12-08",
+      "intervento": "Eliminata su richiesta del docente pagina 33 della versione di 36 pagine: Rete protetta e rete aperta. Non reinserirla automaticamente. Totale corrente: 35 pagine."
+    },
+    {
+      "data": "2026-12-08",
+      "intervento": "Unite pagine 33 e 34 in Il Wi-Fi in Windows, con i due screenshot e due istruzioni brevi. WPS: conservate immagini e impaginazione, ridotto testo alla connessione senza digitare password. Totale 34 pagine."
+    },
+    {
+      "data": "2026-12-08",
+      "intervento": "Eliminata su richiesta del docente pagina 32 della versione di 34 pagine: Le reti disponibili. Non reinserirla automaticamente. Totale corrente: 33 pagine."
     }
   ]
 }

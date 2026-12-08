@@ -1,0 +1,72 @@
+{
+  "fonte_immagini": "ICDL Computer Essentials eBook.pdf",
+  "percorso_originale": "ICDL Computer Essentials eBook.pdf (radice del repository)",
+  "sha256": "860c1929e5863d5a875b2ca688947e7e87e897fbc863c79a1e9567f21dbf203d",
+  "autore": "Mario R. Storchi",
+  "copyright": "© 2020 AICA & Edizioni Manna",
+  "capitolo": "6 Sicurezza e benessere",
+  "pagine_stampate": "66–73",
+  "pagine_pdf": "67–74",
+  "syllabus": "syllabus.pdf, p. 7, sezione 6",
+  "estrazione": "Lo schema della postazione è estratto con pdfimages senza ritagli né ridisegno e salvato in PNG senza perdita. Le grafiche di navigazione e intestazione fanno parte dell’impaginazione dell’ebook.",
+  "immagini": [
+    {
+      "file": "p72-postazione.png",
+      "soggetto": "Schema della postazione al computer",
+      "pagina_pdf": 72,
+      "oggetto_pdf": 278,
+      "dimensioni_px": [568, 471],
+      "slide": 13,
+      "sha256": "87b29288e5d1a45152bed14c5e0d97cabd8c72057e6f7d0db4f5436ec078e632"
+    }
+  ],
+  "slide": [
+    {"numero": 1, "titolo": "Sicurezza e benessere", "syllabus": []},
+    {"numero": 2, "titolo": "Come scegliere una password", "syllabus": ["6.1.1"]},
+    {"numero": 3, "titolo": "Come custodire una password", "syllabus": ["6.1.1"]},
+    {"numero": 4, "titolo": "Il firewall", "syllabus": ["6.1.2"]},
+    {"numero": 5, "titolo": "Gli aggiornamenti", "syllabus": ["6.1.4"]},
+    {"numero": 6, "titolo": "I malware", "syllabus": ["6.2.1"]},
+    {"numero": 7, "titolo": "Due casi famosi di malware", "syllabus": ["6.2.1"]},
+    {"numero": 8, "titolo": "Il trojan", "syllabus": ["6.2.1"]},
+    {"numero": 9, "titolo": "Lo spyware", "syllabus": ["6.2.1"]},
+    {"numero": 10, "titolo": "Come arriva un malware", "syllabus": ["6.2.2"]},
+    {"numero": 11, "titolo": "Dispositivi elettronici e salute al video terminale", "syllabus": []},
+    {"numero": 12, "titolo": "Pause e illuminazione", "syllabus": ["6.3.1"]},
+    {"numero": 13, "titolo": "La postazione al computer", "syllabus": ["6.3.1"]},
+    {"numero": 14, "titolo": "Risparmio energetico", "syllabus": ["6.3.2"]},
+    {"numero": 15, "titolo": "Riciclo e riutilizzo", "syllabus": ["6.3.3"]},
+    {"numero": 16, "titolo": "Accessibilità", "syllabus": ["6.3.4"]}
+  ],
+  "fonte_integrazione": {
+    "file": "ICDL – Modulo 1.pptx",
+    "autrice_indicata": "Prof.ssa Galamini Cristina",
+    "mappatura": {"33–34": [12, 13], "35": [14], "36": [15], "37": [16]}
+  },
+  "note_editoriali": [
+    "La presentazione copre nove riferimenti della sezione 6 del syllabus. Su richiesta del docente sono esclusi i riferimenti 6.1.3 e 6.2.3. I riferimenti 6.3.2–6.3.4 sono ripresi dal PowerPoint originale su successiva richiesta. Nella revisione i testi sono stati riscritti con fonti tecniche primarie e senza percorsi specifici di un sistema operativo.",
+    "Le quote dello schema originale illustrano un esempio di postazione. La slide sul trojan usa il caso Signal Plus Messenger, documentato da ESET nel 2023."
+  ],
+  "verifiche_primarie": [
+    {"slide": [12], "fonte": "INAIL, D.Lgs. 81/2008, articoli 173 e 175", "url": "https://www.inail.it/content/dam/inail-hub-site/documenti/2016/02/Il%20lavoro%20al%20videoterminale.pdf#page=43"},
+    {"slide": [13], "fonte": "INAIL, D.Lgs. 81/2008, allegato XXXIV", "url": "https://www.inail.it/content/dam/prevenzione-e-sicurezza/documenti/2017/Dlgs-81-08-IntegratoMaggio2017%20%281%29.pdf#page=371"},
+    {"slide": [14], "fonte": "Microsoft, alimentazione e sospensione", "url": "https://support.microsoft.com/en-gb/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc"},
+    {"slide": [15], "fonte": "Centro di Coordinamento RAEE, raccolta dei dispositivi elettronici", "url": "https://www.cdcraee.it/sistema-raee/funzionamento-del-sistema-raee/"},
+    {"slide": [15], "fonte": "Centro di Coordinamento Nazionale Pile e Accumulatori", "url": "https://cdcnpa.it/wp-content/uploads/2024/11/CDCNPA-guida-didattica-DOCENTI.pdf#page=6"},
+    {"slide": [16], "fonte": "W3C WAI, strumenti e tecniche di accessibilità", "url": "https://www.w3.org/WAI/people-use-web/tools-techniques/"},
+    {"slide": [9], "fonte": "The Citizen Lab, Pegasus sui telefoni di Al Jazeera", "url": "https://citizenlab.ca/research/the-great-ipwn-journalists-hacked-with-suspected-nso-group-imessage-zero-click-exploit/"},
+    {"slide": [8], "fonte": "ESET Research, Signal Plus Messenger e BadBazaar", "url": "https://www.welivesecurity.com/en/eset-research/badbazaar-espionage-tool-targets-android-users-trojanized-signal-telegram-apps/"},
+    {"slide": [7], "fonte": "FBI, Melissa Virus", "url": "https://www.fbi.gov/history/cases-and-criminals/melissa-virus"},
+    {"slide": [7], "fonte": "CISA, WannaCry Ransomware", "url": "https://www.cisa.gov/sites/default/files/FactSheets/NCCIC%20ICS_FactSheet_WannaCry_Ransomware_S508C.pdf#page=1"},
+    {"slide": [2, 3], "fonte": "NIST SP 800-63B-4, autenticazione e password", "url": "https://pages.nist.gov/800-63-4/sp800-63b.html"},
+    {"slide": [2, 3], "fonte": "NIST, scelta e gestione delle password", "url": "https://www.nist.gov/cybersecurity-and-privacy/how-do-i-create-good-password"},
+    {"slide": [4], "fonte": "NIST SP 800-41 Rev. 1, firewall e regole di rete", "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final"},
+    {"slide": [4], "fonte": "CISA, firewall integrati nei router domestici", "url": "https://www.cisa.gov/sites/default/files/publications/HomeRouterSecurity2011.pdf#page=4"},
+    {"slide": [5], "fonte": "NCSC, aggiornamenti e correzioni di sicurezza", "url": "https://www.ncsc.gov.uk/collection/device-security-guidance/managing-deployed-devices/keeping-devices-and-software-up-to-date"},
+    {"slide": [6, 8, 9, 10], "fonte": "NIST SP 800-83 Rev. 1, malware, prevenzione e gestione", "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final"},
+    {"slide": [6, 8, 9, 10], "fonte": "Microsoft, classificazione del malware", "url": "https://learn.microsoft.com/en-us/defender-xdr/criteria"},
+    {"slide": [10], "fonte": "CISA, verificare messaggi sospetti tramite un altro canale", "url": "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-Phishing-Tip-Sheet.pdf#page=2"},
+    {"slide": [12, 13], "fonte": "INAIL, videoterminali, postura e ambiente di lavoro", "url": "https://www.inail.it/portale/prevenzione-e-sicurezza/it/come-fare-per/conoscere-il-rischio/ergonomia/videoterminali.html"},
+    {"slide": [12, 13], "fonte": "INAIL, prevenzione dei disturbi muscolo scheletrici", "url": "https://www.inail.it/content/dam/inail-hub-site/documenti/istituto/2024/11/Opuscolo%20LA%20PREVENZIONE%20DEI%20DISTURBI%20MUSCOLO%20SCHELETRICI_ultimo.pdf#page=17"}
+  ]
+}

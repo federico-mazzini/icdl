@@ -17,7 +17,7 @@
 
 ## Presentazioni Typst
 
-Sono disponibili sei presentazioni, ciascuna con un unico sorgente Typst:
+Sono disponibili sette presentazioni, ciascuna con un unico sorgente Typst:
 
 | Versione | Sorgente | PDF | Contenuto |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ Sono disponibili sei presentazioni, ciascuna con un unico sorgente Typst:
 | 2 - Desktop, icone e applicazioni | `src/2 - Desktop, icone e applicazioni.typ` | `dist/2 - Desktop, icone e applicazioni.pdf` | 32 slide, materiale del docente integrato nella selezione dall’ebook |
 | 3 - Testi e stampe | `src/3 - Testi e stampe.typ` | `dist/3 - Testi e stampe.pdf` | 18 slide, selezione del capitolo 3 dell’ebook |
 | 4. Gestione di file | `src/4 - Gestione file.typ` | `dist/4 - Gestione file.pdf` | 32 slide: 23 del docente e 9 integrazioni dall’ebook |
+| 6 - Sicurezza e benessere | `src/6 - Sicurezza e benessere.typ` | `tmp/anteprime/6 - Sicurezza e benessere.pdf` | 16 slide, sezione 6 del syllabus |
 
 La presentazione iniziale, prima chiamata `presentazione`, è stata rinominata **originali mie**. Il PDF è stato rinominato senza modificarne il contenuto. Raccoglie i tre materiali originali in questo ordine:
 
@@ -168,9 +169,9 @@ Per le procedure sono stati consultati i riferimenti Microsoft su [Esplora file]
 
 ## Pool di domande
 
-- La cartella `domande/` contiene tre file Markdown: uno per ciascun pacco dei moduli 1, 2 e 4.
+- La cartella `domande/` contiene quattro file Markdown: uno per ciascun pacco dei moduli 1, 2, 4 e 5.
 - Ogni file contiene 100 domande, suddivise in 50 facili, 25 medie e 25 difficili. Non inserire riferimenti alle slide nelle domande, nelle soluzioni o nelle introduzioni.
-- Ogni domanda ha un identificatore stabile (`M1-001`, `M2-001`, `M4-001`), quattro opzioni A–D e l’indicazione esplicita di scelta singola o risposta multipla. Le soluzioni, con breve spiegazione, sono nella tabella finale.
+- Ogni domanda ha un identificatore stabile (`M1-001`, `M2-001`, `M4-001`, `M5-001`), quattro opzioni A–D e l’indicazione esplicita di scelta singola o risposta multipla. Le soluzioni, con breve spiegazione, sono nella tabella finale.
 - Sono presenti 80 domande a scelta singola e 20 a risposta multipla per pacco. Nelle risposte multiple possono esserci due o tre opzioni corrette. Per le scelte singole la posizione corretta è distribuita in modo uniforme tra A, B, C e D.
 - Per i futuri Moduli Google, mantenere identificatori, testo, opzioni e chiave di risposta coerenti. I file sono il pool del docente e includono le soluzioni: i moduli per gli studenti andranno costruiti separatamente.
 - Le domande seguono gli argomenti effettivamente presenti nei tre pacchi, comprese le selezioni ridotte dei moduli 2 e 4. Non reinserire argomenti esclusi. La difficoltà maggiore deve richiedere collegamenti, valutazione di procedure o situazioni pratiche, non nozioni aggiuntive.
@@ -386,3 +387,111 @@ Su richiesta del docente, pagina 2 usa `assets/ebook-capitolo-5/rete-immagine-do
 ### Pacco 5: collegamenti alle mappe
 
 Su richiesta del docente, pagina 2 include il link a https://www.opte.org/the-internet e pagina 12 usa https://www.submarinecablemap.com/ per i cavi sottomarini. Build dei cinque capitoli con Typst 0.15.1 e controllo visivo delle pagine 2 e 12 completati; totale 42 pagine.
+
+### Pacco 5: selezione di 38 pagine
+
+Su richiesta del docente dell’8 dicembre 2026, eliminate le pagine 24, 25, 26 e 30 della versione di 42 pagine: “Perché HTTPS protegge i dati”, “Una password su HTTP”, “Che cosa garantisce HTTPS” e “La messaggistica istantanea”. Non reinserirle automaticamente. Le altre slide restano integre e nello stesso ordine; numerazione e mappatura delle immagini aggiornate. Totale corrente: 38 pagine.
+
+Verifica: build dei cinque capitoli con Typst 0.15.1 tramite `bash scripts/build.sh`; confronto integrale dei 38 blocchi conservati (esclusa la numerazione nei commenti), controllo visivo dei raccordi alle pagine 23–24 e 26–27 e dei contatori  su 38 pagine. Nessuna sovrapposizione rilevata.
+
+### Pacco 5: testo sui cavi sottomarini
+
+Pagina 12 aggiornata secondo le tre annotazioni del docente: “solitamente il viaggio dei dati prosegue”, collegamenti tra parti lontane del mondo tramite fibra sui fondali marini, eliminata la frase dopo il link alla mappa. Immagine e link conservati. Build completa dei cinque capitoli con Typst 0.15.1 e controllo visivo della pagina 12 completati, senza sovrapposizioni o contenuti fuori pagina; totale invariato di 38 pagine.
+
+### Pacco 5: pagina 15 senza il punto sugli indirizzi
+
+Su richiesta del docente, rimosso dalla pagina 15 il punto elenco “Gli indirizzi, come gli URL: identificano le risorse e indicano come raggiungerle”. Restano la definizione di WWW e i tre punti su client-server, ipertesti/HTML e HTTP/HTTPS. Build dei cinque capitoli con Typst 0.15.1 e controllo visivo della pagina completati; totale invariato di 38 pagine.
+
+### Pacco 5: revisione della pagina 17
+
+Su richiesta del docente, la spiegazione usa “Questo meccanismo prende il nome di request-response”; eliminata la frase sul server acceso e raggiungibile. Build dei cinque capitoli con Typst 0.15.1 e controllo visivo della pagina 17 completati: testi entro pagina, nessuna sovrapposizione, totale invariato di 38 pagine.
+
+### Pacco 5: revisione della pagina 18
+
+Su richiesta del docente, sostituito il paragrafo sulla lettura non lineare con “Nell’immagine viene rappresentato un esempio di navigazione degli ipertesti, che tipicamente non è lineare e non segue uno specifico ordine”. Eliminata la frase finale sulle pagine del WWW generalmente ipertesti. Build dei cinque capitoli con Typst 0.15.1 e controllo visivo della pagina 18 completati: testi entro pagina, nessuna sovrapposizione, 38 pagine totali.
+
+### Pacco 5: definizione HTML a pagina 19
+
+Su richiesta del docente, la definizione ora specifica “la struttura e il contenuto testuale e grafico di una pagina web”. Build dei cinque capitoli con Typst 0.15.1 e controllo visivo della pagina 19 completati, senza sovrapposizioni o testo fuori pagina; totale invariato di 38 pagine.
+
+### Pacco 5: markup e esempio HTML, pagine 19–20
+
+Su richiesta del docente, pagina 19 spiega in modo semplice markup/marcatura, tag, organizzazione e ruolo dei contenuti, interpretazione del browser e distinzione dalla programmazione; conservati titoli, paragrafi, immagini, link, liste e tabelle. A pagina 20 eliminata la frase finale “Le etichette descrivono le parti; il browser mostra il contenuto”. Build dei cinque capitoli con Typst 0.15.1 e controllo visivo di entrambe le pagine completati: testi entro pagina, nessuna sovrapposizione, 38 pagine totali.
+
+### Pacco 5: URL e IP a pagina 21
+
+Su richiesta esplicita del docente, aggiunti esempio di URL e spiegazione delle tre parti (protocollo, nome del sito, percorso). Introdotto brevemente l’indirizzo IP numerico e il nome del sito come nickname tradotto nell’IP; distinto dall’URL completo che indica anche la risorsa. Questa richiesta supera la precedente esclusione del dettaglio sugli URL per questa slide. Conservati uso della barra/link e attenzione alle maiuscole nel percorso. Build dei cinque capitoli con Typst 0.15.1 e controllo visivo della pagina 21 completati: testo entro pagina, nessuna sovrapposizione, 38 pagine totali.
+
+### Pacco 5: nuova pagina sul motore di ricerca
+
+Su richiesta esplicita del docente, aggiunta pagina 23 dopo il browser: definizione semplice del motore di ricerca, parole chiave, catalogo di pagine e risultati. Spostata qui la frase di confronto tra browser e motore di ricerca, rimossa da pagina 22. Usato screenshot reale della homepage Google acquisito l’8 dicembre 2026, senza interfaccia del sistema operativo, conservato in `assets/ebook-capitolo-5/google-home-2026.jpg`; fonte e hash in `fonti.json`. Questa richiesta supera la precedente esclusione dei motori di ricerca. Numerazione e mappatura delle immagini aggiornate: 39 pagine.
+
+Verifica: build dei cinque capitoli con Typst 0.15.1, controllo visivo delle pagine 22–24, contatori e unicità della frase spostata; nessun contenuto fuori pagina o sovrapposizione rilevato.
+
+### Pacco 5: semplificazioni HTML e nuova pagina IP
+
+Su richiesta del docente, pagina 19 elimina “o di marcatura” e il confronto con la programmazione; il finale usa “possiamo quindi rappresentare il testo come” con gli esempi conservati. La spiegazione di IP e nomi dei siti è separata dalla pagina 21 nella nuova pagina 22. Nome del sito paragonato a nickname, breve cenno al DNS, esempio google.com → 64.233.184.138 verificato tramite https://dns.google/resolve?name=google.com&type=A l’8 dicembre 2026; precisato che è uno degli IP e può cambiare. Evitare l’equivalenza tra URL completo e IP o tra singola risorsa e IP. La richiesta autorizza questo cenno al DNS. Numerazione e fonti aggiornate: 40 pagine.
+
+Build dei cinque capitoli con Typst 0.15.1 e controllo visivo delle pagine 19, 21 e 22 completati; nessuna sovrapposizione o contenuto fuori pagina, mappatura 1–40 verificata.
+
+### Pacco 5: pagine 21–22 semplici, solo URL
+
+Su richiesta del docente, conservate due pagine con poche scritte e forma impersonale: pagina 21 definisce URL, server/risorsa e apertura dalla barra o da un link; pagina 22 presenta https://it.wikipedia.org/wiki/Internet e le tre parti protocollo, server, pagina. Eliminati IP e DNS da queste slide; non ripristinarli automaticamente. Collegamento Wikipedia reale verificato. Build dei cinque capitoli con Typst 0.15.1 e controllo visivo di entrambe le pagine completati, senza sovrapposizioni o contenuti fuori pagina. Totale invariato: 40 pagine.
+
+### Pacco 5: eliminazioni successive delle pagine 24 e 27
+
+Su richiesta del docente, eliminata pagina 24 (“Il motore di ricerca”) dalla versione di 40 pagine; dalla successiva versione di 39 pagine eliminata pagina 27 (“L’indirizzo e-mail”). Non reinserirle automaticamente. Numerazione e mappatura delle immagini aggiornate: totale corrente 38 pagine. Build dei cinque capitoli con Typst 0.15.1 e controllo visivo dei raccordi 23–24 dopo il primo taglio e 26–27 dopo il secondo completati, senza sovrapposizioni o contenuti fuori pagina.
+
+### Pacco 5: eliminata la velocità effettiva
+
+Su richiesta del docente, eliminata pagina 29 (“La velocità effettiva”) della versione di 38 pagine. Non reinserirla automaticamente. Le altre slide restano nello stesso ordine; numerazione e mappatura delle immagini aggiornate. Totale corrente: 37 pagine. Build dei cinque capitoli con Typst 0.15.1 e controllo visivo del raccordo 28–29 completati, senza sovrapposizioni o contenuti fuori pagina; mappatura 1–37 verificata.
+
+### Pacco 5: immagini degli abbonamenti e rimozione icone Wi-Fi
+
+Su richiesta del docente, eliminata frase sulla tariffa flat da pagina 30; pagina 31 sostituisce la tabella con screenshot reali delle offerte TIM WiFi Digital e iliad TOP 30 MONDO, acquisiti dai siti ufficiali l’8 dicembre 2026. Ritagli conservati in `offerta-tim-2026.jpg` e `offerta-iliad-2026.jpg`, con fonti e hash in `fonti.json`. Eliminata pagina 32 “Le icone della rete wireless” della versione di 37 pagine; non reinserirla automaticamente. Numerazione aggiornata, totale 36 pagine.
+
+Build dei cinque capitoli con Typst 0.15.1 e controllo visivo delle pagine 30–32 completati; nessuna sovrapposizione o contenuto fuori pagina, mappatura 1–36 verificata.
+
+### Pacco 5: eliminata rete protetta e rete aperta
+
+Su richiesta del docente, eliminata pagina 33 “Rete protetta e rete aperta” dalla versione di 36 pagine. Non reinserirla automaticamente. Numerazione e mappatura delle immagini aggiornate: 35 pagine. Build dei cinque capitoli con Typst 0.15.1 e controllo visivo del raccordo 32–33 completati, senza sovrapposizioni o contenuti fuori pagina; mappatura 1–35 verificata.
+
+### Pacco 5: nota rimossa da pagina 31
+
+Su richiesta del docente, eliminata dalla pagina 31 la nota con fonti, data delle immagini e condizioni delle offerte. Provenienza e data rimangono in `assets/ebook-capitolo-5/fonti.json`. Build dei cinque capitoli con Typst 0.15.1 e controllo visivo della pagina completati, senza sovrapposizioni o contenuti fuori pagina. Totale invariato: 35 pagine.
+
+### Pacco 5: Wi-Fi in Windows e WPS semplificati
+
+Su richiesta del docente, unite le precedenti pagine 33 e 34 in “Il Wi-Fi in Windows”, con entrambi gli screenshot originali e soltanto due brevi indicazioni: scegliere rete/Connetti, inserire password/Avanti. La pagina WPS passa a 34 e conserva immagini, ingrandimento e annotazioni; il testo spiega soltanto che WPS permette il collegamento al Wi-Fi senza digitare la password. Eliminati i paragrafi aggiuntivi, compreso “Nella foto”. Totale 34 pagine, mappatura aggiornata. Build dei cinque capitoli con Typst 0.15.1 e controllo visivo delle pagine 33–34 completati, senza sovrapposizioni o contenuti fuori pagina.
+
+### Pacco 5: eliminata la pagina sulle reti disponibili
+
+Su richiesta del docente, eliminata pagina 32 “Le reti disponibili” dalla versione di 34 pagine. Non reinserirla automaticamente. “Il Wi-Fi in Windows” e WPS passano rispettivamente alle pagine 32 e 33. Numerazione e mappatura delle immagini aggiornate: 33 pagine. Build dei cinque capitoli con Typst 0.15.1 e controllo visivo delle due pagine finali completati, senza sovrapposizioni o contenuti fuori pagina; mappatura 1–33 verificata.
+
+## Pool di domande del pacco 5 — Reti
+
+Creato `domande/5_reti.md` sulla selezione corrente di 33 pagine: 100 domande con ID stabili M5-001–M5-100, 50 facili, 25 medie e 25 difficili; 80 scelte singole e 20 risposte multiple con due o tre opzioni corrette. Ogni domanda ha quattro opzioni e la soluzione con breve spiegazione nella tabella finale. Le singole distribuiscono la risposta corretta esattamente 20 volte per ciascuna lettera A–D. Formato e stile seguono gli altri pool.
+
+Contenuti limitati agli argomenti conservati: reti e classificazione, mezzi trasmissivi, tecnologie di accesso, provider, Web e client-server, ipertesti e HTML, URL, browser, HTTP/HTTPS nel browser, cookie, VPN, intranet, velocità e unità, download/upload, confronto offerte, connessione Wi-Fi in Windows e WPS. Non reinserire IP, DNS, motori di ricerca, cache, posta elettronica, messaggistica, VoIP, extranet o approfondimenti rimossi. Nessuna domanda chiede di memorizzare prezzi commerciali; i confronti economici usano scenari dichiarati. Le difficili richiedono collegamenti e valutazione di situazioni, senza nozioni aggiuntive.
+
+Verificati conteggi per livello e tipo, ID consecutivi e unici, quattro opzioni distinte, numero di risposte coerente con il tipo, 100 soluzioni complete e distribuzione delle chiavi. Riesame editoriale di formulazioni simili: nessuna domanda duplicata; le coppie segnalate dal confronto testuale riguardano concetti diversi (Internet/intranet e HTML/WPS). README aggiornato con il modulo 5 tra i pool. Nessuna modifica automatica ai quiz o creazione di moduli online.
+
+## 6 - Sicurezza e benessere
+
+Il sorgente `src/6 - Sicurezza e benessere.typ` contiene 16 slide, copertina inclusa, nello stile del capitolo 5. Copre nove riferimenti della sezione 6 del syllabus. Su richiesta del docente sono esclusi il backup (6.1.3) e la scansione antivirus (6.2.3). La teoria e le buone pratiche sono riscritte a partire da fonti tecniche primarie e presentate in forma indipendente da prodotti e sistemi operativi. L’ebook di Mario R. Storchi, `ICDL Computer Essentials eBook.pdf` (© 2020 AICA & Edizioni Manna), è la fonte dello schema della postazione, estratto senza ritagli né ridisegno. La slide 8 usa il caso documentato di Signal Plus Messenger. Crediti, mappatura e riferimenti tecnici per slide in `assets/ebook-capitolo-6/fonti.json`.
+
+Su richiesta del docente, rimossi il sottotitolo della copertina, la precedente slide «Proteggere i dati» e «Il backup». La slide «Gli aggiornamenti» spiega in forma impersonale perché aggiornare un PC o un telefono anche se funziona bene. La slide 11 «Dispositivi elettronici e salute al video terminale» apre la sezione sul benessere prima di «Pause e illuminazione».
+
+Le slide 6 e 7 distinguono modalità di diffusione e obiettivi del malware e presentano i casi Melissa e WannaCry.
+
+Su successiva richiesta del docente, le slide 33–37 del file originale `ICDL – Modulo 1.pptx` sono integrate nelle pagine 12–16. Il riferimento alle pause del D.Lgs. 81/2008 è circoscritto al lavoro al videoterminale disciplinato dalla norma. Le indicazioni di accessibilità sono formulate per funzione.
+
+Compilare l’anteprima locale con Typst 0.15.1 tramite `bash scripts/build.sh --capitolo-6`. Il PDF è in `tmp/anteprime/6 - Sicurezza e benessere.pdf`. La build per GitHub Pages continua a compilare i cinque capitoli pubblicati in `dist/`.
+
+## Revisione critica del pool Reti e Apps Script
+
+Prima di generare gli script, su richiesta del docente, riviste 87 domande del pool `domande/5_reti.md`, mantenendo tutti gli ID e la distribuzione 50/25/25, 80 singole e 20 multiple. Sostituiti distrattori assurdi o estranei con errori di comprensione pertinenti; riviste tutte le 25 difficili con confronti e vincoli su rete locale/Internet, mezzi, direzioni dei trasferimenti, URL, HTML, autorizzazioni e offerte. Rimossi quesiti meramente mnemonici su sigla WWW e autore del Web, sostituendoli con significato e obiettivo del Web. Tag HTML racchiusi in backtick per impedirne l’interpretazione come markup nel file Markdown. Nessun contenuto escluso reintrodotto.
+
+In `apps-script/5_reti/` creati quattro script autonomi, funzioni `creaQuizReti1`–`creaQuizReti4`, sul modello dei quiz Computer. Distribuzioni facili/medie/difficili 9/8/8, 8/9/8, 8/8/9, 9/8/8. Ogni quiz contiene 20 singole e 5 multiple, tutte obbligatorie e da un punto, senza anagrafica aggiuntiva. Usate 84 domande diverse, con 16 ripetizioni tra quiz diversi e nessuna all’interno del singolo quiz. Preservare testi, opzioni, chiavi e spiegazioni del pool; rimossi soltanto i backtick tipografici nel titolo mostrato da Forms.
+
+Chiavi `icdl_reti_quiz_1_v1`–`icdl_reti_quiz_4_v1` distinte, lock e protezione dai duplicati conservati; creazione in bozza ed esecuzione soltanto manuale in Google. Documentazione in `apps-script/5_reti/README.md`. Verifica: `node --test tests/apps_script_reti.test.cjs`, sei test locali passati, compresi confronto integrale al pool, convivenza degli otto script, punteggi, feedback, idempotenza, errori e interruzioni. Verificati nuovamente tutti i 100 quesiti: conteggi, opzioni uniche, chiavi, soluzioni e distribuzione 20 per lettera nelle singole. Non eseguiti gli script nell’account Google.
